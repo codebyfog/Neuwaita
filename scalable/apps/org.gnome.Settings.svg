@@ -1,45 +1,64 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
   <defs>
-    <linearGradient id="side" gradientUnits="userSpaceOnUse" x1="11" x2="117">
-      <stop stop-color="#9097a3"/>
-      <stop offset=".14" stop-color="#a5acb6"/>
-      <stop offset=".32" stop-color="#9097a3"/>
-      <stop offset=".5" stop-color="#a5acb6"/>
-      <stop offset=".68" stop-color="#9097a3"/>
-      <stop offset=".86" stop-color="#a5acb6"/>
-      <stop offset="1" stop-color="#9097a3"/>
+    <linearGradient id="side" gradientUnits="userSpaceOnUse" x1="10" x2="118">
+      <stop stop-color="#707685"/>
+      <stop offset=".085" stop-color="#a9b0bf"/>
+      <stop offset=".18" stop-color="#767e8e"/>
+      <stop offset=".28" stop-color="#a4acba"/>
+      <stop offset=".40" stop-color="#717987"/>
+      <stop offset=".50" stop-color="#9ca5b5"/>
+      <stop offset=".60" stop-color="#717987"/>
+      <stop offset=".72" stop-color="#a4acba"/>
+      <stop offset=".82" stop-color="#767e8e"/>
+      <stop offset=".915" stop-color="#a9b0bf"/>
+      <stop offset="1" stop-color="#707685"/>
     </linearGradient>
-    <linearGradient id="face" x2="0" y2="1">
-      <stop stop-color="#e2e5eb"/>
-      <stop offset="1" stop-color="#cdd2dc"/>
+    <linearGradient id="steel" x1=".22" x2=".61" y2="1">
+      <stop stop-color="#d1d6de"/>
+      <stop offset=".34" stop-color="#eff1f6"/>
+      <stop offset=".66" stop-color="#dce0e8"/>
+      <stop offset="1" stop-color="#b9c0cd"/>
     </linearGradient>
-    <path id="gear" fill-rule="evenodd" d="M59.9 8
-      L68.1 8Q71.56 8 72.45 11.5L74 17.62Q74.55 19.97 76.7 20.65
-      A42.3 42.3 0 0 1 83.55 23.49Q85.55 24.53 87.6 23.26L93.03 20.02Q96.13 18.17 98.58 20.62
-      L104.38 26.42Q106.83 28.87 104.98 31.97L101.74 37.4Q100.47 39.45 101.51 41.45
-      A42.3 42.3 0 0 1 104.35 48.3Q105.03 50.45 107.38 51L113.5 52.55Q117 53.44 117 56.9
-      L117 65.1Q117 68.56 113.5 69.45L107.38 71Q105.03 71.55 104.35 73.7
-      A42.3 42.3 0 0 1 101.51 80.55Q100.47 82.55 101.74 84.6L104.98 90.03Q106.83 93.13 104.38 95.58
-      L98.58 101.38Q96.13 103.83 93.03 101.98L87.6 98.74Q85.55 97.47 83.55 98.51
-      A42.3 42.3 0 0 1 76.7 101.35Q74.55 102.03 74 104.38L72.45 110.5Q71.56 114 68.1 114
-      L59.9 114Q56.44 114 55.55 110.5L54 104.38Q53.45 102.03 51.3 101.35
-      A42.3 42.3 0 0 1 44.45 98.51Q42.45 97.47 40.4 98.74L34.97 101.98Q31.87 103.83 29.42 101.38
-      L23.62 95.58Q21.17 93.13 23.02 90.03L26.26 84.6Q27.53 82.55 26.49 80.55
-      A42.3 42.3 0 0 1 23.65 73.7Q22.97 71.55 20.62 71L14.5 69.45Q11 68.56 11 65.1
-      L11 56.9Q11 53.44 14.5 52.55L20.62 51Q22.97 50.45 23.65 48.3
-      A42.3 42.3 0 0 1 26.49 41.45Q27.53 39.45 26.26 37.4L23.02 31.97Q21.17 28.87 23.62 26.42
-      L29.42 20.62Q31.87 18.17 34.97 20.02L40.4 23.26Q42.45 24.53 44.45 23.49
-      A42.3 42.3 0 0 1 51.3 20.65Q53.45 19.97 54 17.62L55.55 11.5Q56.44 8 59.9 8Z
-      M44 61a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z"/>
+    <linearGradient id="bore" x2="0" y2="1">
+      <stop stop-color="#616a79"/>
+      <stop offset="1" stop-color="#9fa8b6"/>
+    </linearGradient>
+    <linearGradient id="cut" x2="0" y2="1">
+      <stop stop-color="#a3adbe"/>
+      <stop offset=".5" stop-color="#d9dfe8"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <path id="gear" fill-rule="evenodd" d="M58.85 7.5
+      L69.15 7.5Q72.218 7.5 72.9 10.6L74.6 18.326Q75.08 20.426 77.2 21.128
+      A42 42 0 0 1 82.86 23.473Q84.855 24.475 86.679 23.33L93.345 19.069Q96.019 17.359 98.189 19.528
+      L105.472 26.811Q107.641 28.981 105.931 31.655L101.67 38.321Q100.525 40.145 101.527 42.14
+      A42 42 0 0 1 103.872 47.8Q104.574 49.92 106.674 50.4L114.4 52.1Q117.5 52.782 117.5 55.85
+      L117.5 66.15Q117.5 69.218 114.4 69.9L106.674 71.6Q104.574 72.08 103.872 74.2
+      A42 42 0 0 1 101.527 79.86Q100.525 81.855 101.67 83.679L105.931 90.345Q107.641 93.019 105.472 95.189
+      L98.189 102.472Q96.019 104.641 93.345 102.931L86.679 98.67Q84.855 97.525 82.86 98.527
+      A42 42 0 0 1 77.2 100.872Q75.08 101.574 74.6 103.674L72.9 111.4Q72.218 114.5 69.15 114.5
+      L58.85 114.5Q55.782 114.5 55.1 111.4L53.4 103.674Q52.92 101.574 50.8 100.872
+      A42 42 0 0 1 45.14 98.527Q43.145 97.525 41.321 98.67L34.655 102.931Q31.981 104.641 29.811 102.472
+      L22.528 95.189Q20.359 93.019 22.069 90.345L26.33 83.679Q27.475 81.855 26.473 79.86
+      A42 42 0 0 1 24.128 74.2Q23.426 72.08 21.326 71.6L13.6 69.9Q10.5 69.218 10.5 66.15
+      L10.5 55.85Q10.5 52.782 13.6 52.1L21.326 50.4Q23.426 49.92 24.128 47.8
+      A42 42 0 0 1 26.473 42.14Q27.475 40.145 26.33 38.321L22.069 31.655Q20.359 28.981 22.528 26.811
+      L29.811 19.528Q31.981 17.359 34.655 19.069L41.321 23.33Q43.145 24.475 45.14 23.473
+      A42 42 0 0 1 50.8 21.128Q52.92 20.426 53.4 18.326L55.1 10.6Q55.782 7.5 58.85 7.5Z
+      M43 61a21 21 0 1 0 42 0a21 21 0 1 0 -42 0Z"/>
     <clipPath id="front"><use xlink:href="#gear" clip-rule="evenodd"/></clipPath>
   </defs>
   <g fill="url(#side)">
-    <use xlink:href="#gear" y="5"/>
-    <path d="M22.224 29.423h8v5h-8Z M105.776 29.423h-8v5h8Z
-             M22.224 92.577h8v5h-8Z M105.776 92.577h-8v5h8Z"/>
+    <use xlink:href="#gear" y="6"/>
+    <path d="M106.685 29.396h-4v6h4Z
+             M106.685 92.604h-4v6h4Z
+             M21.315 92.604h4v6h-4Z
+             M21.315 29.396h4v6h-4Z"/>
   </g>
-  <use xlink:href="#gear" fill="#f3f5fa"/>
+  <path fill="url(#bore)" d="M43 61a21 21 0 0 1 42 0v6a21 21 0 0 0 -42 0Z"/>
+  <use xlink:href="#gear" fill="#ffffff"/>
   <g clip-path="url(#front)">
-    <use xlink:href="#gear" y="1" fill="url(#face)"/>
+    <use xlink:href="#gear" y="1.8" fill="url(#steel)"/>
+    <circle cx="64" cy="61" r="22.5" fill="none" stroke="url(#cut)" stroke-width="3"/>
   </g>
 </svg>
