@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="case">
+      <stop stop-color="#7b808b"/>
+      <stop offset=".055" stop-color="#a6acb6"/>
+      <stop offset=".11" stop-color="#818692"/>
+      <stop offset=".89" stop-color="#818692"/>
+      <stop offset=".945" stop-color="#a6acb6"/>
+      <stop offset="1" stop-color="#737985"/>
+    </linearGradient>
+    <linearGradient id="aluminium" x2="0" y2="1">
+      <stop stop-color="#e6e9ee"/>
+      <stop offset="1" stop-color="#bec5cf"/>
+    </linearGradient>
+    <linearGradient id="platter" x1="0" y1="0" x2="1" y2=".6">
+      <stop stop-color="#b1b9c5"/>
+      <stop offset=".55" stop-color="#d1d7e0"/>
+      <stop offset="1" stop-color="#b8c0cc"/>
+    </linearGradient>
+    <linearGradient id="straw" x1=".34" y1=".14" x2=".74" y2=".9">
+      <stop stop-color="#fff077"/>
+      <stop offset=".48" stop-color="#ffda3e"/>
+      <stop offset="1" stop-color="#ffc526"/>
+    </linearGradient>
+    <linearGradient id="binding" x1=".15" y1="1" x2=".85" y2="0">
+      <stop stop-color="#da243b"/>
+      <stop offset=".55" stop-color="#ff5959"/>
+      <stop offset="1" stop-color="#e22c3e"/>
+    </linearGradient>
+    <path id="drive" d="M9 72Q9 70 10 67L23 27Q25 21 31 21H97Q103 21 105 27L118 67Q119 70 119 72V95Q119 104 110 104H18Q9 104 9 95Z"/>
+    <clipPath id="on-drive"><use xlink:href="#drive"/></clipPath>
+    <g id="vent">
+      <rect width="4" height="13" rx="2" fill="#b6bbc4"/>
+      <rect width="4" height="11.5" rx="2" fill="#484d58"/>
+      <path d="M0 4V2a2 2 0 0 1 4 0v2a2 2 0 0 0-4 0" fill="#303641"/>
+    </g>
+    <g id="screw">
+      <ellipse cy="1.5" rx="3.5" ry="2.6" fill="#f3f5f8"/>
+      <ellipse rx="3.5" ry="2.6" fill="#99a1ae"/>
+    </g>
+    <path id="handle" fill-rule="evenodd" d="M18 22C10 9 28 0 34 12L48 43L37 49ZM29 16a3.5 3.5 0 1 0-7 0 3.5 3.5 0 1 0 7 0Z"/>
+    <clipPath id="wood"><use xlink:href="#handle" clip-rule="evenodd"/></clipPath>
+    <path id="bristles" d="M35 61L56 47C69 47 79 74 97 86Q99 87 97 89C85 102 66 114 53 115Q51 115 50 114C39 103 33 81 35 61Z"/>
+    <clipPath id="on-brush"><use xlink:href="#bristles"/></clipPath>
+    <path id="band" d="M29 55L55 40Q58 38.27 59.73 41.27L62.73 46.47Q64.46 49.47 61.46 51.2L35.46 66.2Q32.46 67.93 30.73 64.93L27.73 59.73Q26 56.73 29 55Z"/>
+    <clipPath id="on-band"><use xlink:href="#band"/></clipPath>
+    <filter id="cast" x="-30%" y="-25%" width="160%" height="160%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="2.4"/>
+    </filter>
+  </defs>
+
+  <use xlink:href="#drive" fill="url(#case)"/>
+  <path d="M9 72Q9 70 10 67L23 27Q25 21 31 21H97Q103 21 105 27L118 67Q119 70 119 72Q119 79 111 79H17Q9 79 9 72Z" fill="#fafbff"/>
+  <path d="M11.5 71L25.5 28Q27 23.5 31.5 23.5H96.5Q101 23.5 102.5 28L116.5 71Q117.5 76.5 111 76.5H17Q10.5 76.5 11.5 71Z" fill="url(#aluminium)"/>
+  <ellipse cx="64" cy="51" rx="35" ry="20" fill="#f5f7fa"/>
+  <ellipse cx="64" cy="49" rx="35" ry="20" fill="url(#platter)"/>
+  <ellipse cx="64" cy="49" rx="9" ry="5.5" fill="#9fa8b6"/>
+  <ellipse cx="64" cy="47" rx="9" ry="5.5" fill="#e9edf3"/>
+  <use xlink:href="#screw" x="95" y="30"/>
+  <use xlink:href="#screw" x="22" y="68"/>
+  <use xlink:href="#screw" x="106" y="68"/>
+  <rect x="18" y="87" width="16" height="8" rx="4" fill="#b6bbc4"/>
+  <rect x="18" y="86" width="16" height="8" rx="4" fill="#434953"/>
+  <rect x="20" y="88" width="12" height="4" rx="2" fill="#6ff3bd"/>
+  <use xlink:href="#vent" x="100" y="85"/>
+  <use xlink:href="#vent" x="108" y="85"/>
+
+  <g clip-path="url(#on-drive)">
+    <g fill="#272238" opacity=".48" filter="url(#cast)">
+      <use xlink:href="#handle" y="7"/>
+      <path d="M23 55L53 38L60 54L34 69Z"/>
+      <use xlink:href="#band" y="7"/>
+      <use xlink:href="#bristles" y="7"/>
+    </g>
+  </g>
+  <path d="M16.02 16L20 11H31L33 15L48 47L37 54L18 27Q16.02 24.2 16.02 21ZM29 19a3.5 3.5 0 1 0-7 0 3.5 3.5 0 1 0 7 0Z" fill-rule="evenodd" fill="#88401b"/>
+  <use xlink:href="#handle" fill="#ffc777"/>
+  <g clip-path="url(#wood)">
+    <use xlink:href="#handle" y="2" fill="#dc8734"/>
+  </g>
+  <path d="M23 47V49L34 61L57 47L52 32Z" fill="#d48c08"/>
+  <path d="M23 47L52 30L56 43L33 57Z" fill="#fff5a1"/>
+  <path d="M26 48L50.5 33.5L56 43L33 57Z" fill="#ffdb3e"/>
+
+  <path d="M34.6 70L98 87.5V93.5Q98 94 97 95C85 108 66 120 53 121Q51 121 50 120C39 109 34.6 87 34.6 70Z" fill="#c87d06"/>
+  <use xlink:href="#bristles" fill="url(#straw)"/>
+  <g clip-path="url(#on-brush)">
+    <use xlink:href="#bristles" fill="none" stroke="#fff4a1" stroke-width="4"/>
+    <path d="M41 68Q46 97 61 115H56Q44 99 41 68ZM46 65Q57 92 73 111L68 113Q55 93 46 65ZM51 62Q68 86 85 104L80 107Q64 86 51 62ZM56 58Q78 82 96 94L91 97Q74 83 56 58Z" fill="#e4a209"/>
+    <use xlink:href="#band" y="5" fill="#e29b00"/>
+  </g>
+  <path fill="#a6192a" d="M27.1 58V61L31 62L63.36 51V48L60 45Z"/>
+  <use xlink:href="#band" y="3" fill="#a6192a"/>
+  <use xlink:href="#band" fill="#ff9b91"/>
+  <g clip-path="url(#on-band)">
+    <use xlink:href="#band" y="2" fill="url(#binding)"/>
+  </g>
+</svg>

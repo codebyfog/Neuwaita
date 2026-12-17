@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="wall">
+      <stop stop-color="#a92132"/>
+      <stop offset=".1" stop-color="#ad2032"/>
+      <stop offset=".89" stop-color="#ad2032"/>
+      <stop offset=".95" stop-color="#d83b42"/>
+      <stop offset="1" stop-color="#a92132"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop stop-color="#ffc2bd"/>
+      <stop offset="1" stop-color="#f57977"/>
+    </linearGradient>
+    <linearGradient id="vanes" x2="0" y2="1">
+      <stop stop-color="#a6a5b4"/>
+      <stop offset="1" stop-color="#716e83"/>
+    </linearGradient>
+    <path id="blade" d="M-3 0C-10-10-7-18 0-18Q3.5-18 6-17Q8-16 6-14.5C1-10 0-6 0 0Z"/>
+    <g id="fan">
+      <circle cy="2" r="22" fill="#ff807e"/>
+      <circle r="22" fill="#17151f"/>
+      <circle cy="1.5" r="20.5" fill="#302d3c"/>
+      <g fill="url(#vanes)">
+        <use xlink:href="#blade"/>
+        <use xlink:href="#blade" transform="rotate(72)"/>
+        <use xlink:href="#blade" transform="rotate(144)"/>
+        <use xlink:href="#blade" transform="rotate(216)"/>
+        <use xlink:href="#blade" transform="rotate(288)"/>
+      </g>
+      <circle cy="1.5" r="5.5" fill="#474553"/>
+      <circle r="5.5" fill="#ceccd7"/>
+    </g>
+    <path id="connector" d="M32 94H46V104Q46 106 44 106H34Q32 106 32 104ZM51 94H96V104Q96 106 94 106H53Q51 106 51 104Z"/>
+  </defs>
+
+  <use xlink:href="#connector" y="2.5" fill="#b9720b"/>
+  <use xlink:href="#connector" fill="#ffc84c"/>
+  <rect x="11" y="33" width="110" height="65" rx="11" fill="url(#wall)"/>
+  <rect x="11" y="25" width="110" height="65" rx="11" fill="url(#rim)"/>
+  <rect x="13" y="27" width="106" height="61" rx="9" fill="#d93f4a"/>
+  <use xlink:href="#fan" x="42" y="57"/>
+  <use xlink:href="#fan" x="92" y="57"/>
+
+  <path fill="#71717c" d="M5 22H13Q15 22 15 24V109Q15 111 13 111H10Q8 111 8 109V30H5Q3 30 3 28V24Q3 22 5 22Z"/>
+  <path fill="#bebec8" d="M5 22H13V106Q13 108 11 108H8V27H5Q3 27 3 25V24Q3 22 5 22Z"/>
+</svg>
