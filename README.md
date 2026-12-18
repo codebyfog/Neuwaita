@@ -7,7 +7,7 @@ This repository continues the project from the last public version ([commit 31e9
 > [!NOTE]
 > This project is maintained with the help of [Claude Code](https://claude.com/claude-code), Anthropic's AI coding assistant.
 
-![Showcase](img/Showcase.png)
+![192 Neuwaita application icons, including alternate and dark variants](img/Showcase.svg)
 
 ![Mimes](img/Mimes.png)
 
