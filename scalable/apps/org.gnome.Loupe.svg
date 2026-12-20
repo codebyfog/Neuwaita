@@ -1,116 +1,106 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
   <defs>
     <linearGradient id="paper" x2="0" y2="1">
-      <stop stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#e7e9f0"/>
+      <stop stop-color="#fdfdfe"/>
+      <stop offset="1" stop-color="#ebebf0"/>
     </linearGradient>
     <linearGradient id="edge">
-      <stop stop-color="#9c9eaa"/>
-      <stop offset="0.08" stop-color="#c6c8d0"/>
-      <stop offset="0.16" stop-color="#a7abb7"/>
-      <stop offset="0.84" stop-color="#a7abb7"/>
-      <stop offset="0.92" stop-color="#c6c8d0"/>
-      <stop offset="1" stop-color="#9c9eaa"/>
+      <stop stop-color="#a2a2ae"/>
+      <stop offset=".055" stop-color="#cccdd5"/>
+      <stop offset=".11" stop-color="#aeb0be"/>
+      <stop offset=".89" stop-color="#aeb0be"/>
+      <stop offset=".945" stop-color="#cccdd5"/>
+      <stop offset="1" stop-color="#a2a2ae"/>
     </linearGradient>
-    <linearGradient id="sky" x1=".18" x2=".52" y2=".87">
-      <stop stop-color="#355fce"/>
-      <stop offset="0.34" stop-color="#9761de"/>
-      <stop offset="0.68" stop-color="#ef81ab"/>
-      <stop offset="1" stop-color="#ffc276"/>
+    <linearGradient id="sky" x1="28" y1="20" x2="82" y2="73" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1e73df"/>
+      <stop offset=".47" stop-color="#b15dd0"/>
+      <stop offset=".73" stop-color="#ec858e"/>
+      <stop offset="1" stop-color="#ffa348"/>
     </linearGradient>
     <linearGradient id="sun" x2="0" y2="1">
-      <stop stop-color="#fffbc5"/>
-      <stop offset="1" stop-color="#ffda77"/>
+      <stop stop-color="#fff9fa" stop-opacity=".93"/>
+      <stop offset="1" stop-color="#fff0df" stop-opacity=".04"/>
     </linearGradient>
-    <linearGradient id="ridge" x2="0" y2="1">
-      <stop stop-color="#c85a9e"/>
-      <stop offset="1" stop-color="#833f99"/>
+    <linearGradient id="hillside" x2="0" y2="1">
+      <stop stop-color="#fff" stop-opacity=".58"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".26"/>
     </linearGradient>
-    <linearGradient id="peak" x2="0" y2="1">
-      <stop stop-color="#7860db"/>
-      <stop offset="1" stop-color="#383791"/>
-    </linearGradient>
-    <linearGradient id="shade" x2="0" y2="1">
-      <stop stop-color="#6054c8"/>
-      <stop offset="1" stop-color="#2b2779"/>
-    </linearGradient>
-    <linearGradient id="foothills" x2="0" y2="1">
-      <stop stop-color="#5849c4"/>
-      <stop offset="1" stop-color="#31245e"/>
+    <linearGradient id="steel" x2="0" y2="1">
+      <stop stop-color="#838490"/>
+      <stop offset=".55" stop-color="#656573"/>
+      <stop offset="1" stop-color="#50505f"/>
     </linearGradient>
     <linearGradient id="rim" x2="0" y2="1">
-      <stop stop-color="#81899d"/>
-      <stop offset="0.37" stop-color="#4d556b"/>
-      <stop offset="1" stop-color="#414961"/>
+      <stop stop-color="#d2d3df"/>
+      <stop offset=".55" stop-color="#737381"/>
+      <stop offset="1" stop-color="#494859"/>
     </linearGradient>
-    <linearGradient id="bevel" x2="0" y2="1">
-      <stop stop-color="#cbd2df"/>
-      <stop offset="0.4" stop-color="#71778c"/>
-      <stop offset="1" stop-color="#626884"/>
+    <linearGradient id="inner" x2="0" y2="1">
+      <stop stop-color="#262434"/>
+      <stop offset=".49" stop-color="#4e4b60"/>
+      <stop offset="1" stop-color="#cecfdb"/>
     </linearGradient>
-    <linearGradient id="recess" x2="0" y2="1">
-      <stop stop-color="#161a30"/>
-      <stop offset="0.5" stop-color="#303249"/>
-      <stop offset="1" stop-color="#bec7d9"/>
+    <linearGradient id="grip" x1="13" y1="97" x2="22" y2="106" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#93929f"/>
+      <stop offset=".36" stop-color="#838390"/>
+      <stop offset=".74" stop-color="#71717e"/>
+      <stop offset="1" stop-color="#60606f"/>
     </linearGradient>
-    <linearGradient id="grip">
-      <stop stop-color="#464e65"/>
-      <stop offset="0.28" stop-color="#6a728b"/>
-      <stop offset="1" stop-color="#393e55"/>
-    </linearGradient>
-    <linearGradient id="collar">
-      <stop stop-color="#35394a"/>
-      <stop offset="0.45" stop-color="#565c70"/>
-      <stop offset="1" stop-color="#303346"/>
-    </linearGradient>
-    <filter id="shadow" x="-40%" y="-40%" width="180%" height="200%" color-interpolation-filters="sRGB">
-      <feGaussianBlur stdDeviation="1.65"/>
+    <filter id="cast" x="-.25" y="-.25" width="1.5" height="1.5" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.8"/>
     </filter>
-    <clipPath id="photo"><rect x="20" y="16" width="88" height="78" rx="6"/></clipPath>
-    <clipPath id="glass"><circle cx="49" cy="68" r="25.5"/></clipPath>
-    <g id="scene">
-      <rect x="20" y="16" width="88" height="78" fill="url(#sky)"/>
-      <circle cx="86" cy="36" r="11" fill="url(#sun)"/>
-      <path fill="url(#ridge)" d="M20 85L55 76L78 55Q82 51 86 55L108 75V94H20Z"/>
-      <path fill="url(#peak)" d="M20 82L45 57Q49 53 53 57L90 94H20Z"/>
-      <path fill="url(#shade)" d="M49 55Q51 55 53 57L90 94H61L49 67Z"/>
-      <path fill="#f8efff" d="M35 67L45 57Q49 53 53 57L63 67L55 65L50 69L44 64Z"/>
-      <path fill="url(#foothills)" d="M37 94L72 76Q76 74 80 75L88 77Q90 77.5 92 76L108 65V94Z"/>
+    <clipPath id="prints">
+      <rect x="13" y="10" width="102" height="106" rx="10"/>
+      <rect x="13.5" y="12" width="101" height="103" rx="10" transform="rotate(14 64 62)"/>
+    </clipPath>
+    <clipPath id="photo"><rect x="20" y="17" width="88" height="72" rx="4.5"/></clipPath>
+    <clipPath id="lens"><circle cx="51" cy="71" r="26.5"/></clipPath>
+    <g id="landscape">
+      <rect x="20" y="17" width="88" height="80" fill="url(#sky)"/>
+      <circle cx="85" cy="39" r="10.5" fill="url(#sun)"/>
+      <path d="M20 78 36 62Q42 56 48 62L83 97H20Z" fill="url(#hillside)"/>
+      <path d="M33 97 62 68Q68 62 74 68L103 97Z" fill="#fff6ec" opacity=".36"/>
     </g>
+    <path id="handle" d="M15.1 115.4a5.94 5.94 0 0 1-8.4-8.4l10.7-10.7a5.94 5.94 0 0 1 8.4 8.4Z"/>
+    <path id="neck" d="M18 100 29 89 34 94 23 105Z"/>
   </defs>
-  <g transform="rotate(12 64 62)">
-    <rect x="14" y="15" width="100" height="100" rx="11" fill="#959bad"/>
-    <rect x="14" y="11" width="100" height="100" rx="11" fill="#d6dcea"/>
-    <rect x="15.5" y="13" width="97" height="97" rx="10" fill="#bdc5d5"/>
+
+  <!-- Two photo prints -->
+  <g transform="rotate(14 64 62)">
+    <rect x="13.5" y="16" width="101" height="99" rx="10" fill="#a1a2b0"/>
+    <rect x="13.5" y="12" width="101" height="99" rx="10" fill="#ececf3"/>
+    <rect x="15.5" y="14" width="97" height="95" rx="8.5" fill="#c6c8d4"/>
   </g>
-  <rect x="14" y="15" width="100" height="100" rx="11" fill="url(#edge)"/>
-  <rect x="14" y="10" width="100" height="100" rx="11" fill="#fff"/>
-  <rect x="15.5" y="12" width="97" height="97" rx="10" fill="url(#paper)"/>
+  <rect x="13" y="15" width="102" height="101" rx="10" fill="url(#edge)"/>
+  <rect x="13" y="10" width="102" height="101" rx="10" fill="#fff"/>
+  <rect x="15" y="12" width="98" height="97" rx="8.5" fill="url(#paper)"/>
   <g clip-path="url(#photo)">
-    <use xlink:href="#scene"/>
+    <use xlink:href="#landscape"/>
   </g>
-  <g fill="#1a122f" opacity=".31" filter="url(#shadow)" transform="translate(0 5)">
-    <path fill-rule="evenodd" d="M18 68a31 31 0 1 0 62 0a31 31 0 1 0 -62 0M25 68a24 24 0 1 0 48 0a24 24 0 1 0 -48 0Z"/>
-    <path stroke="#1a122f" stroke-linecap="round" stroke-width="9" d="M23 94L10 107"/>
+
+  <!-- The magnifier casts a single shadow across the print. -->
+  <g clip-path="url(#prints)">
+    <g transform="translate(0 5)" filter="url(#cast)" opacity=".32" fill="#211931">
+      <circle cx="51" cy="71" r="31.5"/>
+      <use xlink:href="#neck"/>
+      <use xlink:href="#handle"/>
+    </g>
   </g>
-  <g transform="translate(0 2.5) rotate(45 49 68)">
-    <rect x="46.5" y="96" width="5" height="15" fill="#202234"/>
-    <rect x="44" y="103" width="10" height="27" rx="5" fill="#202135"/>
-  </g>
-  <g transform="rotate(45 49 68)">
-    <rect x="46.5" y="96" width="5" height="15" fill="url(#collar)"/>
-    <rect x="44" y="103" width="10" height="27" rx="5" fill="url(#grip)"/>
-    <path d="M46.6 107V124" stroke="#eef4ff" opacity=".4" stroke-width="1.6" stroke-linecap="round"/>
-  </g>
-  <circle cx="49" cy="71" r="31" fill="#22243a"/>
-  <circle cx="49" cy="68" r="31" fill="url(#bevel)"/>
-  <circle cx="49" cy="68.75" r="30.25" fill="url(#rim)"/>
-  <circle cx="49" cy="68" r="27" fill="url(#recess)"/>
-  <g clip-path="url(#glass)">
-    <use xlink:href="#scene" transform="translate(49 68) scale(1.29) translate(-49 -68)"/>
-    <path fill="#cdebff" opacity=".12" d="M23 42H75V94H23Z"/>
-    <path fill="#fff" opacity=".2" d="M20 69L52 37H68L20 85Z"/>
-    <path fill="#fff" opacity=".08" d="M22 91L72 41H77V49L27 99Z"/>
-    <path fill="none" stroke="#fff" stroke-linecap="round" stroke-width="2.5" opacity=".77" d="M30 58A21.5 21.5 0 0 1 44 47"/>
+  <use xlink:href="#neck" y="2.5" fill="#292637"/>
+  <use xlink:href="#neck" fill="#484757"/>
+  <use xlink:href="#handle" y="2.5" fill="#3c3b49"/>
+  <use xlink:href="#handle" fill="url(#grip)"/>
+  <path d="M9 109 19.6 98.4" fill="none" stroke="#e5e6ef" stroke-width="1.8" stroke-linecap="round" opacity=".53"/>
+
+  <path d="M19.5 71a31.5 31.5 0 0 1 63 0v3a31.5 31.5 0 0 1-63 0Z" fill="#302e40"/>
+  <circle cx="51" cy="71" r="31.5" fill="url(#rim)"/>
+  <circle cx="51" cy="71.75" r="30.5" fill="url(#steel)"/>
+  <circle cx="51" cy="71" r="28" fill="url(#inner)"/>
+  <g clip-path="url(#lens)">
+    <use xlink:href="#landscape" transform="translate(51 71) scale(1.24) translate(-51 -71)"/>
+    <circle cx="51" cy="71" r="26.5" fill="#ecf5ff" opacity=".045"/>
+    <path d="M23 77 58 42H72L23 91Z" fill="#fff" opacity=".075"/>
+    <path d="M34.8 54.8a22.9 22.9 0 0 1 15.6-6.7" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".7"/>
   </g>
 </svg>
