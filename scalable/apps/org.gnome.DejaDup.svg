@@ -1,90 +1,88 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
   <defs>
-    <linearGradient id="wall" x1="9" y1="0" x2="119" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#272430"/>
-      <stop offset=".3" stop-color="#272430"/>
-      <stop offset=".5" stop-color="#4f4b5d"/>
-      <stop offset=".7" stop-color="#272430"/>
-      <stop offset="1" stop-color="#272430"/>
+    <linearGradient id="base">
+      <stop stop-color="#322e3d"/>
+      <stop offset=".055" stop-color="#5a5665"/>
+      <stop offset=".11" stop-color="#322e3d"/>
+      <stop offset=".89" stop-color="#322e3d"/>
+      <stop offset=".945" stop-color="#5a5665"/>
+      <stop offset="1" stop-color="#322e3d"/>
     </linearGradient>
-    <linearGradient id="rim" x1="64" y1="5" x2="64" y2="115" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#b6b3c2"/>
-      <stop offset=".55" stop-color="#6a6677"/>
-      <stop offset="1" stop-color="#4a4656"/>
+    <linearGradient id="edge" x2="0" y2="1">
+      <stop stop-color="#aaa7b5"/>
+      <stop offset=".5" stop-color="#777383"/>
+      <stop offset="1" stop-color="#575362"/>
     </linearGradient>
-    <linearGradient id="face" x1="64" y1="7.4" x2="64" y2="112.6" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#615d6e"/>
-      <stop offset=".55" stop-color="#494555"/>
-      <stop offset="1" stop-color="#363240"/>
+    <linearGradient id="case" x2="0" y2="1">
+      <stop stop-color="#686473"/>
+      <stop offset="1" stop-color="#45414f"/>
     </linearGradient>
-    <linearGradient id="door-rim" x1="64" y1="16.4" x2="64" y2="103.6" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#ebe9f0"/>
-      <stop offset=".45" stop-color="#b2afbb"/>
-      <stop offset=".72" stop-color="#7c7986"/>
-      <stop offset="1" stop-color="#55515f"/>
+    <linearGradient id="door-edge" x2="0" y2="1">
+      <stop stop-color="#e6e4eb"/>
+      <stop offset=".6" stop-color="#aca9b4"/>
+      <stop offset="1" stop-color="#76727e"/>
     </linearGradient>
-    <radialGradient id="door-face" cx="52" cy="46" r="52" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#b0adb8"/>
-      <stop offset=".55" stop-color="#918e99"/>
-      <stop offset="1" stop-color="#6e6b77"/>
-    </radialGradient>
-    <linearGradient id="spoke-a" x1="66.333" y1="57.667" x2="61.667" y2="62.333" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#c8c5d0"/>
-      <stop offset=".351" stop-color="#ffffff"/>
-      <stop offset=".602" stop-color="#9d9aa7"/>
-      <stop offset="1" stop-color="#74717e"/>
+    <linearGradient id="door" x2="0" y2="1">
+      <stop stop-color="#afacb5"/>
+      <stop offset="1" stop-color="#827f8c"/>
     </linearGradient>
-    <linearGradient id="spoke-b" x1="61.667" y1="57.667" x2="66.333" y2="62.333" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#c8c5d0"/>
-      <stop offset=".351" stop-color="#ffffff"/>
-      <stop offset=".602" stop-color="#9d9aa7"/>
-      <stop offset="1" stop-color="#74717e"/>
+    <linearGradient id="silver" x2="0" y2="1">
+      <stop stop-color="#f9f8fb"/>
+      <stop offset=".48" stop-color="#d9d7df"/>
+      <stop offset="1" stop-color="#aaa7b4"/>
     </linearGradient>
-    <linearGradient id="hub-ring" x1="64" y1="53.4" x2="64" y2="66.6" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#dedce4"/>
-      <stop offset="1" stop-color="#7b7885"/>
+    <linearGradient id="metal">
+      <stop stop-color="#c0bdca"/>
+      <stop offset=".35" stop-color="#fff"/>
+      <stop offset=".68" stop-color="#d3d1dc"/>
+      <stop offset="1" stop-color="#9794a4"/>
     </linearGradient>
-    <filter id="wheel-shadow" x="-0.4" y="-0.4" width="1.8" height="1.8" color-interpolation-filters="sRGB">
-      <feGaussianBlur stdDeviation="1"/>
+    <linearGradient id="left" xlink:href="#metal" x1="65.5" y1="73.402" x2="62.5" y2="78.598" gradientUnits="userSpaceOnUse"/>
+    <linearGradient id="right" xlink:href="#metal" x1="62.5" y1="73.402" x2="65.5" y2="78.598" gradientUnits="userSpaceOnUse"/>
+    <linearGradient id="lower" xlink:href="#metal" x1="61" y1="76" x2="67" y2="76" gradientUnits="userSpaceOnUse"/>
+    <filter id="shadow" x="-.3" y="-.3" width="1.6" height="1.6" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.1"/>
     </filter>
-    <linearGradient id="hinge-metal" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#c0bfbc"/>
-      <stop offset=".35" stop-color="#ffffff"/>
-      <stop offset=".7" stop-color="#9a9996"/>
-      <stop offset="1" stop-color="#77767b"/>
-    </linearGradient>
-    <filter id="hinge-shadow" x="-0.5" y="-0.5" width="2" height="2" color-interpolation-filters="sRGB">
-      <feGaussianBlur stdDeviation=".35"/>
-    </filter>
+    <g id="hinge">
+      <path d="M23.5 32a3.5 1.2 0 0 1 7 0v14h-7Z" fill="url(#metal)"/>
+      <path fill="#393543" d="M23.5 38a3.5 1.2 0 0 1 7 0v2.3a3.5 1.2 0 0 0-7 0Z
+        M23.5 46a3.5 1.2 0 0 1 7 0H28v1.15a3.5 1.2 0 0 1-4.5-1.15Z"/>
+    </g>
+    <path id="ticks" d="M64 26v6M79 41h-6M64 56v-6M49 41h6"/>
+    <path id="handle" d="M47.55 66.5 64 76 80.45 66.5M64 76v17"/>
   </defs>
 
-  <!-- disc base -->
-  <path d="M9 60a55 55 0 0 1 110 0v8a55 55 0 0 1-110 0Z" fill="url(#wall)"/>
-  <circle cx="64" cy="60" r="55" fill="url(#rim)"/>
-  <circle cx="64" cy="60" r="52.6" fill="url(#face)"/>
+  <rect x="19" y="15.5" width="90" height="105" rx="11" fill="url(#base)"/>
+  <rect x="19" y="7.5" width="90" height="105" rx="11" fill="url(#edge)"/>
+  <rect x="21" y="9.5" width="86" height="101" rx="9" fill="url(#case)"/>
 
-  <!-- clean round vault door -->
-  <circle cx="64" cy="60" r="44.6" fill="#211e28"/>
-  <circle cx="64" cy="60" r="43.6" fill="url(#door-rim)"/>
-  <circle cx="64" cy="60" r="41" fill="url(#door-face)"/>
-  <!-- single subtle hinge -->
-  <ellipse cx="20.9" cy="67.55" rx="3.5" ry="1.3" fill="#24212c" opacity=".62" filter="url(#hinge-shadow)"/>
-  <rect x="17.9" y="52.5" width="6" height="15" rx="2.1" fill="url(#hinge-metal)"/>
-  <clipPath id="hinge-a-single-clip"><rect x="17.9" y="52.5" width="6" height="15" rx="2.1"/></clipPath>
-  <g clip-path="url(#hinge-a-single-clip)">
-    <rect x="17.9" y="59.3" width="6" height="2.3" fill="#2e2b38"/>
-    <rect x="17.9" y="61.65" width="6" height=".55" fill="#dedce4" opacity=".4"/>
-  </g>
+  <rect x="27" y="16" width="74" height="90" rx="6" fill="#322e3c"/>
+  <rect x="28" y="17" width="72" height="86" rx="5" fill="url(#door-edge)"/>
+  <rect x="30" y="19" width="68" height="82" rx="3.5" fill="url(#door)"/>
+  <use xlink:href="#hinge"/>
+  <use xlink:href="#hinge" y="42"/>
 
-  <!-- X wheel handle -->
-  <g fill="none" stroke="#000000" stroke-opacity=".35" stroke-width="5.6" stroke-linecap="round" filter="url(#wheel-shadow)" transform="translate(0 2.5)">
-    <path d="M50.21 46.21L77.79 73.79M77.79 46.21L50.21 73.79"/>
+  <!-- Combination dial -->
+  <circle cx="64" cy="45" r="16" fill="#302b3b" opacity=".45" filter="url(#shadow)"/>
+  <circle cx="64" cy="43.5" r="16" fill="#5b5766"/>
+  <circle cx="64" cy="41" r="16" fill="url(#silver)"/>
+  <g stroke="#74707e" stroke-width="2.6">
+    <use xlink:href="#ticks"/>
+    <use xlink:href="#ticks" transform="rotate(30 64 41)"/>
+    <use xlink:href="#ticks" transform="rotate(60 64 41)"/>
   </g>
-  <g fill="none" stroke-width="5.6" stroke-linecap="round">
-    <path d="M50.21 46.21L77.79 73.79" stroke="url(#spoke-a)"/>
-    <path d="M77.79 46.21L50.21 73.79" stroke="url(#spoke-b)"/>
+  <circle cx="64" cy="41" r="7.5" fill="#403c4a"/>
+  <circle cx="64" cy="41" r="4.5" fill="url(#silver)"/>
+
+  <!-- Three-spoke handle -->
+  <circle cx="64" cy="77" r="8" fill="#423e4c"/>
+  <g stroke-linecap="round" fill="none" stroke-width="6">
+    <use xlink:href="#handle" stroke="#262232" opacity=".6" transform="translate(0 3.5)" filter="url(#shadow)"/>
+    <use xlink:href="#handle" stroke="#5c5867" transform="translate(0 2)"/>
+    <path d="M64 76v17" stroke="url(#lower)"/>
+    <path d="M47.55 66.5 64 76" stroke="url(#left)"/>
+    <path d="M80.45 66.5 64 76" stroke="url(#right)"/>
   </g>
-  <circle cx="64" cy="60" r="7.2" fill="#2e2b38"/>
-  <circle cx="64" cy="60" r="5.7" fill="url(#hub-ring)"/>
-  <circle cx="64" cy="60" r="4" fill="#f6f5f4"/>
+  <circle cx="64" cy="77.5" r="6" fill="#918e9d"/>
+  <circle cx="64" cy="76" r="6" fill="#faf9fc"/>
 </svg>
