@@ -1,67 +1,68 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
   <defs>
-    <path id="ribbon-violet" d="M27.7 5.5 L97.29 45.68 A6.01 6.01 0 0 1 100.3 50.89 L100.3 64.25 C100.3 65.33 100.01 66.36 99.49 67.26 C99.49 67.26 44.25 35.37 30.68 27.53 A5.96 5.96 0 0 1 27.7 22.37 Z"/>
-    <path id="ribbon-cyan-dark" d="M97.32 97.5 A5.96 5.96 0 0 1 100.3 102.67 L100.3 119.54 L30.71 79.36 A6.01 6.01 0 0 1 27.7 74.15 L27.7 60.78 C27.7 59.71 27.99 58.68 28.51 57.78 C28.51 57.78 83.75 89.67 97.32 97.5"/>
-    <path id="ribbon-cyan-light" d="M34.4 73.76 A4.42 4.42 0 0 0 32.77 75.39 C31.55 77.49 32.26 80.22 34.35 81.46 L34.35 81.46 L30.71 79.36 A6.01 6.01 0 0 1 27.7 74.15 L27.7 60.78 C27.7 58.63 28.85 56.65 30.71 55.58 L93.6 19.27 L93.63 19.25 A4.41 4.41 0 0 0 95.23 17.64 C96.45 15.53 95.74 12.81 93.65 11.57 L93.65 11.57 L97.29 13.67 A6.01 6.01 0 0 1 100.3 18.88 L100.3 32.24 C100.3 34.39 99.15 36.38 97.29 37.45 L93.55 39.61 L93.6 39.58 Z"/>
-    <path id="ribbon-lavender" d="M34.4 105.77 A4.43 4.43 0 0 0 32.77 107.39 C31.55 109.5 32.26 112.23 34.35 113.47 L34.35 113.47 L30.71 111.37 A6.01 6.01 0 0 1 27.7 106.16 L27.7 92.79 C27.7 90.65 28.85 88.66 30.71 87.59 L93.6 51.28 L93.63 51.26 C94.27 50.88 94.83 50.34 95.23 49.65 C96.45 47.54 95.74 44.82 93.65 43.58 L93.65 43.58 L97.29 45.68 A6.01 6.01 0 0 1 100.3 50.89 L100.3 64.25 C100.3 66.4 99.15 68.39 97.29 69.46 L93.55 71.62 L93.6 71.59 Z"/>
-    <clipPath id="clip-0"><use xlink:href="#ribbon-violet"/></clipPath>
-    <clipPath id="clip-1"><use xlink:href="#ribbon-cyan-dark"/></clipPath>
-    <clipPath id="clip-2"><use xlink:href="#ribbon-cyan-light"/></clipPath>
-    <clipPath id="clip-3"><use xlink:href="#ribbon-lavender"/></clipPath>
-    <clipPath id="below-1">
-      <use xlink:href="#ribbon-violet"/>
-      <use xlink:href="#ribbon-violet" y="3"/>
+    <linearGradient id="violet">
+      <stop stop-color="#776fd0"/>
+      <stop offset=".56" stop-color="#6b62c1"/>
+      <stop offset=".86" stop-color="#6a60bd"/>
+      <stop offset="1" stop-color="#594fa7"/>
+    </linearGradient>
+    <linearGradient id="blue">
+      <stop stop-color="#369fbe"/>
+      <stop offset=".16" stop-color="#52bede"/>
+      <stop offset=".43" stop-color="#4dbada"/>
+      <stop offset="1" stop-color="#57c5e3"/>
+    </linearGradient>
+    <linearGradient id="aqua">
+      <stop stop-color="#6acfdc"/>
+      <stop offset=".13" stop-color="#81dce8"/>
+      <stop offset=".84" stop-color="#81dce8"/>
+      <stop offset="1" stop-color="#69cdda"/>
+    </linearGradient>
+    <linearGradient id="lilac">
+      <stop stop-color="#906fc4"/>
+      <stop offset=".14" stop-color="#a381d4"/>
+      <stop offset=".83" stop-color="#a381d4"/>
+      <stop offset="1" stop-color="#9272c4"/>
+    </linearGradient>
+    <path id="top" d="M27.7 5.5 97.29 45.68a6 6 0 0 1 3.01 5.21v13.36q0 1.62-.81 3.01L30.7 27.53a6 6 0 0 1-3-5.2Z"/>
+    <path id="bottom" d="M100.3 119.54 30.71 79.36a6 6 0 0 1-3.01-5.21V60.79q0-1.62.81-3.01L97.3 97.51a6 6 0 0 1 3 5.2Z"/>
+    <path id="fold" d="M93.65 11.57 97.3 13.68a6 6 0 0 1 3 5.2v13.36a6 6 0 0 1-3 5.2L34.4 73.76c-2.25 1.3-3.05 4.12-2.27 6.42L30.7 79.35a6 6 0 0 1-3-5.2V60.78a6 6 0 0 1 3-5.2L93.6 19.27c2.96-1.71 3-5.94.05-7.7Z"/>
+    <path id="wall" d="M27.7 70v5.85a6 6 0 0 0 3 5.2l3.65 2.11C31.71 81.2 31.64 77.05 34.4 75.46L97.3 39.14a6 6 0 0 0 3-5.2V30Z"/>
+    <path id="lip" d="M27.7 61.78a6 6 0 0 1 3-5.2L93.6 20.27C97.78 17.87 97.05 13.6 93.65 11.57c2.95 1.76 2.91 5.99-.05 7.7L30.7 55.58a6 6 0 0 0-3 5.2Z"/>
+    <clipPath id="top-face"><use xlink:href="#top"/></clipPath>
+    <clipPath id="bottom-face"><use xlink:href="#bottom"/></clipPath>
+    <clipPath id="back">
+      <use xlink:href="#top"/>
+      <use xlink:href="#top" y="1.7"/>
+      <use xlink:href="#bottom"/>
+      <use xlink:href="#bottom" y="1.7"/>
     </clipPath>
-    <clipPath id="below-2">
-      <use xlink:href="#ribbon-violet"/>
-      <use xlink:href="#ribbon-violet" y="3"/>
-      <use xlink:href="#ribbon-cyan-dark"/>
-      <use xlink:href="#ribbon-cyan-dark" y="3"/>
-    </clipPath>
-    <clipPath id="below-3">
-      <use xlink:href="#ribbon-violet"/>
-      <use xlink:href="#ribbon-violet" y="3"/>
-      <use xlink:href="#ribbon-cyan-dark"/>
-      <use xlink:href="#ribbon-cyan-dark" y="3"/>
-      <use xlink:href="#ribbon-cyan-light"/>
-      <use xlink:href="#ribbon-cyan-light" y="3"/>
-    </clipPath>
-    <filter id="cast" x="-0.05" y="-0.1" width="1.1" height="1.35" color-interpolation-filters="sRGB">
-      <feFlood flood-color="#000000" flood-opacity="0.36" result="flood"/>
-      <feComposite in="flood" in2="SourceAlpha" operator="in" result="shape"/>
-      <feGaussianBlur in="shape" stdDeviation="1.65" result="blur"/>
-      <feOffset in="blur" dx="0" dy="4.8"/>
+    <filter id="shadow" x="-.15" y="-.15" width="1.3" height="1.4" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.15"/>
     </filter>
   </defs>
-  <g id="helix">
-    <use xlink:href="#ribbon-violet" y="3" fill="#403492"/>
-    <g clip-path="url(#clip-0)">
-      <use xlink:href="#ribbon-violet" fill="#9090d1"/>
-      <use xlink:href="#ribbon-violet" y="1.25" fill="#706bc8"/>
-    </g>
-    <g clip-path="url(#below-1)">
-      <use xlink:href="#ribbon-cyan-dark" filter="url(#cast)"/>
-    </g>
-    <use xlink:href="#ribbon-cyan-dark" y="3" fill="#008ca9"/>
-    <g clip-path="url(#clip-1)">
-      <use xlink:href="#ribbon-cyan-dark" fill="#8ed2e7"/>
-      <use xlink:href="#ribbon-cyan-dark" y="1.25" fill="#55c5e4"/>
-    </g>
-    <g clip-path="url(#below-2)">
-      <use xlink:href="#ribbon-cyan-light" filter="url(#cast)"/>
-    </g>
-    <use xlink:href="#ribbon-cyan-light" y="3" fill="#41a4b1"/>
-    <g clip-path="url(#clip-2)">
-      <use xlink:href="#ribbon-cyan-light" fill="#abe4ed"/>
-      <use xlink:href="#ribbon-cyan-light" y="1.25" fill="#84ddea"/>
-    </g>
-    <g clip-path="url(#below-3)">
-      <use xlink:href="#ribbon-lavender" filter="url(#cast)"/>
-    </g>
-    <use xlink:href="#ribbon-lavender" y="3" fill="#654592"/>
-    <g clip-path="url(#clip-3)">
-      <use xlink:href="#ribbon-lavender" fill="#af9cd1"/>
-      <use xlink:href="#ribbon-lavender" y="1.25" fill="#997bc8"/>
-    </g>
+
+  <use xlink:href="#top" y="1.7" fill="#5249a4"/>
+  <use xlink:href="#top" fill="#aba1fa"/>
+  <g clip-path="url(#top-face)">
+    <use xlink:href="#top" y="1" fill="url(#violet)"/>
+  </g>
+  <use xlink:href="#bottom" y="1.7" fill="#2896b6"/>
+  <use xlink:href="#bottom" fill="#92e7f6"/>
+  <g clip-path="url(#bottom-face)">
+    <use xlink:href="#bottom" y="1" fill="url(#blue)"/>
+  </g>
+
+  <g clip-path="url(#back)" fill="#231449" opacity=".32">
+    <use xlink:href="#fold" y="3.1" filter="url(#shadow)"/>
+    <use xlink:href="#fold" y="35.11" filter="url(#shadow)"/>
+  </g>
+  <use xlink:href="#wall" fill="#45a8b9"/>
+  <use xlink:href="#fold" fill="url(#aqua)"/>
+  <use xlink:href="#lip" fill="#acedf4"/>
+  <g transform="translate(0 32.01)">
+    <use xlink:href="#wall" fill="#7656ae"/>
+    <use xlink:href="#fold" fill="url(#lilac)"/>
+    <use xlink:href="#lip" fill="#c5a8ed"/>
   </g>
 </svg>
