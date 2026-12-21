@@ -1,0 +1,43 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="wall">
+      <stop stop-color="#636363"/>
+      <stop offset=".3" stop-color="#636363"/>
+      <stop offset=".5" stop-color="#727272"/>
+      <stop offset=".7" stop-color="#636363"/>
+      <stop offset="1" stop-color="#636363"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop stop-color="#e6e6e6"/>
+      <stop offset="1" stop-color="#888888"/>
+    </linearGradient>
+    <linearGradient id="surface" x2="0" y2="1">
+      <stop stop-color="#161616"/>
+      <stop offset="1" stop-color="#292929"/>
+    </linearGradient>
+    <path id="rings" fill-rule="evenodd" d="
+      M22 60a42 42 0 1 0 84 0a42 42 0 1 0 -84 0Z
+      M30 60a34 34 0 1 0 68 0a34 34 0 1 0 -68 0Z
+      M36 60a28 28 0 1 0 56 0a28 28 0 1 0 -56 0Z
+      M41.25 60a22.75 22.75 0 1 0 45.5 0a22.75 22.75 0 1 0 -45.5 0Z
+      M47.5 60a16.5 16.5 0 1 0 33 0a16.5 16.5 0 1 0 -33 0Z
+      M51 60a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z"/>
+    <clipPath id="inside"><use xlink:href="#rings" clip-rule="evenodd"/></clipPath>
+    <clipPath id="above"><use xlink:href="#rings" y="-1.05" clip-rule="evenodd"/></clipPath>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.1"/>
+    </filter>
+  </defs>
+  <path d="M9 60a55 55 0 0 1 110 0v8a55 55 0 0 1-110 0Z" fill="url(#wall)"/>
+  <circle cx="64" cy="60" r="55" fill="url(#rim)"/>
+  <circle cx="64" cy="60" r="52.613155" fill="url(#surface)"/>
+
+  <use xlink:href="#rings" y="2.5" fill="#000000" opacity=".65" filter="url(#shadow)"/>
+  <use xlink:href="#rings" fill="#b4b1a6"/>
+  <g clip-path="url(#inside)">
+    <g clip-path="url(#above)">
+      <use xlink:href="#rings" fill="#ffffff"/>
+      <use xlink:href="#rings" y="1.05" fill="#f2f0e3"/>
+    </g>
+  </g>
+</svg>

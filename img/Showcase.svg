@@ -1,0 +1,1741 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title description">
+  <title id="title">New and redesigned Neuwaita icons</title>
+  <desc id="description">Twenty app icons, including Loupe, Papers, Helix and Boxes. The bottom row shows nine file types, from executables to fonts.</desc>
+  <defs>
+    <linearGradient id="ocean" x1=".06" y1="0" x2=".94" y2="1">
+      <stop stop-color="#427e81"/>
+      <stop offset=".5" stop-color="#29506a"/>
+      <stop offset="1" stop-color="#242e51"/>
+    </linearGradient>
+    <linearGradient id="surf" x1="0" y1=".65" x2="1" y2=".35">
+      <stop stop-color="#73eedb" stop-opacity=".19"/>
+      <stop offset=".52" stop-color="#ade4ff" stop-opacity=".025"/>
+      <stop offset="1" stop-color="#93a6ff" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="rule">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".15" stop-color="white" stop-opacity=".25"/>
+      <stop offset=".85" stop-color="white" stop-opacity=".25"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame">
+      <rect width="1280" height="720" rx="32"/>
+    </clipPath>
+    <filter id="depth" x="-5%" y="-25%" width="110%" height="160%" color-interpolation-filters="sRGB">
+      <feFlood flood-color="#070e26" flood-opacity=".48" result="ink"/>
+      <feComposite in="ink" in2="SourceAlpha" operator="in" result="edge"/>
+      <feGaussianBlur in="edge" stdDeviation="6"/>
+      <feOffset dy="9" result="shadow"/>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1280" height="720" fill="url(#ocean)"/>
+    <path fill="url(#surf)" d="M0 298C370 260 504 28 880 0H0Z"/>
+    <path fill="url(#surf)" d="M0 501C536 455 671 12 1280 57V720H0Z"/>
+    <path fill="url(#surf)" d="M212 720C650 598 829 285 1280 274V720Z"/>
+    <path fill="#061732" opacity=".18" d="M0 529H1280V720H0Z"/>
+    <rect x="40" y="529" width="1200" height="2" fill="url(#rule)"/>
+  </g>
+  <g id="applications" filter="url(#depth)">
+    <g id="row-1">
+      <g id="org-gnome-Loupe" transform="translate(50 49) scale(1.0625)">
+        <title>org.gnome.Loupe</title>
+        <defs>
+          <linearGradient id="org-gnome-Loupe-paper" x2="0" y2="1">
+            <stop stop-color="#fdfdfe"/>
+            <stop offset="1" stop-color="#ebebf0"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-Loupe-edge">
+            <stop stop-color="#a2a2ae"/>
+            <stop offset=".055" stop-color="#cccdd5"/>
+            <stop offset=".11" stop-color="#aeb0be"/>
+            <stop offset=".89" stop-color="#aeb0be"/>
+            <stop offset=".945" stop-color="#cccdd5"/>
+            <stop offset="1" stop-color="#a2a2ae"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-Loupe-sky" x1="28" y1="20" x2="82" y2="73" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#1e73df"/>
+            <stop offset=".47" stop-color="#b15dd0"/>
+            <stop offset=".73" stop-color="#ec858e"/>
+            <stop offset="1" stop-color="#ffa348"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-Loupe-sun" x2="0" y2="1">
+            <stop stop-color="#fff9fa" stop-opacity=".93"/>
+            <stop offset="1" stop-color="#fff0df" stop-opacity=".04"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-Loupe-hillside" x2="0" y2="1">
+            <stop stop-color="#fff" stop-opacity=".58"/>
+            <stop offset="1" stop-color="#fff" stop-opacity=".26"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-Loupe-steel" x2="0" y2="1">
+            <stop stop-color="#838490"/>
+            <stop offset=".55" stop-color="#656573"/>
+            <stop offset="1" stop-color="#50505f"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-Loupe-rim" x2="0" y2="1">
+            <stop stop-color="#d2d3df"/>
+            <stop offset=".55" stop-color="#737381"/>
+            <stop offset="1" stop-color="#494859"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-Loupe-inner" x2="0" y2="1">
+            <stop stop-color="#262434"/>
+            <stop offset=".49" stop-color="#4e4b60"/>
+            <stop offset="1" stop-color="#cecfdb"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-Loupe-grip" x1="13" y1="97" x2="22" y2="106" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#93929f"/>
+            <stop offset=".36" stop-color="#838390"/>
+            <stop offset=".74" stop-color="#71717e"/>
+            <stop offset="1" stop-color="#60606f"/>
+          </linearGradient>
+          <filter id="org-gnome-Loupe-cast" x="-.25" y="-.25" width="1.5" height="1.5" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="1.8"/>
+          </filter>
+          <clipPath id="org-gnome-Loupe-prints">
+            <rect x="13" y="10" width="102" height="106" rx="10"/>
+            <rect x="13.5" y="12" width="101" height="103" rx="10" transform="rotate(14 64 62)"/>
+          </clipPath>
+          <clipPath id="org-gnome-Loupe-photo"><rect x="20" y="17" width="88" height="72" rx="4.5"/></clipPath>
+          <clipPath id="org-gnome-Loupe-lens"><circle cx="51" cy="71" r="26.5"/></clipPath>
+          <g id="org-gnome-Loupe-landscape">
+            <rect x="20" y="17" width="88" height="80" fill="url(#org-gnome-Loupe-sky)"/>
+            <circle cx="85" cy="39" r="10.5" fill="url(#org-gnome-Loupe-sun)"/>
+            <path d="M20 78 36 62Q42 56 48 62L83 97H20Z" fill="url(#org-gnome-Loupe-hillside)"/>
+            <path d="M33 97 62 68Q68 62 74 68L103 97Z" fill="#fff6ec" opacity=".36"/>
+          </g>
+          <path id="org-gnome-Loupe-handle" d="M15.1 115.4a5.94 5.94 0 0 1-8.4-8.4l10.7-10.7a5.94 5.94 0 0 1 8.4 8.4Z"/>
+          <path id="org-gnome-Loupe-neck" d="M18 100 29 89 34 94 23 105Z"/>
+        </defs>
+        <g transform="rotate(14 64 62)">
+          <rect x="13.5" y="16" width="101" height="99" rx="10" fill="#a1a2b0"/>
+          <rect x="13.5" y="12" width="101" height="99" rx="10" fill="#ececf3"/>
+          <rect x="15.5" y="14" width="97" height="95" rx="8.5" fill="#c6c8d4"/>
+        </g>
+        <rect x="13" y="15" width="102" height="101" rx="10" fill="url(#org-gnome-Loupe-edge)"/>
+        <rect x="13" y="10" width="102" height="101" rx="10" fill="#fff"/>
+        <rect x="15" y="12" width="98" height="97" rx="8.5" fill="url(#org-gnome-Loupe-paper)"/>
+        <g clip-path="url(#org-gnome-Loupe-photo)">
+          <use xlink:href="#org-gnome-Loupe-landscape"/>
+        </g>
+        <g clip-path="url(#org-gnome-Loupe-prints)">
+          <g transform="translate(0 5)" filter="url(#org-gnome-Loupe-cast)" opacity=".32" fill="#211931">
+            <circle cx="51" cy="71" r="31.5"/>
+            <use xlink:href="#org-gnome-Loupe-neck"/>
+            <use xlink:href="#org-gnome-Loupe-handle"/>
+          </g>
+        </g>
+        <use xlink:href="#org-gnome-Loupe-neck" y="2.5" fill="#292637"/>
+        <use xlink:href="#org-gnome-Loupe-neck" fill="#484757"/>
+        <use xlink:href="#org-gnome-Loupe-handle" y="2.5" fill="#3c3b49"/>
+        <use xlink:href="#org-gnome-Loupe-handle" fill="url(#org-gnome-Loupe-grip)"/>
+        <path d="M9 109 19.6 98.4" fill="none" stroke="#e5e6ef" stroke-width="1.8" stroke-linecap="round" opacity=".53"/>
+        <path d="M19.5 71a31.5 31.5 0 0 1 63 0v3a31.5 31.5 0 0 1-63 0Z" fill="#302e40"/>
+        <circle cx="51" cy="71" r="31.5" fill="url(#org-gnome-Loupe-rim)"/>
+        <circle cx="51" cy="71.75" r="30.5" fill="url(#org-gnome-Loupe-steel)"/>
+        <circle cx="51" cy="71" r="28" fill="url(#org-gnome-Loupe-inner)"/>
+        <g clip-path="url(#org-gnome-Loupe-lens)">
+          <use xlink:href="#org-gnome-Loupe-landscape" transform="translate(51 71) scale(1.24) translate(-51 -71)"/>
+          <circle cx="51" cy="71" r="26.5" fill="#ecf5ff" opacity=".045"/>
+          <path d="M23 77 58 42H72L23 91Z" fill="#fff" opacity=".075"/>
+          <path d="M34.8 54.8a22.9 22.9 0 0 1 15.6-6.7" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+        </g>
+      </g>
+      <g id="app-zen-browser-zen" transform="translate(224 49) scale(1.0625)">
+        <title>app.zen_browser.zen</title>
+        <defs>
+          <linearGradient id="app-zen-browser-zen-wall">
+            <stop stop-color="#636363"/>
+            <stop offset=".05" stop-color="#727272"/>
+            <stop offset=".1" stop-color="#636363"/>
+            <stop offset=".9" stop-color="#636363"/>
+            <stop offset=".95" stop-color="#727272"/>
+            <stop offset="1" stop-color="#636363"/>
+          </linearGradient>
+          <linearGradient id="app-zen-browser-zen-rim" x2="0" y2="1">
+            <stop stop-color="#e6e6e6"/>
+            <stop offset="1" stop-color="#888888"/>
+          </linearGradient>
+          <linearGradient id="app-zen-browser-zen-surface" x2="0" y2="1">
+            <stop stop-color="#161616"/>
+            <stop offset="1" stop-color="#292929"/>
+          </linearGradient>
+          <path id="app-zen-browser-zen-rings" fill-rule="evenodd" d="
+            M24 60a40 40 0 1 0 80 0a40 40 0 1 0 -80 0Z
+            M31.5 60a32.5 32.5 0 1 0 65 0a32.5 32.5 0 1 0 -65 0Z
+            M37 60a27 27 0 1 0 54 0a27 27 0 1 0 -54 0Z
+            M42 60a22 22 0 1 0 44 0a22 22 0 1 0 -44 0Z
+            M48 60a16 16 0 1 0 32 0a16 16 0 1 0 -32 0Z
+            M51.5 60a12.5 12.5 0 1 0 25 0a12.5 12.5 0 1 0 -25 0Z"/>
+          <clipPath id="app-zen-browser-zen-inside"><use xlink:href="#app-zen-browser-zen-rings" clip-rule="evenodd"/></clipPath>
+          <clipPath id="app-zen-browser-zen-above"><use xlink:href="#app-zen-browser-zen-rings" y="-1.05" clip-rule="evenodd"/></clipPath>
+          <filter id="app-zen-browser-zen-shadow" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="1.1"/>
+          </filter>
+        </defs>
+        <rect x="11.5" y="15.5" width="105" height="105" rx="15" fill="url(#app-zen-browser-zen-wall)"/>
+        <rect x="11.5" y="7.5" width="105" height="105" rx="15" fill="url(#app-zen-browser-zen-rim)"/>
+        <rect x="13.622333" y="9.622333" width="100.755334" height="100.755334" rx="14" fill="url(#app-zen-browser-zen-surface)"/>
+        <use xlink:href="#app-zen-browser-zen-rings" y="2.5" fill="#000000" opacity=".65" filter="url(#app-zen-browser-zen-shadow)"/>
+        <use xlink:href="#app-zen-browser-zen-rings" fill="#b4b1a6"/>
+        <g clip-path="url(#app-zen-browser-zen-inside)">
+          <g clip-path="url(#app-zen-browser-zen-above)">
+            <use xlink:href="#app-zen-browser-zen-rings" fill="#ffffff"/>
+            <use xlink:href="#app-zen-browser-zen-rings" y="1.05" fill="#f2f0e3"/>
+          </g>
+        </g>
+      </g>
+      <g id="org-gnome-Papers" transform="translate(398 49) scale(1.0625)">
+        <title>org.gnome.Papers</title>
+        <defs>
+          <linearGradient id="org-gnome-Papers-back" x2="0" y2="1">
+            <stop stop-color="#338aed"/>
+            <stop offset="1" stop-color="#a05bd2"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-Papers-edge" x1="19" y1="0" x2="109" y2="0" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#a1a3b0"/>
+            <stop offset=".14" stop-color="#bec1ce"/>
+            <stop offset=".46" stop-color="#d5d7e0"/>
+            <stop offset=".89" stop-color="#d5d7e0"/>
+            <stop offset=".955" stop-color="#f2f3f7"/>
+            <stop offset="1" stop-color="#b7b9c5"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-Papers-leaves" x1="100" y1="0" x2="109" y2="0" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#f9f9fc" stop-opacity=".72"/>
+            <stop offset=".7" stop-color="#f9f9fc" stop-opacity=".67"/>
+            <stop offset="1" stop-color="#f9f9fc" stop-opacity="0"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-Papers-paper" x2="0" y2="1">
+            <stop stop-color="#fff"/>
+            <stop offset="1" stop-color="#eeeff4"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-Papers-cover" x1="21" y1="10" x2="73" y2="52" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#ff7417"/>
+            <stop offset=".58" stop-color="#f54230"/>
+            <stop offset="1" stop-color="#eb303f"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-Papers-cover-edge" x2="0" y2="1">
+            <stop stop-color="#ffb469"/>
+            <stop offset="1" stop-color="#ef3541"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-Papers-fold" x1="94" y1="22" x2="81" y2="35" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#fff"/>
+            <stop offset=".53" stop-color="#e0e1e9"/>
+            <stop offset="1" stop-color="#fafaff"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-Papers-fold-shade" x1="94" y1="22" x2="100" y2="16" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#b4b5c2"/>
+            <stop offset="1" stop-color="#f9f9fc"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-Papers-graphite" x2="0" y2="1">
+            <stop stop-color="#555467"/>
+            <stop offset=".55" stop-color="#3e3c50"/>
+            <stop offset="1" stop-color="#353346"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-Papers-glass" x2="0" y2="1">
+            <stop stop-color="#e1e5f2"/>
+            <stop offset="1" stop-color="#f6f7ff"/>
+          </linearGradient>
+          <filter id="org-gnome-Papers-blur" x="-.25" y="-.35" width="1.5" height="1.8" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="1.6"/>
+          </filter>
+          <clipPath id="org-gnome-Papers-sheet"><rect x="19" y="8" width="90" height="105" rx="9"/></clipPath>
+          <path id="org-gnome-Papers-corner" d="M79 8 107.24 36.24Q109 38 109 40.5Q108.5 36 103 36H87a8 8 0 0 1-8-8Z"/>
+          <path id="org-gnome-Papers-temples" d="M37 93 26.5 73.8C23.7 68.5 29.7 65.2 33 69.3L34.5 71.3M102.5 93V68a3 3 0 0 0-6 0v3.5"/>
+          <g id="org-gnome-Papers-frames">
+            <path d="M35 91h8v6h-8a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1ZM97 91h7a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-7Z"/>
+            <path d="M65 88Q69.5 86 74 88L74 92.5Q69.5 90.5 65 92.5Z"/>
+            <g fill-rule="evenodd">
+              <path d="M37 90a15.5 15.5 0 1 0 31 0 15.5 15.5 0 1 0-31 0M41.5 90a11 11 0 1 0 22 0 11 11 0 1 0-22 0Z"/>
+              <path d="M71 90a15.5 15.5 0 1 0 31 0 15.5 15.5 0 1 0-31 0M75.5 90a11 11 0 1 0 22 0 11 11 0 1 0-22 0Z"/>
+            </g>
+          </g>
+          <clipPath id="org-gnome-Papers-lens"><circle r="11.5"/></clipPath>
+          <g id="org-gnome-Papers-lenses" clip-path="url(#org-gnome-Papers-lens)">
+            <circle r="12" fill="url(#org-gnome-Papers-glass)"/>
+            <path d="M-13-8Q0-2 13-8M-13 3Q0 9 13 3" fill="none" stroke="#b6bac9" stroke-width="4.6"/>
+            <path d="M-13 2 2-13H10L-13 10Z" fill="white" opacity=".21"/>
+            <path d="M-8.1-4Q-6-8-2-8.8" stroke="#fff" stroke-width="1.4" opacity=".85" fill="none" stroke-linecap="round"/>
+          </g>
+        </defs>
+        <g transform="rotate(-13 64 65) translate(0 2)">
+          <rect x="17" y="19" width="94" height="94" rx="9" fill="#674ba7"/>
+          <rect x="17" y="15" width="94" height="96" rx="9" fill="#91c3ff"/>
+          <rect x="19" y="17" width="90" height="93" rx="7.5" fill="url(#org-gnome-Papers-back)"/>
+        </g>
+        <g transform="rotate(14 64 60)">
+          <rect x="19" y="13" width="90" height="100" rx="9" fill="#a5a6b2"/>
+          <rect x="19" y="9" width="90" height="100" rx="9" fill="#ededf3"/>
+          <rect x="21" y="11" width="86" height="96" rx="7.5" fill="#c9ccd6"/>
+        </g>
+        <path d="M19 100H109V111A9 9 0 0 1 100 120H23A4 4 0 0 1 19 116Z" fill="url(#org-gnome-Papers-edge)"/>
+        <path d="M25 115H100C104.8 115 107.65 111.9 107.65 106V102H109V106C109 112.65 105.45 117 100 117H25a1 1 0 0 1 0-2Z" fill="url(#org-gnome-Papers-leaves)"/>
+        <path d="M19 17a9 9 0 0 1 9-9H100a9 9 0 0 1 9 9V103a9 9 0 0 1-9 9H23a4 4 0 0 0-4 4Z" fill="#fff"/>
+        <path d="M21 17.5A7.5 7.5 0 0 1 28.5 10H99.5A7.5 7.5 0 0 1 107 17.5V103a9 9 0 0 1-9 9H23q-1 0-2 .54Z" fill="url(#org-gnome-Papers-paper)"/>
+        <g clip-path="url(#org-gnome-Papers-sheet)">
+          <path d="M78 7H110V39H78Z" fill="url(#org-gnome-Papers-fold-shade)"/>
+          <path d="M19 8H79V30L109 39V57H19Z" fill="url(#org-gnome-Papers-cover-edge)"/>
+          <path d="M21 57V17.5A7.5 7.5 0 0 1 28.5 10H79V30L107 37V57Z" fill="url(#org-gnome-Papers-cover)"/>
+          <use xlink:href="#org-gnome-Papers-corner" y="3" fill="#901d39" opacity=".4" filter="url(#org-gnome-Papers-blur)"/>
+          <path d="M79 25V29.5a8 8 0 0 0 8 8h16Q108.5 37.5 109 42V40.5Q109 38 107.24 36.24L100 29Z" fill="#bcb5c1"/>
+          <use xlink:href="#org-gnome-Papers-corner" fill="url(#org-gnome-Papers-fold)"/>
+        </g>
+        <rect x="30" y="31" width="40" height="6.5" rx="3.25" fill="#fff" opacity=".93"/>
+        <rect x="30" y="43" width="20" height="4" rx="2" fill="#fff" opacity=".58"/>
+        <path d="M34 63.5H90M40 71H79M38 80H89M42 90H94" fill="none" stroke="#bec1cc" stroke-width="4" stroke-linecap="round"/>
+        <g transform="translate(0 3.8)" opacity=".21" filter="url(#org-gnome-Papers-blur)" fill="#262036">
+          <use xlink:href="#org-gnome-Papers-temples" fill="none" stroke="#262036" stroke-width="3"/>
+          <use xlink:href="#org-gnome-Papers-frames"/>
+        </g>
+        <use xlink:href="#org-gnome-Papers-temples" fill="none" stroke="#49485b" stroke-width="2.65" stroke-linecap="round"/>
+        <use xlink:href="#org-gnome-Papers-frames" y="1.6" fill="#211f32"/>
+        <use xlink:href="#org-gnome-Papers-lenses" x="52.5" y="90"/>
+        <use xlink:href="#org-gnome-Papers-lenses" x="86.5" y="90"/>
+        <use xlink:href="#org-gnome-Papers-frames" fill="url(#org-gnome-Papers-graphite)"/>
+        <path d="M39.5 84a14.4 14.4 0 0 1 26 0M73.5 84a14.4 14.4 0 0 1 26 0" fill="none" stroke="#9493a6" stroke-width="1.3" stroke-linecap="round"/>
+      </g>
+      <g id="com-helix-editor-Helix" transform="translate(572 49) scale(1.0625)">
+        <title>com.helix_editor.Helix</title>
+        <defs>
+          <linearGradient id="com-helix-editor-Helix-violet">
+            <stop stop-color="#7c73d6"/>
+            <stop offset=".56" stop-color="#675cbf"/>
+            <stop offset=".86" stop-color="#655aba"/>
+            <stop offset="1" stop-color="#4d4295"/>
+          </linearGradient>
+          <linearGradient id="com-helix-editor-Helix-blue">
+            <stop stop-color="#268cae"/>
+            <stop offset=".16" stop-color="#45b9db"/>
+            <stop offset=".43" stop-color="#3ab1d5"/>
+            <stop offset="1" stop-color="#56c7e5"/>
+          </linearGradient>
+          <linearGradient id="com-helix-editor-Helix-aqua">
+            <stop stop-color="#56c6d7"/>
+            <stop offset=".13" stop-color="#7bdeea"/>
+            <stop offset=".84" stop-color="#7dddea"/>
+            <stop offset="1" stop-color="#5cc8d9"/>
+          </linearGradient>
+          <linearGradient id="com-helix-editor-Helix-lilac">
+            <stop stop-color="#8d6ac4"/>
+            <stop offset=".14" stop-color="#a986dc"/>
+            <stop offset=".83" stop-color="#a582da"/>
+            <stop offset="1" stop-color="#8e6cc2"/>
+          </linearGradient>
+          <path id="com-helix-editor-Helix-top" d="M27.7 5.5 97.29 45.68a6 6 0 0 1 3.01 5.21v13.36q0 1.62-.81 3.01L30.7 27.53a6 6 0 0 1-3-5.2Z"/>
+          <path id="com-helix-editor-Helix-bottom" d="M100.3 119.54 30.71 79.36a6 6 0 0 1-3.01-5.21V60.79q0-1.62.81-3.01L97.3 97.51a6 6 0 0 1 3 5.2Z"/>
+          <path id="com-helix-editor-Helix-fold" d="M93.65 11.57 97.3 13.68a6 6 0 0 1 3 5.2v13.36a6 6 0 0 1-3 5.2L34.4 73.76c-2.25 1.3-3.05 4.12-2.27 6.42L30.7 79.35a6 6 0 0 1-3-5.2V60.78a6 6 0 0 1 3-5.2L93.6 19.27c2.96-1.71 3-5.94.05-7.7Z"/>
+          <path id="com-helix-editor-Helix-wall" d="M27.7 70v6.5a6 6 0 0 0 3 5.2l3.65 2.11C31.73 81.85 31.64 77.7 34.4 76.11L97.3 39.79a6 6 0 0 0 3-5.2V30Z"/>
+          <path id="com-helix-editor-Helix-lip" d="M27.7 62.18a6 6 0 0 1 3-5.2L93.6 20.67C98.24 17.995 97.175 13.64 93.65 11.57c2.95 1.76 2.91 5.99-.05 7.7L30.7 55.58a6 6 0 0 0-3 5.2Z"/>
+          <clipPath id="com-helix-editor-Helix-top-face"><use xlink:href="#com-helix-editor-Helix-top"/></clipPath>
+          <clipPath id="com-helix-editor-Helix-bottom-face"><use xlink:href="#com-helix-editor-Helix-bottom"/></clipPath>
+          <clipPath id="com-helix-editor-Helix-back">
+            <use xlink:href="#com-helix-editor-Helix-top"/>
+            <use xlink:href="#com-helix-editor-Helix-top" y="2.35"/>
+            <use xlink:href="#com-helix-editor-Helix-bottom"/>
+            <use xlink:href="#com-helix-editor-Helix-bottom" y="2.35"/>
+          </clipPath>
+          <filter id="com-helix-editor-Helix-shadow" x="-.15" y="-.15" width="1.3" height="1.4" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="1.5"/>
+          </filter>
+        </defs>
+        <use xlink:href="#com-helix-editor-Helix-top" y="2.35" fill="#4a3e9a"/>
+        <use xlink:href="#com-helix-editor-Helix-top" fill="#aba1fa"/>
+        <g clip-path="url(#com-helix-editor-Helix-top-face)">
+          <use xlink:href="#com-helix-editor-Helix-top" y="1.375" fill="url(#com-helix-editor-Helix-violet)"/>
+        </g>
+        <use xlink:href="#com-helix-editor-Helix-bottom" y="2.35" fill="#1888ab"/>
+        <use xlink:href="#com-helix-editor-Helix-bottom" fill="#92e7f6"/>
+        <g clip-path="url(#com-helix-editor-Helix-bottom-face)">
+          <use xlink:href="#com-helix-editor-Helix-bottom" y="1.375" fill="url(#com-helix-editor-Helix-blue)"/>
+        </g>
+        <g clip-path="url(#com-helix-editor-Helix-back)" fill="#231449" opacity=".42">
+          <use xlink:href="#com-helix-editor-Helix-fold" y="4.3" filter="url(#com-helix-editor-Helix-shadow)"/>
+          <use xlink:href="#com-helix-editor-Helix-fold" y="36.31" filter="url(#com-helix-editor-Helix-shadow)"/>
+        </g>
+        <use xlink:href="#com-helix-editor-Helix-wall" fill="#359ab1"/>
+        <use xlink:href="#com-helix-editor-Helix-fold" fill="url(#com-helix-editor-Helix-aqua)"/>
+        <use xlink:href="#com-helix-editor-Helix-lip" fill="#b1f2f8"/>
+        <g transform="translate(0 32.01)">
+          <use xlink:href="#com-helix-editor-Helix-wall" fill="#6b4ca3"/>
+          <use xlink:href="#com-helix-editor-Helix-fold" fill="url(#com-helix-editor-Helix-lilac)"/>
+          <use xlink:href="#com-helix-editor-Helix-lip" fill="#cbaff4"/>
+        </g>
+      </g>
+      <g id="org-bleachbit-BleachBit" transform="translate(746 49) scale(1.0625)">
+        <title>org.bleachbit.BleachBit</title>
+        <defs>
+          <linearGradient id="org-bleachbit-BleachBit-case">
+            <stop stop-color="#7b808b"/>
+            <stop offset=".055" stop-color="#a6acb6"/>
+            <stop offset=".11" stop-color="#818692"/>
+            <stop offset=".89" stop-color="#818692"/>
+            <stop offset=".945" stop-color="#a6acb6"/>
+            <stop offset="1" stop-color="#737985"/>
+          </linearGradient>
+          <linearGradient id="org-bleachbit-BleachBit-aluminium" x2="0" y2="1">
+            <stop stop-color="#e6e9ee"/>
+            <stop offset="1" stop-color="#bec5cf"/>
+          </linearGradient>
+          <linearGradient id="org-bleachbit-BleachBit-platter" x1="0" y1="0" x2="1" y2=".6">
+            <stop stop-color="#b1b9c5"/>
+            <stop offset=".55" stop-color="#d1d7e0"/>
+            <stop offset="1" stop-color="#b8c0cc"/>
+          </linearGradient>
+          <path id="org-bleachbit-BleachBit-drive" d="M9 72Q9 70 10 67L23 27Q25 21 31 21H97Q103 21 105 27L118 67Q119 70 119 72V95Q119 104 110 104H18Q9 104 9 95Z"/>
+          <clipPath id="org-bleachbit-BleachBit-on-drive"><use xlink:href="#org-bleachbit-BleachBit-drive"/></clipPath>
+          <g id="org-bleachbit-BleachBit-vent">
+            <rect width="4" height="13" rx="2" fill="#b6bbc4"/>
+            <rect width="4" height="11.5" rx="2" fill="#484d58"/>
+            <path d="M0 4V2a2 2 0 0 1 4 0v2a2 2 0 0 0-4 0" fill="#303641"/>
+          </g>
+          <g id="org-bleachbit-BleachBit-screw">
+            <ellipse cy="1.5" rx="3.5" ry="2.6" fill="#f3f5f8"/>
+            <ellipse rx="3.5" ry="2.6" fill="#99a1ae"/>
+          </g>
+          <linearGradient id="org-bleachbit-BleachBit-straw" x1="44" y1="53" x2="74" y2="107" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#ffeb70"/>
+            <stop offset="1" stop-color="#ffcc31"/>
+          </linearGradient>
+          <path id="org-bleachbit-BleachBit-handle" fill-rule="evenodd" d="M26.5 18.4a7.4 7.4 0 1 1 14.2-4.2L49.1 49 37.5 52.5ZM36.5 16.3a2.9 2.9 0 1 0-5.8 0 2.9 2.9 0 0 0 5.8 0Z"/>
+          <path id="org-bleachbit-BleachBit-collar" d="M33.5 60C29.9 56.1 27.6 51.8 26.1 48.2Q24.9 45.35 27.8 44.12C36 40.65 45.2 37.72 53.8 36.04Q56.9 35.43 57.14 38.58L58.2 52Z"/>
+          <path id="org-bleachbit-BleachBit-band" d="M29.1 55.55Q43.5 48.2 59.05 45.05Q62.25 44.4 63.16 47.54L64.6 52.52Q65.57 55.86 62.17 56.55Q46.85 59.65 32.92 66.75Q29.94 68.27 28.76 65.15L26.88 60.18Q25.68 57.3 29.1 55.55Z"/>
+          <path id="org-bleachbit-BleachBit-band-depth" d="M26.5683 58.76V61.06Q26.5683 61.732 26.88 62.48L28.76 67.45Q29.94 70.57 32.92 69.05Q46.85 61.95 62.17 58.85Q64.8153 58.313 64.8153 56.172V53.872L61 49Z"/>
+          <path id="org-bleachbit-BleachBit-bristles" d="M34.2 61 56 52C64.5 56.2 70 73.6 97 79Q99.6 79.5 97.8 81.9
+            Q94.6 86 91.65 89.04Q90.86 89.86 89.8 89.47Q79.7 85.6 72.5 79Q78 86.6 86.5 92.35Q87.42 92.97 86.69 93.78
+            Q84.8 96 80.8 98.65Q80.02 99.18 79.16 98.78Q66 92.6 58 79Q63.5 93.45 75.65 100.94Q76.7 101.58 75.69 102.27
+            Q72.3 104.55 69.7 105.86Q68.8 106.32 68 105.68Q59.4 99.2 53.5 88Q57.5 99.4 64.49 107.23Q65.3 108.2 64.18 108.78
+            Q61 110.5 57 111.68Q56 112 55.28 111.18Q47 102 43.5 88Q45 101 51.67 112.12Q52.3 113.2 51.1 113.54
+            L47 114.7Q44.5 115.4 43.1 113.2C35.7 100 36.2 76 34.2 61Z"/>
+          <path id="org-bleachbit-BleachBit-ends" d="M34.2 64 56 55 73 80 98.54 80.5V83.5Q98.54 84 97.8 84.9
+            Q94.6 89 91.65 92.04Q90.86 92.86 89.8 92.47Q79.7 88.6 72.5 82V79Q78 86.6 86.5 92.35Q87.03 92.71 87.03 93.07V96.07Q87.03 96.41 86.69 96.78
+            Q84.8 99 80.8 101.65Q80.02 102.18 79.16 101.78Q66 95.6 58 82V79Q63.5 93.45 75.65 100.94Q76.185 101.27 76.185 101.605V104.605Q76.185 104.94 75.69 105.27
+            Q72.3 107.55 69.7 108.86Q68.8 109.32 68 108.68Q59.4 102.2 53.5 91V88Q57.5 99.4 64.49 107.23Q64.83 107.64 64.83 108V111Q64.83 111.45 64.18 111.78
+            Q61 113.5 57 114.68Q56 115 55.28 114.18Q47 105 43.5 91V88Q45 101 51.67 112.12Q51.89 112.49 51.89 112.78V115.78Q51.89 116.32 51.1 116.54
+            L47 117.7Q44.5 118.4 43.1 116.2C35.7 103 36.2 79 34.2 64Z"/>
+          <clipPath id="org-bleachbit-BleachBit-wood"><use xlink:href="#org-bleachbit-BleachBit-handle" clip-rule="evenodd"/></clipPath>
+          <clipPath id="org-bleachbit-BleachBit-on-collar"><use xlink:href="#org-bleachbit-BleachBit-collar"/></clipPath>
+          <clipPath id="org-bleachbit-BleachBit-on-band"><use xlink:href="#org-bleachbit-BleachBit-band"/></clipPath>
+          <clipPath id="org-bleachbit-BleachBit-on-brush"><use xlink:href="#org-bleachbit-BleachBit-bristles"/></clipPath>
+          <filter id="org-bleachbit-BleachBit-cast" x="-30%" y="-25%" width="160%" height="160%" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="2.2"/>
+          </filter>
+        </defs>
+        <use xlink:href="#org-bleachbit-BleachBit-drive" fill="url(#org-bleachbit-BleachBit-case)"/>
+        <path d="M9 72Q9 70 10 67L23 27Q25 21 31 21H97Q103 21 105 27L118 67Q119 70 119 72Q119 79 111 79H17Q9 79 9 72Z" fill="#fafbff"/>
+        <path d="M11.5 71L25.5 28Q27 23.5 31.5 23.5H96.5Q101 23.5 102.5 28L116.5 71Q117.5 76.5 111 76.5H17Q10.5 76.5 11.5 71Z" fill="url(#org-bleachbit-BleachBit-aluminium)"/>
+        <ellipse cx="64" cy="51" rx="35" ry="20" fill="#f5f7fa"/>
+        <ellipse cx="64" cy="49" rx="35" ry="20" fill="url(#org-bleachbit-BleachBit-platter)"/>
+        <ellipse cx="64" cy="49" rx="9" ry="5.5" fill="#9fa8b6"/>
+        <ellipse cx="64" cy="47" rx="9" ry="5.5" fill="#e9edf3"/>
+        <use xlink:href="#org-bleachbit-BleachBit-screw" x="95" y="30"/>
+        <use xlink:href="#org-bleachbit-BleachBit-screw" x="22" y="68"/>
+        <use xlink:href="#org-bleachbit-BleachBit-screw" x="106" y="68"/>
+        <rect x="18" y="87" width="16" height="8" rx="4" fill="#b6bbc4"/>
+        <rect x="18" y="86" width="16" height="8" rx="4" fill="#434953"/>
+        <rect x="20" y="88" width="12" height="4" rx="2" fill="#6ff3bd"/>
+        <use xlink:href="#org-bleachbit-BleachBit-vent" x="100" y="85"/>
+        <use xlink:href="#org-bleachbit-BleachBit-vent" x="108" y="85"/>
+        <g clip-path="url(#org-bleachbit-BleachBit-on-drive)">
+          <g fill="#292536" opacity=".4" filter="url(#org-bleachbit-BleachBit-cast)" transform="translate(0 6)">
+            <use xlink:href="#org-bleachbit-BleachBit-handle"/>
+            <use xlink:href="#org-bleachbit-BleachBit-collar"/>
+            <use xlink:href="#org-bleachbit-BleachBit-band"/>
+            <use xlink:href="#org-bleachbit-BleachBit-bristles"/>
+          </g>
+        </g>
+        <use xlink:href="#org-bleachbit-BleachBit-handle" y="3" fill="#884619"/>
+        <use xlink:href="#org-bleachbit-BleachBit-handle" fill="#ffc683"/>
+        <g clip-path="url(#org-bleachbit-BleachBit-wood)">
+          <use xlink:href="#org-bleachbit-BleachBit-handle" y="1.8" fill="#c9792b"/>
+        </g>
+        <use xlink:href="#org-bleachbit-BleachBit-collar" y="2" fill="#cf850c"/>
+        <use xlink:href="#org-bleachbit-BleachBit-collar" fill="#fff4a2"/>
+        <g clip-path="url(#org-bleachbit-BleachBit-on-collar)">
+          <use xlink:href="#org-bleachbit-BleachBit-collar" y="2" fill="#ffda36"/>
+        </g>
+        <use xlink:href="#org-bleachbit-BleachBit-ends" fill="#c9820c"/>
+        <use xlink:href="#org-bleachbit-BleachBit-bristles" fill="url(#org-bleachbit-BleachBit-straw)"/>
+        <g clip-path="url(#org-bleachbit-BleachBit-on-brush)">
+          <path fill="#fff4ab" d="M56 52C64.5 56.2 70 73.6 97 79L100 79.5V81.5C70 75.6 64.5 58.2 56 54Z"/>
+          <path fill="#f5b71c" d="M42.4 77.4C41.9 83.3 42.76 89.46 44.88 94.59C43.9 88.8 43.1 83 42.4 77.4Z
+            M49.5 74C49.75 81.2 52.52 88.64 56.32 93.82C53.6 87.4 51.22 80.4 49.5 74Z
+            M54.7 69.5C55.05 75.5 57.7 81.5 61.68 85.62C59.13 80.4 56.6 75.4 54.7 69.5Z
+            M65.9 67.6C67.2 73.3 70.65 78.95 75.9 82.43C71.75 77.29 68.81 73 65.9 67.6Z"/>
+          <use xlink:href="#org-bleachbit-BleachBit-band" y="4" fill="#e9ac1c"/>
+        </g>
+        <use xlink:href="#org-bleachbit-BleachBit-band-depth" fill="#9e1827"/>
+        <use xlink:href="#org-bleachbit-BleachBit-band" fill="#ff8f82"/>
+        <g clip-path="url(#org-bleachbit-BleachBit-on-band)">
+          <use xlink:href="#org-bleachbit-BleachBit-band" y="1.7" fill="#ec3640"/>
+        </g>
+      </g>
+      <g id="com-valvesoftware-Steam" transform="translate(920 49) scale(1.0625)">
+        <title>com.valvesoftware.Steam</title>
+        <defs>
+          <linearGradient id="com-valvesoftware-Steam-wall">
+            <stop stop-color="#10376a"/>
+            <stop offset=".05" stop-color="#154e85"/>
+            <stop offset=".1" stop-color="#10376a"/>
+            <stop offset=".9" stop-color="#10376a"/>
+            <stop offset=".95" stop-color="#154e85"/>
+            <stop offset="1" stop-color="#10376a"/>
+          </linearGradient>
+          <linearGradient id="com-valvesoftware-Steam-rim" x2="0" y2="1">
+            <stop stop-color="#9eb7d9"/>
+            <stop offset=".6" stop-color="#4074af"/>
+            <stop offset="1" stop-color="#3196c9"/>
+          </linearGradient>
+          <linearGradient id="com-valvesoftware-Steam-surface" x2="0" y2="1">
+            <stop stop-color="#0b1b37"/>
+            <stop offset=".44" stop-color="#102755"/>
+            <stop offset="1" stop-color="#146ea3"/>
+          </linearGradient>
+          <linearGradient id="com-valvesoftware-Steam-enamel" gradientUnits="userSpaceOnUse" x1="0" y1="22" x2="0" y2="96">
+            <stop stop-color="#fafcff"/>
+            <stop offset="1" stop-color="#dceaf7"/>
+          </linearGradient>
+          <path id="com-valvesoftware-Steam-mark" fill-rule="evenodd" d="M-1.7 49.61L37.12 65.69A16.34 16.34 0 0 1 47.27 62.79
+            L61.16 42.65A21.73 21.73 0 1 1 82.38 64.38
+            L62.76 78.28A16.34 16.34 0 0 1 30.37 81.99L-1.7 68.7Z
+            M41.98 67.7A12.24 12.24 0 1 1 35.23 84L43.07 87.25
+            A8.82 8.82 0 0 0 49.83 70.95Z
+            M68.36 42.65a14.53 14.53 0 1 0 29.07 0a14.53 14.53 0 1 0 -29.07 0Z
+            M72.28 42.65a10.62 10.62 0 1 0 21.24 0a10.62 10.62 0 1 0 -21.24 0Z"/>
+          <clipPath id="com-valvesoftware-Steam-plate"><rect x="11.5" y="6.5" width="105" height="105" rx="16"/></clipPath>
+          <clipPath id="com-valvesoftware-Steam-inside"><use xlink:href="#com-valvesoftware-Steam-mark" clip-rule="evenodd"/></clipPath>
+          <clipPath id="com-valvesoftware-Steam-above"><use xlink:href="#com-valvesoftware-Steam-mark" y="-1.15" clip-rule="evenodd"/></clipPath>
+          <filter id="com-valvesoftware-Steam-contact" x="-15%" y="-20%" width="130%" height="140%" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="1.65"/>
+          </filter>
+        </defs>
+        <rect x="11.5" y="16.5" width="105" height="105" rx="16" fill="url(#com-valvesoftware-Steam-wall)"/>
+        <rect x="11.5" y="6.5" width="105" height="105" rx="16" fill="url(#com-valvesoftware-Steam-rim)"/>
+        <rect x="13.93751" y="8.93751" width="100.12498" height="100.12498" rx="15" fill="url(#com-valvesoftware-Steam-surface)"/>
+        <g clip-path="url(#com-valvesoftware-Steam-plate)">
+          <use xlink:href="#com-valvesoftware-Steam-mark" y="3" fill="#010d29" opacity=".46" filter="url(#com-valvesoftware-Steam-contact)"/>
+          <use xlink:href="#com-valvesoftware-Steam-mark" fill="#9db6d2"/>
+          <g clip-path="url(#com-valvesoftware-Steam-inside)">
+            <g clip-path="url(#com-valvesoftware-Steam-above)">
+              <use xlink:href="#com-valvesoftware-Steam-mark" fill="#ffffff"/>
+              <use xlink:href="#com-valvesoftware-Steam-mark" y="1.15" fill="url(#com-valvesoftware-Steam-enamel)"/>
+            </g>
+            <path d="M40.48 66.1l5.5 .42 -1.8 1.9 -3.7 1Z M33.93 82.05l4.8 2.25 -3 1 -2.3 3Z" fill="url(#com-valvesoftware-Steam-enamel)"/>
+          </g>
+        </g>
+      </g>
+      <g id="org-gnome-Boxes" transform="translate(1094 49) scale(1.0625)">
+        <title>org.gnome.Boxes</title>
+        <defs>
+          <linearGradient id="org-gnome-Boxes-bars" x1="0" y1="14" x2="0" y2="109" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#bfcbdd"/>
+            <stop offset="1" stop-color="#b3c0d2"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-Boxes-upright">
+            <stop stop-color="#e7edf8"/>
+            <stop offset=".16" stop-color="#c3cfe1"/>
+            <stop offset="1" stop-color="#8f9cb4"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-Boxes-side">
+            <stop stop-color="#778296"/>
+            <stop offset=".28" stop-color="#99a6bb"/>
+            <stop offset=".5" stop-color="#8391a7"/>
+            <stop offset=".72" stop-color="#99a6bb"/>
+            <stop offset="1" stop-color="#778296"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-Boxes-silver" x2="0" y2="1">
+            <stop stop-color="#f6f8fc"/>
+            <stop offset=".56" stop-color="#e3e8f1"/>
+            <stop offset="1" stop-color="#c8d1e1"/>
+          </linearGradient>
+          <path id="org-gnome-Boxes-rails" fill-rule="evenodd" d="M15.5 14H112.5V110H15.5Z
+            M31 23H97L82 38H46Z
+            M102.5 27.5V96.5L88.5 82.5V41.5Z
+            M97 101H31L46 86H82Z
+            M25.5 96.5V27.5L39.5 41.5V82.5Z
+            M48.5 46H79.5V78H48.5Z"/>
+          <clipPath id="org-gnome-Boxes-front">
+            <use xlink:href="#org-gnome-Boxes-rails" clip-rule="evenodd"/>
+          </clipPath>
+          <g id="org-gnome-Boxes-corner">
+            <path d="M-12.5 0a12.5 12.5 0 1 1 25 0v4a12.5 12.5 0 1 1-25 0Z" fill="url(#org-gnome-Boxes-side)"/>
+            <circle r="12.5" fill="#fff"/>
+            <circle cy=".85" r="11.65" fill="url(#org-gnome-Boxes-silver)"/>
+          </g>
+          <g id="org-gnome-Boxes-joint">
+            <path d="M-8.5 0a8.5 8.5 0 1 1 17 0v3.5a8.5 8.5 0 1 1-17 0Z" fill="url(#org-gnome-Boxes-side)"/>
+            <circle r="8.5" fill="#fff"/>
+            <circle cy=".65" r="7.85" fill="url(#org-gnome-Boxes-silver)"/>
+          </g>
+          <filter id="org-gnome-Boxes-contact" x="-.12" y="-.12" width="1.24" height="1.24" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="1.45"/>
+          </filter>
+        </defs>
+        <use xlink:href="#org-gnome-Boxes-rails" y="2.5" fill="#808ea5"/>
+        <use xlink:href="#org-gnome-Boxes-rails" fill="#edf1f8"/>
+        <g clip-path="url(#org-gnome-Boxes-front)">
+          <use xlink:href="#org-gnome-Boxes-rails" y="1.4" fill="url(#org-gnome-Boxes-bars)"/>
+          <rect x="15.5" y="20" width="10" height="85" fill="url(#org-gnome-Boxes-upright)"/>
+          <rect x="102.5" y="20" width="10" height="85" fill="url(#org-gnome-Boxes-upright)"/>
+          <rect x="39.5" y="42" width="9" height="40" fill="url(#org-gnome-Boxes-upright)"/>
+          <rect x="79.5" y="42" width="9" height="40" fill="url(#org-gnome-Boxes-upright)"/>
+        </g>
+        <g clip-path="url(#org-gnome-Boxes-front)">
+          <g transform="translate(0 5)" fill="#26334d" opacity=".32" filter="url(#org-gnome-Boxes-contact)">
+            <circle cx="20.5" cy="18.5" r="12.5"/>
+            <circle cx="107.5" cy="18.5" r="12.5"/>
+            <circle cx="20.5" cy="105.5" r="12.5"/>
+            <circle cx="107.5" cy="105.5" r="12.5"/>
+            <circle cx="44" cy="42" r="8.5"/>
+            <circle cx="84" cy="42" r="8.5"/>
+            <circle cx="44" cy="82" r="8.5"/>
+            <circle cx="84" cy="82" r="8.5"/>
+          </g>
+        </g>
+        <use xlink:href="#org-gnome-Boxes-joint" x="44" y="42"/>
+        <use xlink:href="#org-gnome-Boxes-joint" x="84" y="42"/>
+        <use xlink:href="#org-gnome-Boxes-joint" x="44" y="82"/>
+        <use xlink:href="#org-gnome-Boxes-joint" x="84" y="82"/>
+        <use xlink:href="#org-gnome-Boxes-corner" x="20.5" y="18.5"/>
+        <use xlink:href="#org-gnome-Boxes-corner" x="107.5" y="18.5"/>
+        <use xlink:href="#org-gnome-Boxes-corner" x="20.5" y="105.5"/>
+        <use xlink:href="#org-gnome-Boxes-corner" x="107.5" y="105.5"/>
+      </g>
+    </g>
+    <g id="row-2">
+      <g id="be-alexandervanhee-gradia" transform="translate(137 208) scale(1.0625)">
+        <title>be.alexandervanhee.gradia</title>
+        <defs>
+          <linearGradient id="be-alexandervanhee-gradia-wall">
+            <stop stop-color="#217e86"/>
+            <stop offset=".05" stop-color="#37a6a9"/>
+            <stop offset=".1" stop-color="#258c97"/>
+            <stop offset=".9" stop-color="#1763bf"/>
+            <stop offset=".95" stop-color="#3082df"/>
+            <stop offset="1" stop-color="#155bb4"/>
+          </linearGradient>
+          <linearGradient id="be-alexandervanhee-gradia-rim" x2="0" y2="1">
+            <stop stop-color="#ddffed"/>
+            <stop offset="1" stop-color="#72c6f5"/>
+          </linearGradient>
+          <linearGradient id="be-alexandervanhee-gradia-field" x2="1" y2="1">
+            <stop stop-color="#59e389"/>
+            <stop offset=".5" stop-color="#3cb7b6"/>
+            <stop offset="1" stop-color="#3584e3"/>
+          </linearGradient>
+          <linearGradient id="be-alexandervanhee-gradia-porcelain" x2="0" y2="1">
+            <stop stop-color="#f9fbff"/>
+            <stop offset="1" stop-color="#ebeff4"/>
+          </linearGradient>
+          <filter id="be-alexandervanhee-gradia-contact" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="1.8"/>
+          </filter>
+          <path id="be-alexandervanhee-gradia-corner" d="M20 29.5V24a8 8 0 0 1 8-8h6.5a2.5 2.5 0 0 1 0 5H28a3 3 0 0 0-3 3v5.5a2.5 2.5 0 0 1-5 0Z"/>
+          <g id="be-alexandervanhee-gradia-frame">
+            <use xlink:href="#be-alexandervanhee-gradia-corner"/>
+            <use xlink:href="#be-alexandervanhee-gradia-corner" transform="translate(128 0) scale(-1 1)"/>
+            <use xlink:href="#be-alexandervanhee-gradia-corner" transform="translate(0 118) scale(1 -1)"/>
+            <use xlink:href="#be-alexandervanhee-gradia-corner" transform="translate(128 118) scale(-1 -1)"/>
+          </g>
+          <rect id="be-alexandervanhee-gradia-window" x="32" y="28" width="64" height="62" rx="12"/>
+        </defs>
+        <rect x="11.5" y="15.5" width="105" height="105" rx="13" fill="url(#be-alexandervanhee-gradia-wall)"/>
+        <rect x="11.5" y="7.5" width="105" height="105" rx="13" fill="url(#be-alexandervanhee-gradia-rim)"/>
+        <rect x="13.622333" y="9.622333" width="100.755334" height="100.755334" rx="12" fill="url(#be-alexandervanhee-gradia-field)"/>
+        <use xlink:href="#be-alexandervanhee-gradia-frame" y="3" fill="#075078" opacity=".36"/>
+        <use xlink:href="#be-alexandervanhee-gradia-frame" y="1.5" fill="#b6d3df"/>
+        <use xlink:href="#be-alexandervanhee-gradia-frame" fill="#ffffff"/>
+        <use xlink:href="#be-alexandervanhee-gradia-window" y="5.5" fill="#063454" opacity=".42" filter="url(#be-alexandervanhee-gradia-contact)"/>
+        <use xlink:href="#be-alexandervanhee-gradia-window" y="3" fill="#a6bfcd"/>
+        <use xlink:href="#be-alexandervanhee-gradia-window" fill="#ffffff"/>
+        <rect x="32" y="30" width="64" height="60" rx="12" fill="url(#be-alexandervanhee-gradia-porcelain)"/>
+        <rect x="40" y="39" width="24" height="8" rx="4" fill="#929dab"/>
+        <rect x="40" y="40" width="24" height="7" rx="3.5" fill="#aab3be"/>
+        <circle cx="81" cy="44" r="9" fill="#ffffff"/>
+        <circle cx="81" cy="43" r="9" fill="#cdd4dc"/>
+        <path d="m78.5 40.5 5 5m0-5-5 5" fill="none" stroke="#444c57" stroke-width="2.5" stroke-linecap="round"/>
+        <rect x="38" y="57" width="52" height="28" rx="7" fill="#ffffff"/>
+        <rect x="38" y="56" width="52" height="28" rx="7" fill="#d9dfe6"/>
+        <g fill="#9da8b6">
+          <rect x="42" y="62" width="22" height="4" rx="2"/>
+          <rect x="42" y="74" width="22" height="4" rx="2"/>
+          <rect x="68" y="59.5" width="18" height="9" rx="4.5"/>
+        </g>
+        <circle cx="72.5" cy="64.5" r="3.5" fill="#303946"/>
+        <circle cx="72.5" cy="63.75" r="3.5" fill="#515b68"/>
+        <rect x="68" y="71.5" width="18" height="9" rx="4.5" fill="#287cea"/>
+        <circle cx="81.5" cy="76.5" r="3.5" fill="#1858af"/>
+        <circle cx="81.5" cy="75.75" r="3.5" fill="#ffffff"/>
+      </g>
+      <g id="io-github-codebyfog-HAG" transform="translate(311 208) scale(1.0625)">
+        <title>io.github.codebyfog.HAG</title>
+        <defs>
+          <linearGradient id="io-github-codebyfog-HAG-violet" gradientUnits="userSpaceOnUse" x1="47" y1="26" x2="88" y2="91">
+            <stop stop-color="#a14ce9"/>
+            <stop offset=".6" stop-color="#822dc9"/>
+            <stop offset="1" stop-color="#691fae"/>
+          </linearGradient>
+          <linearGradient id="io-github-codebyfog-HAG-light" gradientUnits="userSpaceOnUse" x1="66" y1="12" x2="66" y2="78">
+            <stop stop-color="#d6a5ff"/>
+            <stop offset="1" stop-color="#ad68ec" stop-opacity="0"/>
+          </linearGradient>
+          <linearGradient id="io-github-codebyfog-HAG-brim" x2="0" y2="1">
+            <stop stop-color="#7c2ac0"/>
+            <stop offset="1" stop-color="#9b49df"/>
+          </linearGradient>
+          <linearGradient id="io-github-codebyfog-HAG-wall">
+            <stop stop-color="#622396"/>
+            <stop offset=".26" stop-color="#6d2aa6"/>
+            <stop offset=".85" stop-color="#491675"/>
+            <stop offset="1" stop-color="#56208e"/>
+          </linearGradient>
+          <path id="io-github-codebyfog-HAG-hat" d="M28 85C41 50 50 12 83 12C96 12 105 20 105 29
+            C105 37 100 43 93 43C89 43 87 41 87 39C87 33 96 39 96 31
+            C96 28 93.5 26 90 26C82 26 78 34 83 47L98 85C83 92 43 92 28 85Z"/>
+          <radialGradient id="io-github-codebyfog-HAG-shade" gradientUnits="userSpaceOnUse" cx="63" cy="85" r="37" gradientTransform="translate(0 61.2) scale(1 .28)">
+            <stop stop-color="#3e046e" stop-opacity=".65"/>
+            <stop offset=".58" stop-color="#40036c" stop-opacity=".4"/>
+            <stop offset="1" stop-color="#41056c" stop-opacity="0"/>
+          </radialGradient>
+          <path id="io-github-codebyfog-HAG-prompt" d="M46.9 59.8a3.5 3.5 0 0 1 4.2-5.6l14 10.5a3.5 3.5 0 0 1 0 5.6l-14 10.5a3.5 3.5 0 0 1-4.2-5.6l10.27-7.7Z
+            M71 74.5h11a3.5 3.5 0 0 1 0 7H71a3.5 3.5 0 0 1 0-7Z"/>
+        </defs>
+        <path fill="url(#io-github-codebyfog-HAG-wall)" d="M8 97H120V99C120 109 95 116 64 116S8 109 8 99Z"/>
+        <path fill="url(#io-github-codebyfog-HAG-brim)" d="M8 97C8 92 17 87.6 28 85H98C111 87.6 120 92 120 97C120 103 94 108 64 108S8 103 8 97Z"/>
+        <path fill="#c688fa" d="M8 97C8 103 34 108 64 108S120 103 120 97C116 102 92 106 64 106S12 102 8 97Z"/>
+        <path fill="url(#io-github-codebyfog-HAG-shade)" d="M28 85H98C96 101 30 101 28 85Z"/>
+        <path fill="#501686" d="M105 29V31.5C105 39.5 100 45.5 93 45.5C89 45.5 87 43.5 87 41.5V39L100 40V20H77V42H81C80 33 84 28.5 90 28.5Q96 28.5 96 33.5L100 29Z"/>
+        <use xlink:href="#io-github-codebyfog-HAG-hat" fill="url(#io-github-codebyfog-HAG-violet)"/>
+        <path fill="url(#io-github-codebyfog-HAG-light)" d="M28 85C41 50 50 12 83 12C96 12 105 20 105 29
+          C105 21.5 96 14.2 83 14.2C52.5 14.2 42.3 54 28 85Z"/>
+        <path fill="#c484f6" d="M87 39C87 33 96 39 96 31C97 40 89 36 87 40Z"/>
+        <use xlink:href="#io-github-codebyfog-HAG-prompt" y="2" fill="#501486"/>
+        <use xlink:href="#io-github-codebyfog-HAG-prompt" fill="#fff2d9"/>
+      </g>
+      <g id="org-gnome-DejaDup" transform="translate(485 208) scale(1.0625)">
+        <title>org.gnome.DejaDup</title>
+        <defs>
+          <linearGradient id="org-gnome-DejaDup-base">
+            <stop stop-color="#322e3d"/>
+            <stop offset=".055" stop-color="#5a5665"/>
+            <stop offset=".11" stop-color="#322e3d"/>
+            <stop offset=".89" stop-color="#322e3d"/>
+            <stop offset=".945" stop-color="#5a5665"/>
+            <stop offset="1" stop-color="#322e3d"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-DejaDup-edge" x2="0" y2="1">
+            <stop stop-color="#aaa7b5"/>
+            <stop offset=".5" stop-color="#777383"/>
+            <stop offset="1" stop-color="#575362"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-DejaDup-case" x2="0" y2="1">
+            <stop stop-color="#686473"/>
+            <stop offset="1" stop-color="#45414f"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-DejaDup-door-edge" x2="0" y2="1">
+            <stop stop-color="#e6e4eb"/>
+            <stop offset=".6" stop-color="#aca9b4"/>
+            <stop offset="1" stop-color="#76727e"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-DejaDup-door" x2="0" y2="1">
+            <stop stop-color="#afacb5"/>
+            <stop offset="1" stop-color="#827f8c"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-DejaDup-silver" x2="0" y2="1">
+            <stop stop-color="#f9f8fb"/>
+            <stop offset=".48" stop-color="#d9d7df"/>
+            <stop offset="1" stop-color="#aaa7b4"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-DejaDup-metal">
+            <stop stop-color="#c0bdca"/>
+            <stop offset=".35" stop-color="#fff"/>
+            <stop offset=".68" stop-color="#d3d1dc"/>
+            <stop offset="1" stop-color="#9794a4"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-DejaDup-left" xlink:href="#org-gnome-DejaDup-metal" x1="65.5" y1="73.402" x2="62.5" y2="78.598" gradientUnits="userSpaceOnUse"/>
+          <linearGradient id="org-gnome-DejaDup-right" xlink:href="#org-gnome-DejaDup-metal" x1="62.5" y1="73.402" x2="65.5" y2="78.598" gradientUnits="userSpaceOnUse"/>
+          <linearGradient id="org-gnome-DejaDup-lower" xlink:href="#org-gnome-DejaDup-metal" x1="61" y1="76" x2="67" y2="76" gradientUnits="userSpaceOnUse"/>
+          <filter id="org-gnome-DejaDup-shadow" x="-.3" y="-.3" width="1.6" height="1.6" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="1.1"/>
+          </filter>
+          <g id="org-gnome-DejaDup-hinge">
+            <path d="M23.5 32a3.5 1.2 0 0 1 7 0v14h-7Z" fill="url(#org-gnome-DejaDup-metal)"/>
+            <path fill="#393543" d="M23.5 38a3.5 1.2 0 0 1 7 0v2.3a3.5 1.2 0 0 0-7 0Z
+              M23.5 46a3.5 1.2 0 0 1 7 0H28v1.15a3.5 1.2 0 0 1-4.5-1.15Z"/>
+          </g>
+          <path id="org-gnome-DejaDup-ticks" d="M64 26v6M79 41h-6M64 56v-6M49 41h6"/>
+          <path id="org-gnome-DejaDup-handle" d="M47.55 66.5 64 76 80.45 66.5M64 76v17"/>
+        </defs>
+        <rect x="19" y="15.5" width="90" height="105" rx="11" fill="url(#org-gnome-DejaDup-base)"/>
+        <rect x="19" y="7.5" width="90" height="105" rx="11" fill="url(#org-gnome-DejaDup-edge)"/>
+        <rect x="21" y="9.5" width="86" height="101" rx="9" fill="url(#org-gnome-DejaDup-case)"/>
+        <rect x="27" y="16" width="74" height="90" rx="6" fill="#322e3c"/>
+        <rect x="28" y="17" width="72" height="86" rx="5" fill="url(#org-gnome-DejaDup-door-edge)"/>
+        <rect x="30" y="19" width="68" height="82" rx="3.5" fill="url(#org-gnome-DejaDup-door)"/>
+        <use xlink:href="#org-gnome-DejaDup-hinge"/>
+        <use xlink:href="#org-gnome-DejaDup-hinge" y="42"/>
+        <circle cx="64" cy="45" r="16" fill="#302b3b" opacity=".45" filter="url(#org-gnome-DejaDup-shadow)"/>
+        <circle cx="64" cy="43.5" r="16" fill="#5b5766"/>
+        <circle cx="64" cy="41" r="16" fill="url(#org-gnome-DejaDup-silver)"/>
+        <g stroke="#74707e" stroke-width="2.6">
+          <use xlink:href="#org-gnome-DejaDup-ticks"/>
+          <use xlink:href="#org-gnome-DejaDup-ticks" transform="rotate(30 64 41)"/>
+          <use xlink:href="#org-gnome-DejaDup-ticks" transform="rotate(60 64 41)"/>
+        </g>
+        <circle cx="64" cy="41" r="7.5" fill="#403c4a"/>
+        <circle cx="64" cy="41" r="4.5" fill="url(#org-gnome-DejaDup-silver)"/>
+        <circle cx="64" cy="77" r="8" fill="#423e4c"/>
+        <g stroke-linecap="round" fill="none" stroke-width="6">
+          <use xlink:href="#org-gnome-DejaDup-handle" stroke="#262232" opacity=".6" transform="translate(0 3.5)" filter="url(#org-gnome-DejaDup-shadow)"/>
+          <use xlink:href="#org-gnome-DejaDup-handle" stroke="#5c5867" transform="translate(0 2)"/>
+          <path d="M64 76v17" stroke="url(#org-gnome-DejaDup-lower)"/>
+          <path d="M47.55 66.5 64 76" stroke="url(#org-gnome-DejaDup-left)"/>
+          <path d="M80.45 66.5 64 76" stroke="url(#org-gnome-DejaDup-right)"/>
+        </g>
+        <circle cx="64" cy="77.5" r="6" fill="#918e9d"/>
+        <circle cx="64" cy="76" r="6" fill="#faf9fc"/>
+      </g>
+      <g id="org-godotengine-Godot" transform="translate(659 208) scale(1.0625)">
+        <title>org.godotengine.Godot</title>
+        <defs>
+          <linearGradient id="org-godotengine-Godot-wall">
+            <stop stop-color="#599ed1"/>
+            <stop offset=".05" stop-color="#83c1ef"/>
+            <stop offset=".1" stop-color="#599ed1"/>
+            <stop offset=".9" stop-color="#599ed1"/>
+            <stop offset=".95" stop-color="#83c1ef"/>
+            <stop offset="1" stop-color="#599ed1"/>
+          </linearGradient>
+          <linearGradient id="org-godotengine-Godot-rim" x2="0" y2="1">
+            <stop stop-color="#ffffff"/>
+            <stop offset="1" stop-color="#edf7ff"/>
+          </linearGradient>
+          <linearGradient id="org-godotengine-Godot-sky" x2="0" y2="1">
+            <stop stop-color="#e4f4ff"/>
+            <stop offset="1" stop-color="#c6e5ff"/>
+          </linearGradient>
+          <linearGradient id="org-godotengine-Godot-blue" x2="0" y2="1">
+            <stop stop-color="#5ba5da"/>
+            <stop offset=".7" stop-color="#478cbf"/>
+            <stop offset="1" stop-color="#3e82b8"/>
+          </linearGradient>
+          <linearGradient id="org-godotengine-Godot-edge">
+            <stop stop-color="#2c6c9e"/>
+            <stop offset=".24" stop-color="#3077a9"/>
+            <stop offset=".5" stop-color="#266493"/>
+            <stop offset=".76" stop-color="#3077a9"/>
+            <stop offset="1" stop-color="#2c6c9e"/>
+          </linearGradient>
+          <filter id="org-godotengine-Godot-shadow" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="2.25"/>
+          </filter>
+          <path id="org-godotengine-Godot-head" d="
+            M27 79V51.5Q27 50.4 26.3 49.4L22.8 44.3Q21.3 42.1 22.8 39.8
+            Q25.3 36 28.5 32.9Q30.3 31.1 32.7 32.3L37.1 34.65Q38.45 35.35 39.6 34.35
+            Q41.8 32.4 44.2 31Q45.6 30.2 45.45 28.55L45 23.7Q44.8 21.2 47.3 20.2
+            Q51 18.6 54.2 17.8Q56.7 17.2 57.9 19.7L59.75 24.15Q60.35 25.45 61.85 25.3
+            Q64 25.1 66.15 25.3Q67.65 25.45 68.25 24.15L70.1 19.7Q71.3 17.2 73.8 17.8
+            Q77 18.6 80.7 20.2Q83.2 21.2 83 23.7L82.55 28.55Q82.4 30.2 83.8 31
+            Q86.2 32.4 88.4 34.35Q89.55 35.35 90.9 34.65L95.3 32.3Q97.7 31.1 99.5 32.9
+            Q102.7 36 105.2 39.8Q106.7 42.1 105.2 44.3L101.7 49.4
+            Q101 50.4 101 51.5V79C101 103 27 103 27 79Z"/>
+          <clipPath id="org-godotengine-Godot-face"><use xlink:href="#org-godotengine-Godot-head"/></clipPath>
+          <g id="org-godotengine-Godot-features">
+            <circle cx="44.75" cy="58" r="8.75"/>
+            <circle cx="83.25" cy="58" r="8.75"/>
+            <rect x="61.25" y="54.5" width="5.5" height="12.5" rx="2.75"/>
+            <path d="M26 73L39.25 74.3Q41 74.5 41.15 76.2L41.5 80.5Q41.6 81.6 42.7 81.7L54.5 82.55Q55.75 82.65 55.9 81.4L56.5 77.25Q56.75 75.5 58.5 75.5H69.5Q71.25 75.5 71.5 77.25L72.1 81.4Q72.25 82.65 73.5 82.55L85.3 81.7Q86.4 81.6 86.5 80.5L86.85 76.2Q87 74.5 88.75 74.3L102 73" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="3.5"/>
+          </g>
+          <linearGradient id="org-godotengine-Godot-light" x2="0" y2="1">
+            <stop stop-color="#acdfff"/>
+            <stop offset=".31" stop-color="#acdfff"/>
+            <stop offset=".55" stop-color="#4c93c6"/>
+            <stop offset="1" stop-color="#3e82b8"/>
+          </linearGradient>
+        </defs>
+        <rect x="11.5" y="15.5" width="105" height="105" rx="13" fill="url(#org-godotengine-Godot-wall)"/>
+        <rect x="11.5" y="7.5" width="105" height="105" rx="13" fill="url(#org-godotengine-Godot-rim)"/>
+        <rect x="13.622333" y="9.622333" width="100.755334" height="100.755334" rx="12" fill="url(#org-godotengine-Godot-sky)"/>
+        <use xlink:href="#org-godotengine-Godot-head" y="5" fill="#235282" opacity=".35" filter="url(#org-godotengine-Godot-shadow)"/>
+        <g fill="url(#org-godotengine-Godot-edge)">
+          <use xlink:href="#org-godotengine-Godot-head" y="3"/>
+          <use xlink:href="#org-godotengine-Godot-head" y="1.5"/>
+        </g>
+        <use xlink:href="#org-godotengine-Godot-head" fill="url(#org-godotengine-Godot-light)"/>
+        <g clip-path="url(#org-godotengine-Godot-face)">
+          <use xlink:href="#org-godotengine-Godot-head" y="1.6" fill="url(#org-godotengine-Godot-blue)"/>
+          <use xlink:href="#org-godotengine-Godot-features" y="1" color="#326fa1" fill="#326fa1" opacity=".7"/>
+          <use xlink:href="#org-godotengine-Godot-features" fill="#ffffff" color="#ffffff"/>
+          <g fill="#344051">
+            <circle cx="45.5" cy="58.5" r="5.65"/>
+            <circle cx="82.5" cy="58.5" r="5.65"/>
+          </g>
+        </g>
+      </g>
+      <g id="org-gnome-World-PikaBackup" transform="translate(833 208) scale(1.0625)">
+        <title>org.gnome.World.PikaBackup</title>
+        <defs>
+          <linearGradient id="org-gnome-World-PikaBackup-wall">
+            <stop stop-color="#87339f"/>
+            <stop offset=".3" stop-color="#87339f"/>
+            <stop offset=".5" stop-color="#a846b9"/>
+            <stop offset=".7" stop-color="#87339f"/>
+            <stop offset="1" stop-color="#87339f"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-World-PikaBackup-rim" x2="0" y2="1">
+            <stop stop-color="#f4e1f6"/>
+            <stop offset="1" stop-color="#d585dc"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-World-PikaBackup-orange">
+            <stop stop-color="#d65312"/>
+            <stop offset=".28" stop-color="#ef6108"/>
+            <stop offset=".5" stop-color="#ff871b"/>
+            <stop offset=".72" stop-color="#ef6108"/>
+            <stop offset="1" stop-color="#d65312"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-World-PikaBackup-gold">
+            <stop stop-color="#dc8c04"/>
+            <stop offset=".25" stop-color="#f3ad08"/>
+            <stop offset=".5" stop-color="#ffcf2c"/>
+            <stop offset=".75" stop-color="#f3ad08"/>
+            <stop offset="1" stop-color="#dc8c04"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-World-PikaBackup-face" x2="0" y2="1">
+            <stop stop-color="#ca6ed4"/>
+            <stop offset="1" stop-color="#b551c2"/>
+          </linearGradient>
+          <path id="org-gnome-World-PikaBackup-history" d="M40.489 29.989A33.25 33.25 0 1 1 31.883 62.106
+            A3.25 3.25 0 0 1 38.161 60.423A26.75 26.75 0 1 0 45.085 34.585
+            L49.237 38.737A1.8 1.8 0 0 1 47.964 41.81
+            H36.65A3.4 3.4 0 0 1 33.25 38.41
+            V27.09A1.8 1.8 0 0 1 36.323 25.817Z
+            M60.75 37.5a3.25 3.25 0 0 1 6.5 0V53.66
+            L77.672 59.913a3.25 3.25 0 0 1 -3.344 5.574
+            L62.328 58.287Q60.75 57.288 60.75 55.5Z"/>
+          <clipPath id="org-gnome-World-PikaBackup-front"><use xlink:href="#org-gnome-World-PikaBackup-history"/></clipPath>
+          <clipPath id="org-gnome-World-PikaBackup-raised"><use xlink:href="#org-gnome-World-PikaBackup-history" y="-1.2"/></clipPath>
+          <filter id="org-gnome-World-PikaBackup-shadow" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="1.6"/>
+          </filter>
+        </defs>
+        <path d="M14 67a50 50 0 0 1 100 0v6a50 50 0 0 1 -100 0Z" fill="url(#org-gnome-World-PikaBackup-orange)"/>
+        <path d="M14 61a50 50 0 0 1 100 0v6a50 50 0 0 1 -100 0Z" fill="url(#org-gnome-World-PikaBackup-gold)"/>
+        <path d="M14 55a50 50 0 0 1 100 0v6a50 50 0 0 1 -100 0Z" fill="url(#org-gnome-World-PikaBackup-wall)"/>
+        <circle cx="64" cy="55" r="50" fill="url(#org-gnome-World-PikaBackup-rim)"/>
+        <circle cx="64" cy="55" r="47.75" fill="url(#org-gnome-World-PikaBackup-face)"/>
+        <use xlink:href="#org-gnome-World-PikaBackup-history" y="3" fill="#4f105e" opacity=".36" filter="url(#org-gnome-World-PikaBackup-shadow)"/>
+        <use xlink:href="#org-gnome-World-PikaBackup-history" fill="#e2a8e8"/>
+        <g clip-path="url(#org-gnome-World-PikaBackup-front)">
+          <g clip-path="url(#org-gnome-World-PikaBackup-raised)">
+            <use xlink:href="#org-gnome-World-PikaBackup-history" fill="#ffffff"/>
+            <use xlink:href="#org-gnome-World-PikaBackup-history" y="1.2" fill="#fce6fc"/>
+          </g>
+        </g>
+      </g>
+      <g id="io-github-ilya-zlobintsev-LACT" transform="translate(1007 208) scale(1.0625)">
+        <title>io.github.ilya_zlobintsev.LACT</title>
+        <defs>
+          <linearGradient id="io-github-ilya-zlobintsev-LACT-wall">
+            <stop stop-color="#811d29"/>
+            <stop offset=".05" stop-color="#b4313d"/>
+            <stop offset=".1" stop-color="#881e2c"/>
+            <stop offset=".9" stop-color="#881e2c"/>
+            <stop offset=".95" stop-color="#b4313d"/>
+            <stop offset="1" stop-color="#811d29"/>
+          </linearGradient>
+          <linearGradient id="io-github-ilya-zlobintsev-LACT-rim" x2="0" y2="1">
+            <stop stop-color="#ffb0ac"/>
+            <stop offset="1" stop-color="#ed6469"/>
+          </linearGradient>
+          <path id="io-github-ilya-zlobintsev-LACT-blade" d="M-2-2C-8.5-10-7-17.6-3-18.4Q1-19.1 4.5-18.1C6-17.7 6.2-16.5 5-15.6C.6-12.2-1.1-8 .1-3Z"/>
+          <g id="io-github-ilya-zlobintsev-LACT-fan">
+            <circle cy="1.5" r="22" fill="#e76469"/>
+            <circle r="22" fill="#302d3d"/>
+            <g fill="#858294">
+              <use xlink:href="#io-github-ilya-zlobintsev-LACT-blade"/>
+              <use xlink:href="#io-github-ilya-zlobintsev-LACT-blade" transform="rotate(60)"/>
+              <use xlink:href="#io-github-ilya-zlobintsev-LACT-blade" transform="rotate(120)"/>
+              <use xlink:href="#io-github-ilya-zlobintsev-LACT-blade" transform="rotate(180)"/>
+              <use xlink:href="#io-github-ilya-zlobintsev-LACT-blade" transform="rotate(240)"/>
+              <use xlink:href="#io-github-ilya-zlobintsev-LACT-blade" transform="rotate(300)"/>
+            </g>
+            <circle r="6" fill="#575365"/>
+          </g>
+        </defs>
+        <path fill="#413b49" d="M30 92H96V99H49V98H44V99H30Z"/>
+        <path fill="#edb655" d="M30 99H44V103Q44 105 42 105H32Q30 105 30 103ZM49 99H96V103Q96 105 94 105H51Q49 105 49 103Z"/>
+        <rect x="11" y="35" width="110" height="60" rx="10" fill="url(#io-github-ilya-zlobintsev-LACT-wall)"/>
+        <rect x="11" y="28" width="110" height="60" rx="10" fill="url(#io-github-ilya-zlobintsev-LACT-rim)"/>
+        <rect x="13" y="30" width="106" height="56" rx="8" fill="#cf3945"/>
+        <path fill="#a62e3c" d="M13 46H119V70H13Z"/>
+        <path fill="#dc636c" d="M119 46H121V70H119Z"/>
+        <use xlink:href="#io-github-ilya-zlobintsev-LACT-fan" x="41.5" y="58"/>
+        <use xlink:href="#io-github-ilya-zlobintsev-LACT-fan" x="91.5" y="58"/>
+        <path fill="#6b6775" d="M6 24H12Q14 24 14 26V108Q14 110 12 110H10Q8 110 8 108V30H6Q4 30 4 28V26Q4 24 6 24Z"/>
+        <path fill="#b5b4bf" d="M6 24H12V105Q12 107 10 107H8V28H6Q4 28 4 26T6 24Z"/>
+      </g>
+    </g>
+    <g id="row-3">
+      <g id="org-gnome-Settings" transform="translate(50 367) scale(1.0625)">
+        <title>org.gnome.Settings</title>
+        <defs>
+          <linearGradient id="org-gnome-Settings-steel" x1=".35" y1="0" x2=".57" y2="1">
+            <stop stop-color="#d1d8e2"/>
+            <stop offset="0.5" stop-color="#e4e8f0"/>
+            <stop offset="1" stop-color="#aeb9cb"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-Settings-lip" x2="0" y2="1">
+            <stop stop-color="#ffffff"/>
+            <stop offset="0.5" stop-color="#eef1f7"/>
+            <stop offset="1" stop-color="#c7d1df"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-Settings-edge">
+            <stop stop-color="#677386"/>
+            <stop offset="0.05" stop-color="#9fabbf"/>
+            <stop offset="0.13" stop-color="#677386"/>
+            <stop offset="0.2" stop-color="#9fabbf"/>
+            <stop offset="0.33" stop-color="#677386"/>
+            <stop offset="0.5" stop-color="#9fabbf"/>
+            <stop offset="0.67" stop-color="#677386"/>
+            <stop offset="0.8" stop-color="#9fabbf"/>
+            <stop offset="0.87" stop-color="#677386"/>
+            <stop offset="0.95" stop-color="#9fabbf"/>
+            <stop offset="1" stop-color="#677386"/>
+          </linearGradient>
+          <path id="org-gnome-Settings-gear" fill-rule="evenodd" d="M60 5L68 5C71 5 72.2 6.2 73 9.6L73.8 13C74.9 17.67 80.06 19.35 83.7 16.22L86.34 13.94C88.99 11.66 90.67 11.39 93.09 13.15
+              L99.56 17.86C101.99 19.62 102.26 21.29 100.91 24.52L99.55 27.74C97.7 32.17 100.89 36.55 105.67 36.16L109.15 35.87C112.63 35.58 114.14 36.35 115.07 39.2
+              L117.54 46.81C118.47 49.66 117.7 51.17 114.71 52.99L111.73 54.8C107.62 57.29 107.62 62.71 111.73 65.2L114.71 67.01C117.7 68.83 118.47 70.34 117.54 73.19
+              L115.07 80.8C114.14 83.65 112.63 84.42 109.15 84.13L105.67 83.84C100.89 83.45 97.7 87.83 99.55 92.26L100.91 95.48C102.26 98.71 101.99 100.38 99.56 102.14
+              L93.09 106.85C90.67 108.61 88.99 108.34 86.34 106.06L83.7 103.78C80.06 100.65 74.9 102.33 73.8 107L73 110.4C72.2 113.8 71 115 68 115
+              L60 115C57 115 55.8 113.8 55 110.4L54.2 107C53.1 102.33 47.94 100.65 44.3 103.78L41.66 106.06C39.01 108.34 37.33 108.61 34.91 106.85
+              L28.44 102.14C26.01 100.38 25.74 98.71 27.09 95.48L28.45 92.26C30.3 87.83 27.11 83.45 22.33 83.84L18.85 84.13C15.37 84.42 13.86 83.65 12.93 80.8
+              L10.46 73.19C9.53 70.34 10.3 68.83 13.29 67.01L16.27 65.2C20.38 62.71 20.38 57.29 16.27 54.8L13.29 52.99C10.3 51.17 9.53 49.66 10.46 46.81
+              L12.93 39.2C13.86 36.35 15.37 35.58 18.85 35.87L22.33 36.16C27.11 36.55 30.3 32.17 28.45 27.74L27.09 24.52C25.74 21.29 26.01 19.62 28.44 17.86
+              L34.91 13.15C37.33 11.39 39.01 11.66 41.66 13.94L44.3 16.22C47.94 19.35 53.1 17.67 54.2 13L55 9.6C55.8 6.2 57 5 60 5Z
+              M42 60a22 22 0 1 0 44 0a22 22 0 1 0 -44 0Z"/>
+          <clipPath id="org-gnome-Settings-face"><use xlink:href="#org-gnome-Settings-gear" clip-rule="evenodd"/></clipPath>
+          <linearGradient id="org-gnome-Settings-inside" x2="0" y2="1">
+            <stop stop-color="#525c6b"/>
+            <stop offset="1" stop-color="#8993a5"/>
+          </linearGradient>
+        </defs>
+        <g fill="url(#org-gnome-Settings-edge)">
+          <use xlink:href="#org-gnome-Settings-gear" y="7"/>
+          <path d="M101.72 21.35h-5v7h5ZM26.28 21.35h5v7h-5ZM101.72 98.65h-5v7h5ZM26.28 98.65h5v7h-5ZM117.91 48.81h-5v7h5ZM10.09 48.81h5v7h-5ZM117.91 71.19h-5v7h5ZM10.09 71.19h5v7h-5Z"/>
+        </g>
+        <path fill="url(#org-gnome-Settings-inside)" d="M42 60a22 22 0 0 1 44 0v7a22 22 0 0 0 -44 0Z"/>
+        <use xlink:href="#org-gnome-Settings-gear" fill="url(#org-gnome-Settings-steel)"/>
+        <g clip-path="url(#org-gnome-Settings-face)">
+          <use xlink:href="#org-gnome-Settings-gear" fill="none" stroke="url(#org-gnome-Settings-lip)" stroke-width="4"/>
+        </g>
+      </g>
+      <g id="com-discord-libdiscord" transform="translate(224 367) scale(1.0625)">
+        <title>com.discord.libdiscord</title>
+        <defs>
+          <linearGradient id="com-discord-libdiscord-wall" x1="9" x2="119" y1="123" y2="123" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#9f2918"/>
+            <stop offset=".30103558" stop-color="#9f2918"/>
+            <stop offset=".50172597" stop-color="#c23d27"/>
+            <stop offset=".70103556" stop-color="#9f2918"/>
+            <stop offset="1" stop-color="#9f2918"/>
+          </linearGradient>
+          <linearGradient id="com-discord-libdiscord-rim" x1="64" y1="5" x2="64" y2="115" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#f9d6ce"/>
+            <stop offset="1" stop-color="#e9725d"/>
+          </linearGradient>
+          <clipPath id="com-discord-libdiscord-bounds"><path d="M 0,0 H 71 V 55 H 0 Z"/></clipPath>
+          <filter id="com-discord-libdiscord-shadow" x="-.084507101" y="-.19232116" width="1.1690142" height="1.3031903" color-interpolation-filters="sRGB">
+            <feFlood flood-color="#670e07" flood-opacity=".30" result="color"/>
+            <feGaussianBlur in="SourceGraphic" stdDeviation="2.5" result="blur"/>
+            <feOffset in="blur" dy="-4.4080105633802873" result="offset"/>
+            <feComposite in="color" in2="offset" operator="in" result="cast"/>
+            <feComposite in="SourceGraphic" in2="cast" operator="over"/>
+          </filter>
+        </defs>
+        <path d="M64 5A55 55 0 0 0 9 60V68A55 55 0 0 0 64 123A55 55 0 0 0 119 68V60A55 55 0 0 0 64 5Z" fill="url(#com-discord-libdiscord-wall)"/>
+        <circle cx="64" cy="60" r="55" fill="url(#com-discord-libdiscord-rim)"/>
+        <circle cx="64" cy="60" r="52.613155" fill="#ce422b"/>
+        <g transform="matrix(1.0633017,0,0,-1.0633017,26.252805,91.109543)" filter="url(#com-discord-libdiscord-shadow)">
+          <g clip-path="url(#com-discord-libdiscord-bounds)">
+            <path transform="translate(47.3174,17.6746)" fill="#ffebe6" d="m 0,0 c -3.498,0 -6.38,3.212 -6.38,7.156 0,3.945 2.826,7.156 6.38,7.156 3.583,0 6.437,-3.24 6.381,-7.156 C 6.381,3.212 3.583,0 0,0 m -23.591,0 c -3.499,0 -6.381,3.212 -6.381,7.156 0,3.945 2.826,7.156 6.381,7.156 3.582,0 6.436,-3.24 6.38,-7.156 0,-3.944 -2.827,-7.156 -6.38,-7.156 m 36.378,32.428 c -4.525,2.076 -9.378,3.606 -14.452,4.482 -0.092,0.017 -0.185,-0.025 -0.232,-0.11 -0.624,-1.11 -1.315,-2.558 -1.799,-3.696 -5.457,0.817 -10.887,0.817 -16.232,0 -0.485,1.163 -1.201,2.586 -1.828,3.696 -0.047,0.082 -0.14,0.124 -0.232,0.11 -5.071,-0.873 -9.924,-2.403 -14.452,-4.482 -0.039,-0.017 -0.073,-0.046 -0.095,-0.082 -9.204,-13.752 -11.726,-27.165 -10.489,-40.412 0.005,-0.065 0.042,-0.126 0.092,-0.166 6.073,-4.46 11.956,-7.167 17.729,-8.962 0.093,-0.029 0.191,0.006 0.249,0.082 1.366,1.865 2.583,3.831 3.627,5.899 0.062,0.121 0.003,0.265 -0.123,0.313 -1.931,0.732 -3.77,1.626 -5.538,2.639 -0.14,0.082 -0.151,0.282 -0.023,0.378 0.373,0.279 0.745,0.57 1.1,0.862 0.065,0.054 0.154,0.065 0.23,0.032 11.619,-5.306 24.199,-5.306 35.682,0 0.075,0.036 0.165,0.024 0.231,-0.029 0.356,-0.293 0.729,-0.586 1.104,-0.865 0.128,-0.096 0.12,-0.296 -0.021,-0.378 -1.768,-1.033 -3.606,-1.907 -5.541,-2.636 -0.126,-0.048 -0.181,-0.195 -0.12,-0.316 1.067,-2.065 2.284,-4.031 3.624,-5.896 0.057,-0.079 0.158,-0.114 0.249,-0.085 5.802,1.795 11.685,4.502 17.757,8.962 0.054,0.04 0.087,0.098 0.093,0.164 1.48,15.314 -2.48,28.618 -10.497,40.411 -0.021,0.039 -0.054,0.068 -0.093,0.085"/>
+          </g>
+        </g>
+        <path fill="#ffffff" d="m 53.22266,33.066406 c -0.0122,3.3e-5 -0.0249,0.002 -0.0371,0.0039 -5.392,0.928264 -10.55256,2.55502 -15.36719,4.765626 -0.0415,0.01808 -0.0781,0.04766 -0.10156,0.08594 -8.49914,12.698836 -11.63941,25.126627 -11.45703,37.402344 0.17425,-11.625409 3.41915,-23.392684 11.45703,-35.402344 0.0235,-0.03828 0.0601,-0.06786 0.10156,-0.08594 4.81463,-2.210606 9.97519,-3.837362 15.36719,-4.765626 0.0122,-0.0019 0.0249,-0.0039 0.0371,-0.0039 0.0851,-2.32e-4 0.16528,0.0448 0.20898,0.121094 0.66669,1.180265 1.42961,2.693067 1.94531,3.929688 5.68335,-0.868719 11.45538,-0.868719 17.25782,0 0.51463,-1.210039 1.25056,-2.749423 1.91406,-3.929688 0.05,-0.09039 0.14829,-0.135267 0.24609,-0.117188 5.3952,0.931455 10.55575,2.558212 15.36719,4.765626 0.0415,0.01808 0.0773,0.04837 0.0996,0.08984 7.16215,10.535524 11.27918,22.205776 11.47851,35.324219 0.2088,-13.936091 -3.95441,-26.256276 -11.47851,-37.324219 -0.0223,-0.04147 -0.0581,-0.07176 -0.0996,-0.08984 -4.81144,-2.207414 -9.97199,-3.834171 -15.36719,-4.765626 -0.0978,-0.01808 -0.19612,0.0268 -0.24609,0.117188 -0.6635,1.180265 -1.39943,2.719648 -1.91406,3.929688 -5.80244,-0.868719 -11.57447,-0.868719 -17.25782,0 -0.5157,-1.236621 -1.27862,-2.749423 -1.94531,-3.929688 -0.0437,-0.07629 -0.12384,-0.121326 -0.20898,-0.121094 z m 4.99218,32.585938 c -0.41205,3.749602 -3.24487,6.664062 -6.73437,6.664062 -3.42128,0 -6.2876,-2.887636 -6.72656,-6.613281 -0.0384,0.328813 -0.0586,0.663404 -0.0586,1.003906 0,4.193662 3.06467,7.609375 6.78516,7.609375 3.77791,0 6.78517,-3.415713 6.78515,-7.609375 0.005,-0.357306 -0.0118,-0.709684 -0.0508,-1.054687 z m 25.08399,0.002 c -0.40868,3.748542 -3.21415,6.662109 -6.73242,6.662109 -3.42031,0 -6.28746,-2.887637 -6.72657,-6.613281 -0.0384,0.328812 -0.0586,0.663405 -0.0586,1.003906 0,4.193662 3.06573,7.609375 6.78516,7.609375 3.80981,0 6.7832,-3.415713 6.7832,-7.609375 0.005,-0.356547 -0.012,-0.708434 -0.0508,-1.052734 z m -38.5,16.101562 c -0.0132,0.0071 -0.0252,0.01547 -0.0371,0.02539 -0.37747,0.31048 -0.77331,0.619356 -1.16992,0.916016 -0.13609,0.10207 -0.12544,0.315143 0.0234,0.402343 1.68899,0.96773 3.43854,1.834053 5.26563,2.564453 0.25969,-0.470056 0.51142,-0.945462 0.75391,-1.425781 0.0659,-0.12866 0.003,-0.280993 -0.13086,-0.332031 -1.62568,-0.616259 -3.19094,-1.340703 -4.70508,-2.150391 z m 38.36523,0.0059 c -1.51597,0.815681 -3.08179,1.52612 -4.71289,2.140625 -0.13398,0.05104 -0.19181,0.207277 -0.12695,0.335937 0.24686,0.477751 0.502,0.950185 0.76367,1.417969 1.82569,-0.723619 3.57062,-1.571995 5.25586,-2.556641 0.14992,-0.08719 0.15758,-0.300273 0.0215,-0.402343 -0.39874,-0.29666 -0.79529,-0.606416 -1.17382,-0.917969 -0.008,-0.0068 -0.0182,-0.01205 -0.0273,-0.01758 z"/>
+        <path fill="#ffb9ac" d="m 51.48047,55.097656 c -3.78004,0 -6.78516,3.41465 -6.78516,7.609375 0,0.337263 0.0202,0.670266 0.0586,0.996094 0.43477,-3.721909 3.25336,-6.605469 6.72656,-6.605469 3.48192,0 6.31879,2.879177 6.73437,6.554688 0.0341,-0.309908 0.0508,-0.625164 0.0508,-0.945313 0.0596,-4.163889 -2.9764,-7.609375 -6.78515,-7.609375 z m 25.08594,0 c -3.77897,0 -6.78516,3.41465 -6.78516,7.609375 0,0.337264 0.0202,0.670265 0.0586,0.996094 0.43491,-3.72191 3.25435,-6.605469 6.72657,-6.605469 3.48358,0 6.31813,2.880079 6.73242,6.556641 0.0339,-0.310614 0.0508,-0.626359 0.0508,-0.947266 0.0595,-4.163889 -2.97339,-7.609375 -6.7832,-7.609375 z m 25.17382,18.158203 c -0.0279,1.850774 -0.1339,3.730017 -0.31835,5.638672 -0.006,0.07018 -0.0403,0.131298 -0.0977,0.173828 -6.45637,4.742325 -12.71354,7.620671 -18.88281,9.529297 -0.0968,0.03084 -0.20308,-0.0058 -0.26368,-0.08984 -1.11482,-1.551599 -2.14888,-3.16941 -3.08984,-4.851562 -0.21093,0.0836 -0.42363,0.165813 -0.63672,0.246094 -0.13398,0.05104 -0.19181,0.207277 -0.12695,0.335937 1.13454,2.195718 2.42868,4.286474 3.85351,6.269531 0.0606,0.084 0.16692,0.12068 0.26368,0.08984 6.16927,-1.908626 12.42644,-4.786972 18.88281,-9.529297 0.0574,-0.04253 0.0912,-0.10365 0.0977,-0.173828 0.25127,-2.600018 0.35599,-5.145487 0.31835,-7.638672 z m -75.48046,0.06641 c -0.0379,2.529491 0.0696,5.053173 0.30468,7.570312 0.005,0.06911 0.0446,0.133249 0.0977,0.175781 6.45744,4.742325 12.71312,7.620671 18.85156,9.529297 0.0989,0.03084 0.20396,-0.0051 0.26563,-0.08594 1.45247,-1.983058 2.74538,-4.07453 3.85547,-6.273438 0.0659,-0.12866 0.003,-0.280993 -0.13086,-0.332031 -0.20849,-0.07903 -0.41655,-0.159638 -0.62305,-0.242188 -0.92916,1.681867 -1.96637,3.297771 -3.10156,4.847657 -0.0617,0.08084 -0.16673,0.116777 -0.26563,0.08594 -6.13844,-1.908626 -12.39412,-4.786972 -18.85156,-9.529297 -0.0531,-0.04253 -0.0927,-0.106671 -0.0977,-0.175781 -0.17305,-1.85327 -0.27707,-3.710496 -0.30468,-5.570312 z m 56.77929,4.404296 c -0.0323,3.2e-4 -0.0638,0.0071 -0.0937,0.02148 -12.20989,5.641878 -25.58495,5.641878 -37.93945,0 -0.0808,-0.03509 -0.17504,-0.02422 -0.24414,0.0332 -0.37747,0.310484 -0.77331,0.619355 -1.16992,0.916016 -0.13609,0.102077 -0.12544,0.315153 0.0234,0.402343 0.39144,0.224279 0.78541,0.443316 1.1836,0.65625 0.0634,-0.03419 0.14019,-0.03683 0.20703,-0.0078 12.3545,5.641878 25.72956,5.641878 37.93945,0 0.0702,-0.03368 0.15401,-0.02666 0.22071,0.01367 0.39631,-0.21324 0.78812,-0.43447 1.17773,-0.66211 0.14992,-0.08719 0.15758,-0.300266 0.0215,-0.402343 -0.39874,-0.296661 -0.79529,-0.606421 -1.17382,-0.917969 -0.0439,-0.03522 -0.0985,-0.05327 -0.15235,-0.05273 z"/>
+      </g>
+      <g id="io-mpv-Mpv" transform="translate(398 367) scale(1.0625)">
+        <title>io.mpv.Mpv</title>
+        <defs>
+          <linearGradient id="io-mpv-Mpv-wall">
+            <stop stop-color="#84778b"/>
+            <stop offset=".3" stop-color="#84778b"/>
+            <stop offset=".5" stop-color="#a89bb0"/>
+            <stop offset=".7" stop-color="#84778b"/>
+            <stop offset="1" stop-color="#84778b"/>
+          </linearGradient>
+          <linearGradient id="io-mpv-Mpv-rim" x2="0" y2="1">
+            <stop stop-color="#fcf8ff"/>
+            <stop offset="1" stop-color="#cfc4d5"/>
+          </linearGradient>
+          <linearGradient id="io-mpv-Mpv-disc" x2=".75" y2="1">
+            <stop stop-color="#7b4887"/>
+            <stop offset="1" stop-color="#4a2054"/>
+          </linearGradient>
+          <linearGradient id="io-mpv-Mpv-core" x2=".72" y2="1">
+            <stop stop-color="#34103c"/>
+            <stop offset="1" stop-color="#60316a"/>
+          </linearGradient>
+          <linearGradient id="io-mpv-Mpv-silver" x2=".45" y2="1">
+            <stop stop-color="#f6f3f8"/>
+            <stop offset="1" stop-color="#d4cddb"/>
+          </linearGradient>
+          <path id="io-mpv-Mpv-key" fill-rule="evenodd" d="M36 59a28 28 0 1 0 56 0a28 28 0 1 0 -56 0Z
+            M55 45.5Q55 42.7 57.5 44.2L79.5 57.4Q82 59 79.5 60.6L57.5 73.8Q55 75.3 55 72.5Z"/>
+          <clipPath id="io-mpv-Mpv-front"><use xlink:href="#io-mpv-Mpv-key" clip-rule="evenodd"/></clipPath>
+          <filter id="io-mpv-Mpv-shade" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="1.8"/>
+          </filter>
+        </defs>
+        <path d="M9 60a55 55 0 0 1 110 0v8a55 55 0 0 1-110 0Z" fill="url(#io-mpv-Mpv-wall)"/>
+        <circle cx="64" cy="60" r="55" fill="url(#io-mpv-Mpv-rim)"/>
+        <circle cx="64" cy="60" r="52" fill="url(#io-mpv-Mpv-disc)"/>
+        <circle cx="68.25" cy="55.75" r="39" fill="url(#io-mpv-Mpv-core)"/>
+        <use xlink:href="#io-mpv-Mpv-key" y="3.75" fill="#1b0625" opacity=".34" filter="url(#io-mpv-Mpv-shade)"/>
+        <use xlink:href="#io-mpv-Mpv-key" y="2" fill="#a297af"/>
+        <use xlink:href="#io-mpv-Mpv-key" fill="#ffffff"/>
+        <g clip-path="url(#io-mpv-Mpv-front)">
+          <use xlink:href="#io-mpv-Mpv-key" y="1.25" fill="url(#io-mpv-Mpv-silver)"/>
+        </g>
+      </g>
+      <g id="org-gnome-Decibels" transform="translate(572 367) scale(1.0625)">
+        <title>org.gnome.Decibels</title>
+        <defs>
+          <linearGradient id="org-gnome-Decibels-edge">
+            <stop stop-color="#ce3343"/>
+            <stop offset=".12" stop-color="#ff8171"/>
+            <stop offset=".25" stop-color="#e65359"/>
+            <stop offset=".55" stop-color="#b04b97"/>
+            <stop offset=".86" stop-color="#6154cb"/>
+            <stop offset=".95" stop-color="#8779ef"/>
+            <stop offset="1" stop-color="#5042b5"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-Decibels-rim" x2="0" y2="1">
+            <stop stop-color="#ffffff"/>
+            <stop offset="1" stop-color="#eeeeef"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-Decibels-wave">
+            <stop stop-color="#f04747"/>
+            <stop offset=".5" stop-color="#be519e"/>
+            <stop offset="1" stop-color="#5759e7"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-Decibels-highlight">
+            <stop stop-color="#ff9e90"/>
+            <stop offset=".5" stop-color="#ef9bd0"/>
+            <stop offset="1" stop-color="#b7baff"/>
+          </linearGradient>
+          <linearGradient id="org-gnome-Decibels-depth">
+            <stop stop-color="#bb1e33"/>
+            <stop offset=".5" stop-color="#8f306f"/>
+            <stop offset="1" stop-color="#4331b8"/>
+          </linearGradient>
+          <filter id="org-gnome-Decibels-shadow" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="1.35"/>
+          </filter>
+          <path id="org-gnome-Decibels-play" d="M17 23.05A16 16 0 0 1 41 9.19L105 46.14A16 16 0 0 1 105 73.86L41 110.81A16 16 0 0 1 17 96.95Z"/>
+          <clipPath id="org-gnome-Decibels-front"><use xlink:href="#org-gnome-Decibels-play"/></clipPath>
+          <path id="org-gnome-Decibels-audio" d="M30 54.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 1 1 0-9Z
+            M38 55.5a4.5 4.5 0 0 1 9 0v7a4.5 4.5 0 0 1-9 0Z
+            M50.5 37.5a4.5 4.5 0 0 1 9 0v43a4.5 4.5 0 0 1-9 0Z
+            M63 49.5a4.5 4.5 0 0 1 9 0v19a4.5 4.5 0 0 1-9 0Z
+            M80 54.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 1 1 0-9Z
+            M92.5 54.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 1 1 0-9Z"/>
+          <clipPath id="org-gnome-Decibels-inside"><use xlink:href="#org-gnome-Decibels-audio"/></clipPath>
+          <clipPath id="org-gnome-Decibels-upper"><use xlink:href="#org-gnome-Decibels-audio" y="-1.6"/></clipPath>
+        </defs>
+        <path fill="url(#org-gnome-Decibels-edge)" d="M17 60H113V68A16 16 0 0 1 105 81.86L41 118.81A16 16 0 0 1 17 104.95Z"/>
+        <use xlink:href="#org-gnome-Decibels-play" fill="#e0e0e3"/>
+        <g clip-path="url(#org-gnome-Decibels-front)">
+          <use xlink:href="#org-gnome-Decibels-play" fill="none" stroke="url(#org-gnome-Decibels-rim)" stroke-width="4.4"/>
+          <use xlink:href="#org-gnome-Decibels-audio" y="3.25" fill="#38293d" opacity=".28" filter="url(#org-gnome-Decibels-shadow)"/>
+        </g>
+        <use xlink:href="#org-gnome-Decibels-audio" fill="url(#org-gnome-Decibels-depth)"/>
+        <g clip-path="url(#org-gnome-Decibels-inside)">
+          <g clip-path="url(#org-gnome-Decibels-upper)">
+            <use xlink:href="#org-gnome-Decibels-audio" fill="url(#org-gnome-Decibels-highlight)"/>
+            <use xlink:href="#org-gnome-Decibels-audio" y="1.6" fill="url(#org-gnome-Decibels-wave)"/>
+          </g>
+        </g>
+      </g>
+      <g id="com-github-finefindus-eyedropper" transform="translate(746 367) scale(1.0625)">
+        <title>com.github.finefindus.eyedropper</title>
+        <defs>
+          <linearGradient id="com-github-finefindus-eyedropper-wall">
+            <stop stop-color="#35333f"/>
+            <stop offset=".05" stop-color="#595664"/>
+            <stop offset=".1" stop-color="#393744"/>
+            <stop offset=".9" stop-color="#393744"/>
+            <stop offset=".95" stop-color="#595664"/>
+            <stop offset="1" stop-color="#35333f"/>
+          </linearGradient>
+          <linearGradient id="com-github-finefindus-eyedropper-rim" x2="0" y2="1">
+            <stop stop-color="#b1afba"/>
+            <stop offset="1" stop-color="#73717e"/>
+          </linearGradient>
+          <linearGradient id="com-github-finefindus-eyedropper-tray" x2="0" y2="1">
+            <stop stop-color="#656371"/>
+            <stop offset="1" stop-color="#514f5c"/>
+          </linearGradient>
+          <linearGradient id="com-github-finefindus-eyedropper-paint" x2="0" y2="1">
+            <stop stop-color="#fff" stop-opacity=".18"/>
+            <stop offset=".72" stop-color="#fff" stop-opacity="0"/>
+            <stop offset="1" stop-color="#311732" stop-opacity=".09"/>
+          </linearGradient>
+          <linearGradient id="com-github-finefindus-eyedropper-glass">
+            <stop stop-color="#e5eff5"/>
+            <stop offset=".23" stop-color="#bfd6e7"/>
+            <stop offset=".56" stop-color="#e6f4ff"/>
+            <stop offset="1" stop-color="#9cb2cd"/>
+          </linearGradient>
+          <linearGradient id="com-github-finefindus-eyedropper-neck" x2="0" y2="1">
+            <stop stop-color="#171924" stop-opacity=".53"/>
+            <stop offset="1" stop-color="#171924" stop-opacity="0"/>
+          </linearGradient>
+          <linearGradient id="com-github-finefindus-eyedropper-ink" x2="0" y2="1">
+            <stop stop-color="#19cdf8"/>
+            <stop offset=".6" stop-color="#1c9cf4"/>
+            <stop offset="1" stop-color="#275bea"/>
+          </linearGradient>
+          <radialGradient id="com-github-finefindus-eyedropper-rubber" cx=".34" cy=".27" r=".72">
+            <stop stop-color="#625e71"/>
+            <stop offset=".65" stop-color="#363346"/>
+            <stop offset="1" stop-color="#242132"/>
+          </radialGradient>
+          <linearGradient id="com-github-finefindus-eyedropper-collar">
+            <stop stop-color="#302d3e"/>
+            <stop offset=".28" stop-color="#686574"/>
+            <stop offset=".7" stop-color="#353145"/>
+            <stop offset="1" stop-color="#272435"/>
+          </linearGradient>
+          <filter id="com-github-finefindus-eyedropper-contact" x="-40%" y="-30%" width="180%" height="160%" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="2.3"/>
+          </filter>
+          <rect id="com-github-finefindus-eyedropper-palette" x="9" y="24" width="110" height="89" rx="11"/>
+          <clipPath id="com-github-finefindus-eyedropper-on-palette"><use xlink:href="#com-github-finefindus-eyedropper-palette"/></clipPath>
+          <clipPath id="com-github-finefindus-eyedropper-well"><circle r="13.5"/></clipPath>
+          <g id="com-github-finefindus-eyedropper-swatch">
+            <circle cy="1.6" r="13.5" fill="#918f9d"/>
+            <circle r="13.5"/>
+            <g clip-path="url(#com-github-finefindus-eyedropper-well)">
+              <circle cy="3.5" r="13.5" fill="currentColor"/>
+              <circle cy="3.5" r="13.5" fill="url(#com-github-finefindus-eyedropper-paint)"/>
+            </g>
+          </g>
+          <path id="com-github-finefindus-eyedropper-tube" d="M16 43H44V97C44 105 37 109 35.5 122Q35.3 124 33.5 124H26.5Q24.7 124 24.5 122C23 109 16 105 16 97Z"/>
+          <clipPath id="com-github-finefindus-eyedropper-in-tube"><use xlink:href="#com-github-finefindus-eyedropper-tube"/></clipPath>
+          <path id="com-github-finefindus-eyedropper-liquid" d="M20 72C25 64 28 76 32 67Q35 60 40 63V97C40 104 34 108 32 120H28C26 108 20 104 20 97Z"/>
+          <clipPath id="com-github-finefindus-eyedropper-in-liquid"><use xlink:href="#com-github-finefindus-eyedropper-liquid"/></clipPath>
+          <path id="com-github-finefindus-eyedropper-bulb" d="M16 38V18a14 14 0 0 1 28 0V38Z"/>
+          <clipPath id="com-github-finefindus-eyedropper-on-grip"><use xlink:href="#com-github-finefindus-eyedropper-grip"/></clipPath>
+          <rect id="com-github-finefindus-eyedropper-grip" x="9" y="34" width="42" height="11" rx="3.5"/>
+        </defs>
+        <use xlink:href="#com-github-finefindus-eyedropper-palette" fill="url(#com-github-finefindus-eyedropper-wall)"/>
+        <rect x="9" y="24" width="110" height="80" rx="11" fill="url(#com-github-finefindus-eyedropper-rim)"/>
+        <rect x="11" y="26" width="106" height="76" rx="9" fill="url(#com-github-finefindus-eyedropper-tray)"/>
+        <use xlink:href="#com-github-finefindus-eyedropper-swatch" x="66.5" y="46.5" fill="#aaa6af" color="#f6f5f4"/>
+        <use xlink:href="#com-github-finefindus-eyedropper-swatch" x="98.5" y="46.5" fill="#186b9a" color="#32bdf8"/>
+        <use xlink:href="#com-github-finefindus-eyedropper-swatch" x="66.5" y="80.5" fill="#941556" color="#e31892"/>
+        <use xlink:href="#com-github-finefindus-eyedropper-swatch" x="98.5" y="80.5" fill="#af7404" color="#ffca1b"/>
+        <g clip-path="url(#com-github-finefindus-eyedropper-on-palette)">
+          <g filter="url(#com-github-finefindus-eyedropper-contact)" fill="#100e1b" opacity=".55">
+            <use xlink:href="#com-github-finefindus-eyedropper-bulb" y="5"/>
+            <use xlink:href="#com-github-finefindus-eyedropper-grip" y="6"/>
+            <use xlink:href="#com-github-finefindus-eyedropper-tube" y="4"/>
+          </g>
+        </g>
+        <use xlink:href="#com-github-finefindus-eyedropper-tube" fill="url(#com-github-finefindus-eyedropper-glass)"/>
+        <g clip-path="url(#com-github-finefindus-eyedropper-in-tube)">
+          <path d="M20 44H40V76H20Z" fill="#58657b" opacity=".48"/>
+          <use xlink:href="#com-github-finefindus-eyedropper-liquid" fill="url(#com-github-finefindus-eyedropper-ink)"/>
+          <g clip-path="url(#com-github-finefindus-eyedropper-in-liquid)">
+            <path d="M19 73.6L20 72C25 64 28 76 32 67Q35 60 40 63L41 63.6" fill="none" stroke="#8df6ff" stroke-width="3"/>
+            <path d="M19 61H32V95Q32 107 21 106Z" fill="#fff" opacity=".16"/>
+          </g>
+          <rect x="21" y="43" width="4" height="57" rx="2" fill="#fff" opacity=".51"/>
+          <path d="M16 46H44V55H16Z" fill="url(#com-github-finefindus-eyedropper-neck)"/>
+        </g>
+        <use xlink:href="#com-github-finefindus-eyedropper-bulb" fill="#93909e"/>
+        <use xlink:href="#com-github-finefindus-eyedropper-bulb" y="2" fill="url(#com-github-finefindus-eyedropper-rubber)"/>
+        <rect x="9" y="36" width="42" height="12" rx="3.5" fill="#1d1a29"/>
+        <use xlink:href="#com-github-finefindus-eyedropper-grip" fill="url(#com-github-finefindus-eyedropper-collar)"/>
+        <g clip-path="url(#com-github-finefindus-eyedropper-on-grip)">
+          <use xlink:href="#com-github-finefindus-eyedropper-grip" fill="#ffffff" opacity=".28"/>
+          <use xlink:href="#com-github-finefindus-eyedropper-grip" y="2" fill="url(#com-github-finefindus-eyedropper-collar)"/>
+        </g>
+      </g>
+      <g id="dev-vencord-Vesktop" transform="translate(920 367) scale(1.0625)">
+        <title>dev.vencord.Vesktop</title>
+        <defs>
+          <linearGradient id="dev-vencord-Vesktop-wall">
+            <stop stop-color="#b73560"/>
+            <stop offset=".05" stop-color="#d85780"/>
+            <stop offset=".12" stop-color="#b73560"/>
+            <stop offset=".3" stop-color="#b73560"/>
+            <stop offset=".5" stop-color="#d85780"/>
+            <stop offset=".7" stop-color="#b73560"/>
+          </linearGradient>
+          <linearGradient id="dev-vencord-Vesktop-rim" x2="0" y2="1">
+            <stop stop-color="#fee4ea"/>
+            <stop offset="1" stop-color="#f795af"/>
+          </linearGradient>
+          <path id="dev-vencord-Vesktop-bubble" d="M9 60A55 55 0 1 1 40 109.49Q37 108 33 109L19 112.75Q10 115 10 107Q10 105.5 10.5 103.5L14.5 88.5Q15.5 85 14 82.91A55 55 0 0 1 9 60Z"/>
+          <clipPath id="dev-vencord-Vesktop-face"><use xlink:href="#dev-vencord-Vesktop-bubble"/></clipPath>
+          <filter id="dev-vencord-Vesktop-shadow" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+            <feGaussianBlur stdDeviation="1.8"/>
+          </filter>
+          <path id="dev-vencord-Vesktop-v" d="M28.8 38.5C26.5 33.6 29.7 29.3 34.7 28.6
+            C39.5 28 43.5 31 45.4 35L50.7 46.5Q51.5 48.3 51.9 46.3L54.7 32.7
+            C55.6 28.3 59.4 23.9 64.7 23.4C70.6 22.6 73.6 26.4 72.4 31.2
+            L64.2 64C63 68.9 58.6 72.8 53.7 73.5C48.7 74.2 44.4 71.7 42.4 67.5Z"/>
+          <clipPath id="dev-vencord-Vesktop-v-inside"><use xlink:href="#dev-vencord-Vesktop-v"/></clipPath>
+          <clipPath id="dev-vencord-Vesktop-v-above"><use xlink:href="#dev-vencord-Vesktop-v" y="-1.8"/></clipPath>
+          <path id="dev-vencord-Vesktop-c" d="M85.8 80.8A6.9 6.9 0 0 1 93.2 92.45
+            C78.2 102 57.5 90.8 57.5 72.5C57.5 59.2 68 48.8 80.8 48.8
+            C89.1 48.8 96.6 53.1 100.9 60.3A6.9 6.9 0 0 1 89 67.3
+            C87.2 64.3 84.2 62.6 80.8 62.6C75.5 62.6 71.3 67.1 71.3 72.5
+            C71.3 80.1 79.4 84.8 85.8 80.8Z"/>
+          <clipPath id="dev-vencord-Vesktop-c-inside"><use xlink:href="#dev-vencord-Vesktop-c"/></clipPath>
+          <clipPath id="dev-vencord-Vesktop-c-above"><use xlink:href="#dev-vencord-Vesktop-c" y="-1.8"/></clipPath>
+        </defs>
+        <path fill="url(#dev-vencord-Vesktop-wall)" d="M9 60H119V68A55 55 0 0 1 40 117.49Q37 116 33 117L19 120.75Q10 123 10 115V107L16 84L14 90.91A55 55 0 0 1 9 68Z"/>
+        <use xlink:href="#dev-vencord-Vesktop-bubble" fill="#eb7396"/>
+        <g clip-path="url(#dev-vencord-Vesktop-face)">
+          <use xlink:href="#dev-vencord-Vesktop-bubble" fill="none" stroke="url(#dev-vencord-Vesktop-rim)" stroke-width="4.6"/>
+          <use xlink:href="#dev-vencord-Vesktop-v" y="3.8" fill="#651639" opacity=".42" filter="url(#dev-vencord-Vesktop-shadow)"/>
+          <use xlink:href="#dev-vencord-Vesktop-v" fill="#e5bccc"/>
+          <g clip-path="url(#dev-vencord-Vesktop-v-inside)">
+            <g clip-path="url(#dev-vencord-Vesktop-v-above)">
+              <use xlink:href="#dev-vencord-Vesktop-v" fill="#ffffff"/>
+              <use xlink:href="#dev-vencord-Vesktop-v" y="1.8" fill="#fff0f5"/>
+            </g>
+          </g>
+          <use xlink:href="#dev-vencord-Vesktop-c" y="3.8" fill="#651639" opacity=".42" filter="url(#dev-vencord-Vesktop-shadow)"/>
+          <use xlink:href="#dev-vencord-Vesktop-c" fill="#160f1a"/>
+          <g clip-path="url(#dev-vencord-Vesktop-c-inside)">
+            <g clip-path="url(#dev-vencord-Vesktop-c-above)">
+              <use xlink:href="#dev-vencord-Vesktop-c" fill="#554552"/>
+              <use xlink:href="#dev-vencord-Vesktop-c" y="1.8" fill="#29232e"/>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g id="com-epicgames-launcher" transform="translate(1094 367) scale(1.0625)">
+        <title>com.epicgames.launcher</title>
+        <defs>
+          <linearGradient id="com-epicgames-launcher-wall">
+            <stop stop-color="#23242a"/>
+            <stop offset=".06" stop-color="#41424b"/>
+            <stop offset=".12" stop-color="#23242a"/>
+            <stop offset=".5" stop-color="#41424b"/>
+            <stop offset=".88" stop-color="#23242a"/>
+            <stop offset=".94" stop-color="#41424b"/>
+            <stop offset="1" stop-color="#23242a"/>
+          </linearGradient>
+          <linearGradient id="com-epicgames-launcher-rim" x2="0" y2="1">
+            <stop stop-color="#676a72"/>
+            <stop offset="1" stop-color="#34363e"/>
+          </linearGradient>
+          <linearGradient id="com-epicgames-launcher-face" x2="0" y2="1">
+            <stop stop-color="#f6f6f7"/>
+            <stop offset="1" stop-color="#e0e2e7"/>
+          </linearGradient>
+          <path id="com-epicgames-launcher-shield" d="M24 5H104Q114 5 114 15V88Q114 95.5 107.5 98.25L68 115Q64 116.7 60 115L20.5 98.25Q14 95.5 14 88V15Q14 5 24 5Z"/>
+          <path id="com-epicgames-launcher-epic" fill-rule="evenodd" d="
+            M26 20H42.5V26.25H33.25V38.5H42V44.75H33.25V57.75H42.5V64H26Z
+            M46.5 20H58Q66.5 20 66.5 28.5V40Q66.5 48.5 58 48.5H53.75V64H46.5Z
+            M53.75 26V42.5H56.75Q59.25 42.5 59.25 39.75V28.75Q59.25 26 56.75 26Z
+            M70.25 20H77.5V64H70.25Z
+            M102 37H94.75V28.25Q94.75 25.5 92 25.5H91.5Q88.75 25.5 88.75 28.25V55.75Q88.75 58.5 91.5 58.5H92Q94.75 58.5 94.75 55.75V46H102V56Q102 64.5 93.5 64.5H90Q81.5 64.5 81.5 56V28Q81.5 19.5 90 19.5H93.5Q102 19.5 102 28Z"/>
+          <path id="com-epicgames-launcher-games" fill-rule="evenodd" d="
+            M40.25 74.75L37.75 77.55Q36.1 76 34.05 76C28.95 76 28.65 84.5 34.3 84.5Q35.9 84.5 36.9 83.8V81.9H33.8V79H40.65V85.6Q37.8 87.95 34.1 87.95C23.3 87.95 23.5 72.5 34 72.5Q37.85 72.5 40.25 74.75Z
+            M41.9 87.5L48.1 72.8H52.1L58.3 87.5H54.05L53.02 84.85H47.03L46 87.5Z
+            M48.2 81.8H51.85L50.02 77.25Z
+            M60 87.5V73H64.25L67.75 78.65L71.25 73H75.5V87.5H71.5V79.1L67.75 84.8L64 79.1V87.5Z
+            M78 73H88.55V76.35H82V78.6H87.7V81.75H82V84.15H88.6V87.5H78Z
+            M102 74.75L100 77.5Q97.9 76 95.95 76C93.8 76 93.8 77.8 95.95 78.25L98 78.8C104.9 80.4 103.25 87.85 96.65 87.85Q92.95 87.85 90.4 85.4L92.45 82.75Q94.45 84.5 96.9 84.5C99.35 84.5 99.35 82.7 97.15 82.2L95.2 81.7C88.2 80.1 89.7 72.65 96.2 72.65Q99.6 72.65 102 74.75Z"/>
+          <path id="com-epicgames-launcher-tip" d="M47 99H81L64 106Z"/>
+        </defs>
+        <use xlink:href="#com-epicgames-launcher-shield" y="7" fill="url(#com-epicgames-launcher-wall)"/>
+        <use xlink:href="#com-epicgames-launcher-shield" fill="url(#com-epicgames-launcher-rim)"/>
+        <path fill="url(#com-epicgames-launcher-face)" d="M24 7.25H104Q111.75 7.25 111.75 15V88Q111.75 94 106.62 96.18L67.12 112.93Q64 114.25 60.88 112.93L21.38 96.18Q16.25 94 16.25 88V15Q16.25 7.25 24 7.25Z"/>
+        <g fill="#ffffff">
+          <use xlink:href="#com-epicgames-launcher-epic" y="1.5"/>
+          <use xlink:href="#com-epicgames-launcher-games" y=".8"/>
+          <use xlink:href="#com-epicgames-launcher-tip" y="1.25"/>
+        </g>
+        <g fill="#222329">
+          <use xlink:href="#com-epicgames-launcher-epic"/>
+          <use xlink:href="#com-epicgames-launcher-games"/>
+          <use xlink:href="#com-epicgames-launcher-tip"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g id="file-types" filter="url(#depth)">
+    <g id="row-4">
+      <g id="application-x-executable" transform="translate(60 568) scale(0.8125)">
+        <title>application-x-executable</title>
+        <defs>
+          <linearGradient id="application-x-executable-wall">
+            <stop offset="0" stop-color="#215092"/>
+            <stop offset=".045" stop-color="#316ac6"/>
+            <stop offset=".12" stop-color="#2356ad"/>
+            <stop offset=".422" stop-color="#2356ad"/>
+            <stop offset=".5" stop-color="#3a76d4"/>
+            <stop offset=".578" stop-color="#214fa6"/>
+            <stop offset=".88" stop-color="#214fa6"/>
+            <stop offset=".955" stop-color="#3067c0"/>
+            <stop offset="1" stop-color="#204d9a"/>
+          </linearGradient>
+          <linearGradient id="application-x-executable-rim" x2="0" y2="1">
+            <stop offset="0" stop-color="#daf0ff"/>
+            <stop offset=".54" stop-color="#93c5ff"/>
+            <stop offset="1" stop-color="#6ba6f4"/>
+          </linearGradient>
+          <linearGradient id="application-x-executable-lighting" x2="0" y2="1">
+            <stop offset="0" stop-color="#e0f4ff" stop-opacity=".26"/>
+            <stop offset=".46" stop-color="#e0f4ff" stop-opacity="0"/>
+            <stop offset=".5" stop-color="#073eaf" stop-opacity="0"/>
+            <stop offset="1" stop-color="#073eaf" stop-opacity=".22"/>
+          </linearGradient>
+          <path id="application-x-executable-plate" d="M56 9Q64 1 72 9L116 53Q124 61 116 69L72 113Q64 121 56 113L12 69Q4 61 12 53Z"/>
+          <g id="application-x-executable-cog">
+            <path id="application-x-executable-tooth" d="M-7.8-34-5.85-43.6Q-5.5-45-4-45H4Q5.5-45 5.85-43.6L7.8-34Z"/>
+            <use xlink:href="#application-x-executable-tooth" transform="rotate(36)"/>
+            <use xlink:href="#application-x-executable-tooth" transform="rotate(72)"/>
+            <use xlink:href="#application-x-executable-tooth" transform="rotate(108)"/>
+            <use xlink:href="#application-x-executable-tooth" transform="rotate(144)"/>
+            <use xlink:href="#application-x-executable-tooth" transform="rotate(180)"/>
+            <use xlink:href="#application-x-executable-tooth" transform="rotate(216)"/>
+            <use xlink:href="#application-x-executable-tooth" transform="rotate(252)"/>
+            <use xlink:href="#application-x-executable-tooth" transform="rotate(288)"/>
+            <use xlink:href="#application-x-executable-tooth" transform="rotate(324)"/>
+            <path fill-rule="evenodd" d="M0-36a36 36 0 1 1 0 72 36 36 0 1 1 0-72ZM0-22a22 22 0 1 1 0 44 22 22 0 1 1 0-44Z"/>
+          </g>
+          <path id="application-x-executable-face" d="M57.4 10.4Q64 3.8 70.6 10.4L114.6 54.4Q121.2 61 114.6 67.6L70.6 111.6Q64 118.2 57.4 111.6L13.4 67.6Q6.8 61 13.4 54.4Z"/>
+          <clipPath id="application-x-executable-inset"><use xlink:href="#application-x-executable-face"/></clipPath>
+          <use id="application-x-executable-first" xlink:href="#application-x-executable-cog" transform="translate(27.65 31.2) rotate(3.5) scale(1.04)"/>
+          <use id="application-x-executable-second" xlink:href="#application-x-executable-cog" transform="translate(100.35 90.8) rotate(21.5) scale(1.04)"/>
+        </defs>
+        <path fill="url(#application-x-executable-wall)" d="M8 61V69Q8 73 12 77L56 121Q64 129 72 121L116 77Q120 73 120 69V61Z"/>
+        <use xlink:href="#application-x-executable-plate" fill="url(#application-x-executable-rim)"/>
+        <use xlink:href="#application-x-executable-face" fill="#4988e8"/>
+        <g clip-path="url(#application-x-executable-inset)">
+          <use xlink:href="#application-x-executable-first" y="1.5" fill="#194594"/>
+          <use xlink:href="#application-x-executable-first" fill="#205cb9"/>
+          <use xlink:href="#application-x-executable-second" y="1.5" fill="#77a3e7"/>
+          <use xlink:href="#application-x-executable-second" fill="#d1e6ff"/>
+        </g>
+        <use xlink:href="#application-x-executable-face" fill="url(#application-x-executable-lighting)"/>
+      </g>
+      <g id="application-x-generic" transform="translate(192 568) scale(0.8125)">
+        <title>application-x-generic</title>
+        <defs>
+          <linearGradient id="application-x-generic-wall">
+            <stop offset="0" stop-color="#9096a1"/>
+            <stop offset=".055" stop-color="#c0c4ce"/>
+            <stop offset=".12" stop-color="#9096a1"/>
+            <stop offset=".88" stop-color="#9096a1"/>
+            <stop offset=".945" stop-color="#c0c4ce"/>
+            <stop offset="1" stop-color="#9096a1"/>
+          </linearGradient>
+          <linearGradient id="application-x-generic-rim" x2="0" y2="1">
+            <stop offset="0" stop-color="#ffffff"/>
+            <stop offset="1" stop-color="#f5f6fc"/>
+          </linearGradient>
+          <linearGradient id="application-x-generic-paper" x2="0" y2="1">
+            <stop offset="0" stop-color="#f0f2f7"/>
+            <stop offset="1" stop-color="#dadfe8"/>
+          </linearGradient>
+          <linearGradient id="application-x-generic-fold" x2="0" y2="1">
+            <stop offset="0" stop-color="#d8dce6"/>
+            <stop offset="1" stop-color="#c0c7d4"/>
+          </linearGradient>
+          <path id="application-x-generic-sheet" d="M32 8H74Q78 8 81 11L103 33Q106 36 106 40V104Q106 114 96 114H32Q22 114 22 104V18Q22 8 32 8Z"/>
+          <clipPath id="application-x-generic-inside"><use xlink:href="#application-x-generic-sheet"/></clipPath>
+        </defs>
+        <path fill="url(#application-x-generic-wall)" d="M22 103H106V110Q106 120 96 120H32Q22 120 22 110Z"/>
+        <use xlink:href="#application-x-generic-sheet" fill="url(#application-x-generic-rim)"/>
+        <path fill="url(#application-x-generic-paper)" d="M32 10H76L104 38V104Q104 112 96 112H32Q24 112 24 104V18Q24 10 32 10Z"/>
+        <g clip-path="url(#application-x-generic-inside)">
+          <path fill="#949baa" d="M76 8L106 38V40H86Q76 40 76 30Z"/>
+          <path fill="url(#application-x-generic-fold)" d="M76 7H107V38H86Q76 38 76 28Z"/>
+          <use xlink:href="#application-x-generic-sheet" fill="none" stroke="#bec4cf" stroke-width="1.5"/>
+        </g>
+      </g>
+      <g id="application-x-shellscript" transform="translate(324 568) scale(0.8125)">
+        <title>application-x-shellscript</title>
+        <defs>
+          <linearGradient id="application-x-shellscript-wall">
+            <stop offset="0" stop-color="#9096a1"/>
+            <stop offset=".055" stop-color="#c0c4ce"/>
+            <stop offset=".12" stop-color="#9096a1"/>
+            <stop offset=".88" stop-color="#9096a1"/>
+            <stop offset=".945" stop-color="#c0c4ce"/>
+            <stop offset="1" stop-color="#9096a1"/>
+          </linearGradient>
+          <linearGradient id="application-x-shellscript-rim" x2="0" y2="1">
+            <stop offset="0" stop-color="#ffffff"/>
+            <stop offset="1" stop-color="#f5f6fc"/>
+          </linearGradient>
+          <linearGradient id="application-x-shellscript-paper" x2="0" y2="1">
+            <stop offset="0" stop-color="#f0f2f7"/>
+            <stop offset="1" stop-color="#dadfe8"/>
+          </linearGradient>
+          <linearGradient id="application-x-shellscript-fold" x2="0" y2="1">
+            <stop offset="0" stop-color="#d8dce6"/>
+            <stop offset="1" stop-color="#c0c7d4"/>
+          </linearGradient>
+          <path id="application-x-shellscript-sheet" d="M32 8H74Q78 8 81 11L103 33Q106 36 106 40V104Q106 114 96 114H32Q22 114 22 104V18Q22 8 32 8Z"/>
+          <clipPath id="application-x-shellscript-inside"><use xlink:href="#application-x-shellscript-sheet"/></clipPath>
+        </defs>
+        <path fill="url(#application-x-shellscript-wall)" d="M22 103H106V110Q106 120 96 120H32Q22 120 22 110Z"/>
+        <use xlink:href="#application-x-shellscript-sheet" fill="url(#application-x-shellscript-rim)"/>
+        <path fill="url(#application-x-shellscript-paper)" d="M32 10H76L104 38V104Q104 112 96 112H32Q24 112 24 104V18Q24 10 32 10Z"/>
+        <g clip-path="url(#application-x-shellscript-inside)">
+          <path fill="#949baa" d="M76 8L106 38V40H86Q76 40 76 30Z"/>
+          <path fill="url(#application-x-shellscript-fold)" d="M76 7H107V38H86Q76 38 76 28Z"/>
+          <use xlink:href="#application-x-shellscript-sheet" fill="none" stroke="#bec4cf" stroke-width="1.5"/>
+        </g>
+        <path fill="none" stroke="#464d60" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"
+              d="M43 56 59 71 43 86"/>
+        <path fill="none" stroke="#3678d4" stroke-width="7" stroke-linecap="round" d="M65 86H86"/>
+      </g>
+      <g id="audio-x-generic" transform="translate(456 568) scale(0.8125)">
+        <title>audio-x-generic</title>
+        <defs>
+          <linearGradient id="audio-x-generic-rim" x2="0" y2="1">
+            <stop stop-color="#acffce"/>
+            <stop offset="1" stop-color="#51db96"/>
+          </linearGradient>
+          <linearGradient id="audio-x-generic-face" x2="0" y2="1">
+            <stop stop-color="#45dd8a"/>
+            <stop offset="1" stop-color="#23bd76"/>
+          </linearGradient>
+          <linearGradient id="audio-x-generic-wall">
+            <stop stop-color="#127b50"/>
+            <stop offset=".19" stop-color="#24a16a"/>
+            <stop offset=".38" stop-color="#127b50"/>
+            <stop offset=".62" stop-color="#127b50"/>
+            <stop offset=".81" stop-color="#24a16a"/>
+            <stop offset="1" stop-color="#127b50"/>
+          </linearGradient>
+          <path id="audio-x-generic-notes" d="M35 65.55V35Q35 10 60 10H94Q119 10 119 35V88A23 23 0 1 1 101 65.55V38Q101 28 91 28H63Q53 28 53 38V88A23 23 0 1 1 35 65.55Z"/>
+        </defs>
+        <path fill="url(#audio-x-generic-wall)" d="M7 88H53V96H7ZM73 88H119V96H73Z"/>
+        <use xlink:href="#audio-x-generic-notes" y="8" fill="url(#audio-x-generic-wall)"/>
+        <use xlink:href="#audio-x-generic-notes" fill="url(#audio-x-generic-rim)"/>
+        <path fill="url(#audio-x-generic-face)" d="M37 68.2V35Q37 12 60 12H94Q117 12 117 35V88A21 21 0 1 1 103 68.2V38Q103 26 91 26H63Q51 26 51 38V88A21 21 0 1 1 37 68.2Z"/>
+      </g>
+      <g id="package-x-generic" transform="translate(588 568) scale(0.8125)">
+        <title>package-x-generic</title>
+        <defs>
+          <linearGradient id="package-x-generic-wall">
+            <stop offset="0" stop-color="#885128"/>
+            <stop offset="0.05" stop-color="#ab6e3b"/>
+            <stop offset="0.11" stop-color="#885128"/>
+            <stop offset="0.89" stop-color="#885128"/>
+            <stop offset="0.95" stop-color="#ab6e3b"/>
+            <stop offset="1" stop-color="#885128"/>
+          </linearGradient>
+          <linearGradient id="package-x-generic-lid" x2="0" y2="1">
+            <stop offset="0" stop-color="#f0d0a6"/>
+            <stop offset="1" stop-color="#deb183"/>
+          </linearGradient>
+          <linearGradient id="package-x-generic-front" x2="0" y2="1">
+            <stop offset="0" stop-color="#d4a374"/>
+            <stop offset="1" stop-color="#bd8550"/>
+          </linearGradient>
+          <linearGradient id="package-x-generic-rim" x2="0" y2="1">
+            <stop offset="0" stop-color="#fae7cc"/>
+            <stop offset="1" stop-color="#dcaa75"/>
+          </linearGradient>
+          <linearGradient id="package-x-generic-tape" x2="0" y1="1" y2="0">
+            <stop offset="0" stop-color="#f6d9b2"/>
+            <stop offset="1" stop-color="#fae7cc"/>
+          </linearGradient>
+          <path id="package-x-generic-seal" d="M49 35H79V70l-5-5-5 5-5-5-5 5-5-5-5 5Z"/>
+        </defs>
+        <rect x="11" y="38" width="106" height="81" rx="12" fill="url(#package-x-generic-wall)"/>
+        <path fill="#fae7cc" d="M11 44V41Q11 37 13 33L22 15Q25 9 32 9H96Q103 9 106 15L115 33Q117 37 117 41V44Z"/>
+        <path fill="url(#package-x-generic-lid)" d="M13 43V41Q13 37.5 15 33.5L24 15.5Q26 11 32 11H96Q102 11 104 15.5L113 33.5Q115 37.5 115 41V43Z"/>
+        <path fill="#fae7cc" d="M53 9H75L79 35H49Z"/>
+        <path fill="#c69869" d="M63 9H65L65.5 35H62.5Z"/>
+        <rect x="11" y="33" width="106" height="79" rx="12" fill="url(#package-x-generic-rim)"/>
+        <rect x="13" y="35" width="102" height="75" rx="10" fill="url(#package-x-generic-front)"/>
+        <use xlink:href="#package-x-generic-seal" y="2" fill="#a36e3d"/>
+        <use xlink:href="#package-x-generic-seal" fill="#f6d9b2"/>
+        <path fill="url(#package-x-generic-tape)" d="M49 35H79V37H49Z"/>
+      </g>
+      <g id="video-x-generic" transform="translate(720 568) scale(0.8125)">
+        <title>video-x-generic</title>
+        <defs>
+          <linearGradient id="video-x-generic-wall">
+            <stop offset="0" stop-color="#3934a3"/>
+            <stop offset="0.05" stop-color="#554bd5"/>
+            <stop offset="0.11" stop-color="#3934a3"/>
+            <stop offset="0.89" stop-color="#992c72"/>
+            <stop offset="0.95" stop-color="#c1438d"/>
+            <stop offset="1" stop-color="#992c72"/>
+          </linearGradient>
+          <linearGradient id="video-x-generic-rim" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0" stop-color="#bea9ff"/>
+            <stop offset="0.57" stop-color="#e492dc"/>
+            <stop offset="1" stop-color="#ffa1bb"/>
+          </linearGradient>
+          <linearGradient id="video-x-generic-face" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0" stop-color="#514fe0"/>
+            <stop offset="0.42" stop-color="#8b4cc9"/>
+            <stop offset="1" stop-color="#f44179"/>
+          </linearGradient>
+          <linearGradient id="video-x-generic-lip" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0" stop-color="#332c97"/>
+            <stop offset="1" stop-color="#a0235b"/>
+          </linearGradient>
+          <clipPath id="video-x-generic-film">
+            <path clip-rule="evenodd" d="M8 16H120V104H8Z M18 27h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M18 46h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M18 65h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M18 84h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M104 27h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M104 46h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M104 65h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M104 84h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z"/>
+          </clipPath>
+          <path id="video-x-generic-play" d="M-12-14.5Q-12-20-7.2-17.2L17-3.1Q22.3 0 17 3.1L-7.2 17.2Q-12 20-12 14.5Z"/>
+        </defs>
+        <path fill="url(#video-x-generic-wall)" d="M8 95H120V101Q120 112 109 112H19Q8 112 8 101Z"/>
+        <g clip-path="url(#video-x-generic-film)">
+          <rect x="8" y="16" width="112" height="88" rx="11" fill="url(#video-x-generic-rim)"/>
+          <rect x="10" y="18" width="108" height="84" rx="9" fill="url(#video-x-generic-face)"/>
+          <path fill="url(#video-x-generic-lip)" d="M18 25h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M18 44h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M18 63h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M18 82h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M104 25h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M104 44h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M104 63h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z M104 82h6q2 0 2 2v6q0 2 -2 2h-6q-2 0 -2-2v-6q0 -2 2-2Z"/>
+        </g>
+        <g transform="translate(62.5 60) scale(1.17)">
+          <use xlink:href="#video-x-generic-play" y="2.5" fill="#6b309c"/>
+          <use xlink:href="#video-x-generic-play" fill="#ffffff"/>
+        </g>
+      </g>
+      <g id="text-x-generic" transform="translate(852 568) scale(0.8125)">
+        <title>text-x-generic</title>
+        <defs>
+          <linearGradient id="text-x-generic-wall">
+            <stop offset="0" stop-color="#9096a1"/>
+            <stop offset=".055" stop-color="#c0c4ce"/>
+            <stop offset=".12" stop-color="#9096a1"/>
+            <stop offset=".88" stop-color="#9096a1"/>
+            <stop offset=".945" stop-color="#c0c4ce"/>
+            <stop offset="1" stop-color="#9096a1"/>
+          </linearGradient>
+          <linearGradient id="text-x-generic-rim" x2="0" y2="1">
+            <stop offset="0" stop-color="#ffffff"/>
+            <stop offset="1" stop-color="#f5f6fc"/>
+          </linearGradient>
+          <linearGradient id="text-x-generic-paper" x2="0" y2="1">
+            <stop offset="0" stop-color="#f0f2f7"/>
+            <stop offset="1" stop-color="#dadfe8"/>
+          </linearGradient>
+          <linearGradient id="text-x-generic-fold" x2="0" y2="1">
+            <stop offset="0" stop-color="#d8dce6"/>
+            <stop offset="1" stop-color="#c0c7d4"/>
+          </linearGradient>
+          <path id="text-x-generic-sheet" d="M32 8H74Q78 8 81 11L103 33Q106 36 106 40V104Q106 114 96 114H32Q22 114 22 104V18Q22 8 32 8Z"/>
+          <clipPath id="text-x-generic-inside"><use xlink:href="#text-x-generic-sheet"/></clipPath>
+        </defs>
+        <path fill="url(#text-x-generic-wall)" d="M22 103H106V110Q106 120 96 120H32Q22 120 22 110Z"/>
+        <use xlink:href="#text-x-generic-sheet" fill="url(#text-x-generic-rim)"/>
+        <path fill="url(#text-x-generic-paper)" d="M32 10H76L104 38V104Q104 112 96 112H32Q24 112 24 104V18Q24 10 32 10Z"/>
+        <g clip-path="url(#text-x-generic-inside)">
+          <path fill="#949baa" d="M76 8L106 38V40H86Q76 40 76 30Z"/>
+          <path fill="url(#text-x-generic-fold)" d="M76 7H107V38H86Q76 38 76 28Z"/>
+          <use xlink:href="#text-x-generic-sheet" fill="none" stroke="#bec4cf" stroke-width="1.5"/>
+        </g>
+        <path fill="none" stroke="#858fa2" stroke-width="4.5" stroke-linecap="round"
+              d="M38 46H66M38 58H90M38 70H90M38 82H90M38 94H74"/>
+      </g>
+      <g id="text-x-log" transform="translate(984 568) scale(0.8125)">
+        <title>text-x-log</title>
+        <defs>
+          <linearGradient id="text-x-log-wall">
+            <stop offset="0" stop-color="#9096a1"/>
+            <stop offset=".055" stop-color="#c0c4ce"/>
+            <stop offset=".12" stop-color="#9096a1"/>
+            <stop offset=".88" stop-color="#9096a1"/>
+            <stop offset=".945" stop-color="#c0c4ce"/>
+            <stop offset="1" stop-color="#9096a1"/>
+          </linearGradient>
+          <linearGradient id="text-x-log-rim" x2="0" y2="1">
+            <stop offset="0" stop-color="#ffffff"/>
+            <stop offset="1" stop-color="#f5f6fc"/>
+          </linearGradient>
+          <linearGradient id="text-x-log-paper" x2="0" y2="1">
+            <stop offset="0" stop-color="#f0f2f7"/>
+            <stop offset="1" stop-color="#dadfe8"/>
+          </linearGradient>
+          <linearGradient id="text-x-log-fold" x2="0" y2="1">
+            <stop offset="0" stop-color="#d8dce6"/>
+            <stop offset="1" stop-color="#c0c7d4"/>
+          </linearGradient>
+          <path id="text-x-log-sheet" d="M32 8H74Q78 8 81 11L103 33Q106 36 106 40V104Q106 114 96 114H32Q22 114 22 104V18Q22 8 32 8Z"/>
+          <clipPath id="text-x-log-inside"><use xlink:href="#text-x-log-sheet"/></clipPath>
+        </defs>
+        <path fill="url(#text-x-log-wall)" d="M22 103H106V110Q106 120 96 120H32Q22 120 22 110Z"/>
+        <use xlink:href="#text-x-log-sheet" fill="url(#text-x-log-rim)"/>
+        <path fill="url(#text-x-log-paper)" d="M32 10H76L104 38V104Q104 112 96 112H32Q24 112 24 104V18Q24 10 32 10Z"/>
+        <g clip-path="url(#text-x-log-inside)">
+          <path fill="#949baa" d="M76 8L106 38V40H86Q76 40 76 30Z"/>
+          <path fill="url(#text-x-log-fold)" d="M76 7H107V38H86Q76 38 76 28Z"/>
+          <use xlink:href="#text-x-log-sheet" fill="none" stroke="#bec4cf" stroke-width="1.5"/>
+        </g>
+        <g fill="#3678d4">
+          <circle cx="40" cy="50" r="3.5"/>
+          <circle cx="40" cy="66" r="3.5"/>
+          <circle cx="40" cy="82" r="3.5"/>
+          <circle cx="40" cy="98" r="3.5"/>
+        </g>
+        <path fill="none" stroke="#858fa2" stroke-width="4.5" stroke-linecap="round"
+              d="M51 50H90M51 66H90M51 82H90M51 98H90"/>
+      </g>
+      <g id="font-x-generic" transform="translate(1116 568) scale(0.8125)">
+        <title>font-x-generic</title>
+        <defs>
+          <linearGradient id="font-x-generic-wall">
+            <stop offset="0" stop-color="#9096a1"/>
+            <stop offset=".055" stop-color="#c0c4ce"/>
+            <stop offset=".12" stop-color="#9096a1"/>
+            <stop offset=".88" stop-color="#9096a1"/>
+            <stop offset=".945" stop-color="#c0c4ce"/>
+            <stop offset="1" stop-color="#9096a1"/>
+          </linearGradient>
+          <linearGradient id="font-x-generic-rim" x2="0" y2="1">
+            <stop offset="0" stop-color="#ffffff"/>
+            <stop offset="1" stop-color="#f5f6fc"/>
+          </linearGradient>
+          <linearGradient id="font-x-generic-paper" x2="0" y2="1">
+            <stop offset="0" stop-color="#f0f2f7"/>
+            <stop offset="1" stop-color="#dadfe8"/>
+          </linearGradient>
+          <linearGradient id="font-x-generic-fold" x2="0" y2="1">
+            <stop offset="0" stop-color="#d8dce6"/>
+            <stop offset="1" stop-color="#c0c7d4"/>
+          </linearGradient>
+          <path id="font-x-generic-sheet" d="M32 8H74Q78 8 81 11L103 33Q106 36 106 40V104Q106 114 96 114H32Q22 114 22 104V18Q22 8 32 8Z"/>
+          <clipPath id="font-x-generic-inside"><use xlink:href="#font-x-generic-sheet"/></clipPath>
+        </defs>
+        <path fill="url(#font-x-generic-wall)" d="M22 103H106V110Q106 120 96 120H32Q22 120 22 110Z"/>
+        <use xlink:href="#font-x-generic-sheet" fill="url(#font-x-generic-rim)"/>
+        <path fill="url(#font-x-generic-paper)" d="M32 10H76L104 38V104Q104 112 96 112H32Q24 112 24 104V18Q24 10 32 10Z"/>
+        <g clip-path="url(#font-x-generic-inside)">
+          <path fill="#949baa" d="M76 8L106 38V40H86Q76 40 76 30Z"/>
+          <path fill="url(#font-x-generic-fold)" d="M76 7H107V38H86Q76 38 76 28Z"/>
+          <use xlink:href="#font-x-generic-sheet" fill="none" stroke="#bec4cf" stroke-width="1.5"/>
+        </g>
+        <path fill="#464d60" fill-rule="evenodd" transform="translate(33 87) scale(.9)" d="M0 0V-3L3.2-3.8 14.8-36H21L32.5-3.8 36-3V0H19V-3L23.6-3.8 21.5-10H10L7.8-3.8 12.5-3V0ZM11.3-14H20.2L15.8-27.8Z"/>
+        <path fill="#3678d4" fill-rule="evenodd" transform="translate(68.75 87) scale(.9)" d="M23-26H30L24-4Q23.8-2.8 26.9-3.7L26.2-.8Q23.6.6 20.5.6C17 .6 16-1 16.6-4C14.3-1 11.4.6 8 .6C2.7.6-.3-3.2.7-10.2C2.1-20.2 9.3-26.6 16.7-26.6Q20-26.6 22.2-23.8ZM21-19C20-21.4 18.6-22.2 16.7-22.2C12.5-22.2 9-16.5 8.3-10.4C7.9-6.8 8.6-4.4 11.2-4.4C14.5-4.4 17.9-9.4 19-13Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

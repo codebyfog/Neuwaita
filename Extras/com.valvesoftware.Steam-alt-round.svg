@@ -1,0 +1,52 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="wall">
+      <stop stop-color="#103464"/>
+      <stop offset=".3" stop-color="#103971"/>
+      <stop offset=".5" stop-color="#15538b"/>
+      <stop offset=".7" stop-color="#103971"/>
+      <stop offset="1" stop-color="#103464"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop stop-color="#9eb7d9"/>
+      <stop offset=".6" stop-color="#4074af"/>
+      <stop offset="1" stop-color="#3196c9"/>
+    </linearGradient>
+    <linearGradient id="surface" x2="0" y2="1">
+      <stop stop-color="#0b1b37"/>
+      <stop offset=".44" stop-color="#102755"/>
+      <stop offset="1" stop-color="#146ea3"/>
+    </linearGradient>
+    <linearGradient id="enamel" gradientUnits="userSpaceOnUse" x1="0" y1="26" x2="0" y2="97">
+      <stop stop-color="#fafcff"/>
+      <stop offset="1" stop-color="#dceaf7"/>
+    </linearGradient>
+    <path id="mark" fill-rule="evenodd" d="M1.66 52.51L38.5 67.77A15.5 15.5 0 0 1 48.12 65.02
+      L61.31 45.91A20.62 20.62 0 1 1 81.44 66.53
+      L62.83 79.72A15.5 15.5 0 0 1 32.09 83.24L1.66 70.63Z
+      M43.11 69.68A11.61 11.61 0 1 1 36.7 85.15L44.14 88.23
+      A8.37 8.37 0 0 0 50.55 72.76Z
+      M68.14 45.91a13.79 13.79 0 1 0 27.58 0a13.79 13.79 0 1 0 -27.58 0Z
+      M71.85 45.91a10.08 10.08 0 1 0 20.16 0a10.08 10.08 0 1 0 -20.16 0Z"/>
+    <clipPath id="plate"><circle cx="64" cy="60" r="55"/></clipPath>
+    <clipPath id="inside"><use xlink:href="#mark" clip-rule="evenodd"/></clipPath>
+    <clipPath id="above"><use xlink:href="#mark" y="-1.15" clip-rule="evenodd"/></clipPath>
+    <filter id="contact" x="-15%" y="-20%" width="130%" height="140%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.65"/>
+    </filter>
+  </defs>
+  <path d="M9 60a55 55 0 0 1 110 0v8a55 55 0 0 1-110 0Z" fill="url(#wall)"/>
+  <circle cx="64" cy="60" r="55" fill="url(#rim)"/>
+  <circle cx="64" cy="60" r="52.613155" fill="url(#surface)"/>
+  <g clip-path="url(#plate)">
+    <use xlink:href="#mark" y="3" fill="#010d29" opacity=".46" filter="url(#contact)"/>
+    <use xlink:href="#mark" fill="#9db6d2"/>
+    <g clip-path="url(#inside)">
+      <g clip-path="url(#above)">
+        <use xlink:href="#mark" fill="#ffffff"/>
+        <use xlink:href="#mark" y="1.15" fill="url(#enamel)"/>
+      </g>
+      <path d="M41.61 68.08l5.5 .42 -1.8 1.9 -3.7 1Z M35.4 83.2l4.8 2.25 -3 1 -2.3 3Z" fill="url(#enamel)"/>
+    </g>
+  </g>
+</svg>

@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         Before opening a request, check that the icon isn't already in `scalable/apps` or `scalable/status`.
-        See [How to find the actual name of the icon](https://github.com/xydani/Neuwaita#how-to-find-the-actual-name-of-the-icon).
+        See [How to find the actual name of the icon](https://github.com/codebyfog/Neuwaita#how-to-find-the-actual-name-of-the-icon).
   - type: input
     id: app
     attributes:
