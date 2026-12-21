@@ -1,17 +1,27 @@
 <h1 align="center"> Neuwaita </h1>
 <h4 align="center"> A different take on the Adwaita theme. </h4>
 
-Neuwaita was originally created by **RusticBard** (github.com/RusticBard/Neuwaita, no longer available), with contributions from the community.
-This repository continues the project from the last public version ([commit 31e918f](https://github.com/xydani/Neuwaita/commit/31e918f), March 2026) and adds new icons and fixes.
+![New and redesigned Neuwaita icons, including Loupe, Papers, Helix, BleachBit, Boxes and LACT](img/Showcase.svg)
 
-> [!NOTE]
-> This project is maintained with the help of [Claude Code](https://claude.com/claude-code), Anthropic's AI coding assistant.
+<p align="center"><em>New and redesigned icons for 20 apps and 9 file types</em></p>
 
-![192 Neuwaita application icons, including alternate and dark variants](img/Showcase.svg)
+<details>
+<summary><strong>Explore more icons</strong></summary>
 
-![Mimes](img/Mimes.png)
+### Applications
+
+![160 more Neuwaita app icons grouped by use, with alternate and dark variants in the last row](img/Applications.svg)
+
+### File types
+
+![Neuwaita icons for packages, documents, design projects and source files](img/Mimes.png)
+
+</details>
 
 Neuwaita is a scalable (SVG) icon theme for Linux desktops, built for GNOME. It covers apps, file types, folders and some system tray icons. Apps it doesn't cover fall back to Adwaita, hicolor and Breeze.
+
+Neuwaita was originally created by **RusticBard** (github.com/RusticBard/Neuwaita, no longer available), with contributions from the community.
+This repository continues the project from the last public version ([commit 31e918f](https://github.com/xydani/Neuwaita/commit/31e918f), March 2026) and adds new icons and fixes.
 
 It comes in two variants:
 - **Neuwaita**: the main theme, with the full set of icons.
